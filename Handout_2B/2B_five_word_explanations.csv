@@ -1,0 +1,6 @@
+﻿word,heldout_frequency,BPE_1000_pieces,BPE_1000_count,BPE_4000_pieces,BPE_4000_count,BPE_8000_pieces,BPE_8000_count,Multilingual_BERT_pieces,Multilingual_BERT_count,baseline_minus_BPE8000,source_sample_id,source_text,meaning_in_context,grammar_or_spelling_feature,explanation_of_tokenization
+kongrigeishon,5,Ġkong | rige | ishon,3,Ġkongrigeishon,1,Ġkongrigeishon,1,kong | ##rige | ##ish | ##on,4,3,WES0069,Som yong elda dem fo kongrigeishon don wok fain sotee dey grou agein fo trut.,,,
+sakrifais,1,Ġs | ak | ri | f | a | is,6,Ġsakrifais,1,Ġsakrifais,1,sa | ##kr | ##ifa | ##is,4,3,WES0216,Fo ol ya laif yu go want fo sho sei yu di glad witi de sakrifais weh dey bi meik-am.,,,
+fashon,6,Ġfash | on,2,Ġfashon,1,Ġfashon,1,fa | ##sh | ##on,3,2,WES0070,E fit even happen say we get for fight one bad fashon for plenty year them.,,,
+baptais,4,Ġbap | ta | is,3,Ġbaptais,1,Ġbaptais,1,ba | ##pta | ##is,3,2,WES0021,"Afta nain mun pas, A bi baptais.",,,
+baptize,4,Ġbaptize,1,Ġbaptize,1,Ġbaptize,1,ba | ##pti | ##ze,3,2,WES0084,"Today, weiti go happen for baptize person weh ih take other person yi man or woman?",,,

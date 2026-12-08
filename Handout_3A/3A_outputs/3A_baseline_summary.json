@@ -1,0 +1,28 @@
+{
+  "selected_model": "BoW_LogisticRegression",
+  "selection_metric": "validation_macro_f1",
+  "winner_validation_macro_f1": 0.8115408862840651,
+  "dummy_validation_macro_f1": 0.047619047619047616,
+  "test_macro_f1": 0.8177615981842901,
+  "train_messages": 420,
+  "validation_messages": 90,
+  "test_messages": 90,
+  "most_confused_pair": {
+    "category_a": "agent_misconduct",
+    "category_b": "failed_transfer",
+    "a_predicted_as_b": 2,
+    "b_predicted_as_a": 3,
+    "combined_errors": 5
+  },
+  "dataset_sha256": "f2223a596a5ef0eff621438a8c530d2c34f4d12c2fb2c5f8c93446e1c6287379",
+  "input_feature": "text_only",
+  "data_mode": "assistant_generated_simulation",
+  "independent_annotator_agreement": "not_measured",
+  "package_versions": {
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.1",
+    "joblib": "1.4.2"
+  }
+}

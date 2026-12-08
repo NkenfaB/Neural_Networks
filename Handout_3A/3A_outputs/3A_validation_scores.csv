@@ -1,0 +1,5 @@
+﻿model,validation_macro_f1
+BoW_LogisticRegression,0.8115408862840651
+TFIDF_LogisticRegression,0.7874084249084249
+TFIDF_NaiveBayes,0.7874084249084249
+BoW_NaiveBayes,0.7805194805194805

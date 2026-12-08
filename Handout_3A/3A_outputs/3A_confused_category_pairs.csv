@@ -1,0 +1,16 @@
+﻿category_a,category_b,a_predicted_as_b,b_predicted_as_a,combined_errors
+agent_misconduct,failed_transfer,2,3,5
+agent_misconduct,general_enquiry,1,1,2
+pin_account_access,wrong_recipient,2,0,2
+agent_misconduct,service_outage,1,0,1
+failed_transfer,general_enquiry,1,0,1
+failed_transfer,pin_account_access,1,0,1
+failed_transfer,service_outage,0,1,1
+failed_transfer,wrong_recipient,1,0,1
+general_enquiry,pin_account_access,1,0,1
+pin_account_access,service_outage,1,0,1
+agent_misconduct,pin_account_access,0,0,0
+agent_misconduct,wrong_recipient,0,0,0
+general_enquiry,service_outage,0,0,0
+general_enquiry,wrong_recipient,0,0,0
+service_outage,wrong_recipient,0,0,0

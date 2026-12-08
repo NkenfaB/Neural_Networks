@@ -1,0 +1,25 @@
+The corpus is a selected subset of existing published parallel text,
+predominantly religious material. It is not a representative sample of
+all spoken or written Cameroonian Pidgin.
+
+Speaker review and sentence-boundary review remain pending unless
+completed and documented by the student. Mechanical normalization does
+not resolve all lexical spelling variation.
+
+Segments sharing an original source record stay in one portion.
+Original document identities are unavailable, so document-level overlap
+and near-duplicates cannot be ruled out.
+
+Requested and actual BPE vocabulary sizes are reported separately.
+Byte-level BPE can represent unfamiliar text through byte pieces;
+a zero unknown rate does not prove good linguistic segmentation.
+
+The multilingual baseline has a different vocabulary size, training
+corpus and algorithm. Differences cannot be attributed solely to
+Cameroonian Pidgin specialization.
+
+Fertility excludes standalone punctuation. It measures fragmentation,
+not meaning preservation, spell-checking accuracy or model quality.
+
+The five linguistic explanations require the student's review.
+Source attribution and licensing qualifications are in the corpus pack.

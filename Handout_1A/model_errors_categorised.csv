@@ -1,0 +1,31 @@
+﻿sample_id,text,actual,predicted,error_category,error_note
+FR003,Salle un peu bruyante toutefois,negative,positive,French criticism misclassified,"Noise is presented as a drawback, but the prediction is positive."
+FR008,"Cadre sympa, service rapide et pro, nourriture de bonne qualité.",positive,negative,French praise misclassified,"The excerpt praises the setting, service and food quality, but the prediction is negative."
+FR010,"Cadre exceptionnel, repas bien fait et bien présenté",positive,negative,French praise misclassified,"The excerpt praises the setting and meal presentation, but the prediction is negative."
+FR012,C’était juste incroyable. Merci au service,positive,negative,French praise misclassified,The positive evaluation and thanks are assigned a negative prediction.
+FR013,Mais le plat principal ne m'emballe toujours pas.,neutral,positive,Neutral reference vs binary prediction,"Your neutral label is retained. The wording can also be read as dissatisfaction; this is an annotation-dependent disagreement, not proof of a language failure."
+FR014,Pas du tout sérieux.,negative,positive,French negation misclassified,"The negative expression pas du tout is present, but the prediction is positive. This does not establish the internal cause."
+FR018,Les pizzas sont très bonnes.,positive,negative,French praise misclassified,"The pizzas are explicitly praised, but the prediction is negative."
+FR019,Cuisine correcte mais cadre moyen . Propreté a améliorer.,negative,positive,Mixed opinion reduced to praise,The excerpt combines acceptable food with criticism of the setting and cleanliness. Your overall negative label is retained.
+FR024,"Réception exceptionnelle, repas super bon",positive,negative,French praise misclassified,"The reception and meal are praised, but the prediction is negative."
+FR028,"La nourriture super bonne 😋
+Les repas sont délicieux",positive,negative,French praise misclassified,Positive food descriptions and an emoji accompany a negative prediction.
+FR031,Je n’ai pas été plus conquise que ça.,neutral,positive,Neutral reference vs binary prediction,Your neutral label is retained. The understated wording can also be read as disappointment; interpretation of the reference label affects this disagreement.
+FR033,"Belle terrasse, repas délicieux",positive,negative,French praise misclassified,"The terrace and meal are praised, but the prediction is negative."
+FR037,Restaurant au décor triste.,negative,positive,French criticism misclassified,"The decor is described unfavourably, but the prediction is positive."
+EN003,"Great atmosphere, good food.... Need to improve customer service",negative,positive,Mixed opinion reduced to praise,Praise for food and atmosphere accompanies criticism of customer service. Your overall negative label is retained.
+EN009,"However, the prices are very high",negative,positive,Price complaint misclassified,"High prices are presented as a drawback using however, but the prediction is positive."
+EN021,a gentle decline in Quality,neutral,negative,Neutral reference vs binary prediction,Your neutral label is retained. A decline in quality can reasonably be read as criticism; the negative prediction is not necessarily a misunderstanding.
+EN022,Please don't ask to use their loo,neutral,negative,Neutral reference vs binary prediction,Your neutral label is retained. The warning about the toilet can imply criticism; the excerpt lacks supporting context.
+EN029,Good food but the staff are still to understand customer service,negative,positive,Mixed opinion reduced to praise,Praise for food is followed by criticism of customer service. Your overall negative label is retained.
+INF002,"The Yard. The place to be
+Cadre impeccable cosy",neutral,positive,Neutral reference vs binary prediction,Your neutral label is retained. The place to be and impeccable can reasonably be read as praise; the positive prediction is not necessarily wrong semantically.
+INF009,Maison H le must à douala,neutral,negative,Neutral reference vs binary prediction,Your neutral label is retained. Le must commonly conveys praise; the negative prediction also conflicts with that reading. Reference-label uncertainty remains.
+INF012,toilettes propres et super lumineux...,positive,negative,Informal praise misclassified,"Cleanliness and brightness are praised using super, but the prediction is negative."
+INF015,Seul bémol la zone est fumeur pas top,negative,positive,Informal negative expression misclassified,"Bémol and pas top express criticism of the smoking area, but the prediction is positive."
+INF024,Resto chic et sympa,positive,negative,Informal praise misclassified,The informal words resto and sympa occur in praise assigned a negative prediction.
+INF027,le cadre sympa à l'intérieur,positive,negative,Informal praise misclassified,"Sympa describes the setting positively, but the prediction is negative."
+INF031,le propriétaire est un gars vraiment sympa,positive,negative,Informal praise misclassified,"Vraiment sympa praises the proprietor, but the prediction is negative."
+INF034,Un restaurant trop beau 🥰,positive,negative,Informal praise misclassified,"Trop beau and the affectionate emoji express praise, but the prediction is negative."
+INF039,Staff très professionnel… un peu trop familier mais on apprécie😂,positive,negative,Code-switched mixed opinion disagreement,"The excerpt mixes English and French, combines praise with a reservation, and ends appreciatively. Your positive label is retained; the output alone cannot establish that switching caused the error."
+INF040,"hôtesses my good , on dirais dès hôtesses de l'air 🤩.",positive,negative,Informal code-switched praise misclassified,French-English mixing and an admiring emoji accompany a negative prediction. The short excerpt is context-dependent; its precise failure cause is unknown.

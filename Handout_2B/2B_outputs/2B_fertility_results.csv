@@ -1,0 +1,5 @@
+﻿tokenizer,requested_vocab_size,actual_vocab_size,heldout_entries,total_words,total_tokens,fertility,unknown_tokens,unknown_rate
+BPE_1000,1000.0,1000,400,6154,7883,1.2809554761130972,0,0.0
+BPE_4000,4000.0,2776,400,6154,6648,1.0802729931751707,0,0.0
+BPE_8000,8000.0,2776,400,6154,6648,1.0802729931751707,0,0.0
+Multilingual_BERT,,119547,400,6154,7633,1.2403314917127073,0,0.0

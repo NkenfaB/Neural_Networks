@@ -1,0 +1,8 @@
+{
+  "dataset_hash": "146b1d55ae1871bbd854fb2ceb841976b68c802d8b1eb0c490cd1341301797ad",
+  "chosen_threshold": 0.4691002623481106,
+  "validation_precision_target": 0.9,
+  "target_met": true,
+  "selection_reason": "Highest validation recall among thresholds with precision >= 0.90 and at least five flags.",
+  "action": "private human review only"
+}

@@ -1,0 +1,8 @@
+﻿rule,before,after
+URLs,Regarde https://example.org/offre,Regarde  <URL> 
+Phone numbers,Mon numéro : +237 600 00 00 00,Mon numéro :  <PHONE> 
+Lowercasing,LE SERVICE EST BON,le service est bon
+Emojis,Service 😍 mais livraison 😭,Service  emoji_smiling_face_with_heart-eyes  mais livraison  emoji_loudly_crying_face 
+Repeated letters,"Le service na waaaahala, nooooon","Le service na waahala, noon"
+Punctuation,C’est bon!!! Mais... trop cher???,C'est bon    Mais    trop cher   
+Whitespace,Le   service     est bon,Le service est bon

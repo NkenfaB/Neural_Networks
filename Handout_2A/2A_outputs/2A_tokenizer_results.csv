@@ -1,0 +1,13 @@
+﻿tokenizer,language,working_comments,heldout_comments,vocabulary_size,observed_working_vocab,observed_group_vocab,heldout_tokens,oov_count,oov_rate,unseen_piece_rate,tokens_per_word,oov_definition
+Whitespace,mixed,7,2,1068,1068,61,29,9,0.3103448275862069,0.3103448275862069,1.0,word absent from working vocabulary
+Whitespace,mostly_english,72,18,1068,1068,224,103,35,0.33980582524271846,0.33980582524271846,1.0,word absent from working vocabulary
+Whitespace,mostly_french,267,66,1068,1068,714,507,137,0.2702169625246548,0.2702169625246548,1.0,word absent from working vocabulary
+Whitespace,mostly_pidgin,54,14,1068,1068,206,150,21,0.14,0.14,1.0,word absent from working vocabulary
+French,mixed,7,2,32005,1088,101,97,0,0.0,0.061855670103092786,3.3448275862068964,pretrained unknown-token ID
+French,mostly_english,72,18,32005,1088,297,196,0,0.0,0.14795918367346939,1.9029126213592233,pretrained unknown-token ID
+French,mostly_french,267,66,32005,1088,787,1214,0,0.0,0.10214168039538715,2.3944773175542404,pretrained unknown-token ID
+French,mostly_pidgin,54,14,32005,1088,264,1006,0,0.0,0.013916500994035786,6.706666666666667,pretrained unknown-token ID
+Multilingual,mixed,7,2,119547,1169,98,80,0,0.0,0.1,2.7586206896551726,pretrained unknown-token ID
+Multilingual,mostly_english,72,18,119547,1169,298,149,0,0.0,0.22818791946308725,1.4466019417475728,pretrained unknown-token ID
+Multilingual,mostly_french,267,66,119547,1169,845,1188,0,0.0,0.11195286195286196,2.3431952662721893,pretrained unknown-token ID
+Multilingual,mostly_pidgin,54,14,119547,1169,256,876,0,0.0,0.02054794520547945,5.84,pretrained unknown-token ID

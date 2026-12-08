@@ -1,0 +1,6 @@
+﻿sample_id,language_label,original_text,cleaned_text,word,french_pieces,multilingual_pieces,unknown_present,max_pieces,what_went_wrong,possible_improvement
+TT0064,mostly_french,Tjr yde avec les bon plans 🙌🏾,tjr yde avec les bon plans emoji_raising_hands_medium dark_skin_tone,dark_skin_tone,▁d | ark | _ | s | kin | _ | ton | e,dark | _ | skin | _ | tone,False,8,,
+TT0036,mostly_french,on peut charger j'espère,on peut charger j'espère,j'espère,▁j | ' | espère,j | ' | es | ##p | ##ère,False,5,,
+TT0267,mostly_french,voilà une bonne sauce d'arachide,voilà une bonne sauce d'arachide,d'arachide,▁d | ' | a | rach | ide,d | ' | ara | ##chid | ##e,False,5,,
+TT0270,mostly_french,la sauce d’arachides que je vais faire avec Dieu seul sait🤣🤣🤣🤣🤣,la sauce d'arachides que je vais faire avec dieu seul sait emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,d'arachides,▁d | ' | a | rach | ides,d | ' | ara | ##chid | ##es,False,5,,
+TT0044,mostly_french,il y a tjrs le cabaret?,il y a tjrs le cabaret,tjrs,▁t | j | r | s,tj | ##rs,False,4,,

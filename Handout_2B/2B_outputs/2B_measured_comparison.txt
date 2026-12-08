@@ -1,0 +1,1 @@
+On the same 400 held-out entries, BPE_4000 produced 1.080 tokens per word, compared with 1.240 for multilingual BERT. That is 12.9% fewer tokens per word.

@@ -1,0 +1,91 @@
+﻿sample_id,text,language,actual,family_id,predicted,correct
+MM0298,The attendant wants my secret code sent as a voice message.,English,agent_misconduct,agent_misconduct_F25,agent_misconduct,True
+MM0014,Yesterday's transaction is pending and the money has not returned.,English,failed_transfer,failed_transfer_F04,failed_transfer,True
+MM0175,"Saved contact name no correct again, a pay other person.",Pidgin,wrong_recipient,wrong_recipient_F19,wrong_recipient,True
+MM0596,"Le solde gardé longtemps, does this wallet pay any interest?",Mixed,general_enquiry,general_enquiry_F25,general_enquiry,True
+MM0381,"Je peux consulter mon solde, mais mon code de validation est rejeté.",French,pin_account_access,pin_account_access_F21,pin_account_access,True
+MM0388,Perte signalée; I need my secure account access back.,Mixed,pin_account_access,pin_account_access_F22,pin_account_access,True
+MM0016,C'est en attente depuis hier; ma money never come back.,Mixed,failed_transfer,failed_transfer_F04,failed_transfer,True
+MM0336,"SIM enregistrée perdue, and I cannot authenticate anymore.",Mixed,pin_account_access,pin_account_access_F09,pin_account_access,True
+MM0521,Peut-on recevoir de l'argent d'un autre réseau?,French,general_enquiry,general_enquiry_F06,general_enquiry,True
+MM0598,Does this wallet pay any interest on the balance I keep?,English,general_enquiry,general_enquiry_F25,general_enquiry,True
+MM0583,Wetin a fit do make ma PIN remain secret?,Pidgin,general_enquiry,general_enquiry_F21,agent_misconduct,False
+MM0269,"Le service est disponible, pourtant on me fait payer une prétendue priorité.",French,agent_misconduct,agent_misconduct_F18,service_outage,False
+MM0584,"Pour protéger mon code, what precautions should I take?",Mixed,general_enquiry,general_enquiry_F21,general_enquiry,True
+MM0003,Dem markam successful but ma brother no receive the money.,Pidgin,failed_transfer,failed_transfer_F01,failed_transfer,True
+MM0396,"La vérification du visage échoue, so I cannot enter the wallet.",Mixed,pin_account_access,pin_account_access_F25,pin_account_access,True
+MM0476,"Les autres services passent, but this wallet fails for everyone.",Mixed,service_outage,service_outage_F19,service_outage,True
+MM0428,"Les appels passent, but the money-service menu does not.",Mixed,service_outage,service_outage_F07,failed_transfer,False
+MM0395,"Face check no di accept me, a no fit enter wallet.",Pidgin,pin_account_access,pin_account_access_F25,pin_account_access,True
+MM0296,Au comptoir on exige mon code in a voice message.,Mixed,agent_misconduct,agent_misconduct_F25,agent_misconduct,True
+MM0444,"Depuis midi tout le marché, no wallet service at all.",Mixed,service_outage,service_outage_F11,service_outage,True
+MM0495,Plenty shop payment code no di open since same time.,Pidgin,service_outage,service_outage_F25,service_outage,True
+MM0210,The operator kept part of my deposit without giving a receipt.,English,agent_misconduct,agent_misconduct_F03,agent_misconduct,True
+MM0426,"Calls work, but the financial service menu is down here.",English,service_outage,service_outage_F07,service_outage,True
+MM0517,Comment obtenir un relevé des opérations du mois dernier?,French,general_enquiry,general_enquiry_F05,general_enquiry,True
+MM0333,J'ai perdu la SIM associée et je ne peux plus m'authentifier.,French,pin_account_access,pin_account_access_F09,pin_account_access,True
+MM0159,"Number start same way, a no check the last part.",Pidgin,wrong_recipient,wrong_recipient_F15,wrong_recipient,True
+MM0173,J'ai envoyé au contact enregistré sous un nom devenu incorrect.,French,wrong_recipient,wrong_recipient_F19,wrong_recipient,True
+MM0295,Person for desk say a must share secret code for voice note.,Pidgin,agent_misconduct,agent_misconduct_F25,agent_misconduct,True
+MM0174,"My saved contact name was outdated, so I paid another person.",English,wrong_recipient,wrong_recipient_F19,wrong_recipient,True
+MM0387,"A report lost phone, now a want recover access safely.",Pidgin,pin_account_access,pin_account_access_F22,wrong_recipient,False
+MM0252,"Vérification d'identité à contourner, if I pay the attendant extra.",Mixed,agent_misconduct,agent_misconduct_F13,agent_misconduct,True
+MM0130,Two contacts share a name and I paid the wrong one.,English,wrong_recipient,wrong_recipient_F08,wrong_recipient,True
+MM0382,"I can see my balance, but my authorization PIN is rejected.",English,pin_account_access,pin_account_access_F21,pin_account_access,True
+MM0160,"Même début de numéro, but I missed the wrong ending.",Mixed,wrong_recipient,wrong_recipient_F15,wrong_recipient,True
+MM0474,"Other services work, but this wallet service fails for everyone here.",English,service_outage,service_outage_F19,service_outage,True
+MM0518,How do I request last month's transaction statement?,English,general_enquiry,general_enquiry_F05,general_enquiry,True
+MM0131,"Two contact get same name, a send give wrong one.",Pidgin,wrong_recipient,wrong_recipient_F08,wrong_recipient,True
+MM0198,"I know the recipient, but I chose them instead of the intended person.",English,wrong_recipient,wrong_recipient_F25,wrong_recipient,True
+MM0425,La voix fonctionne mais aucun menu financier ne répond ici.,French,service_outage,service_outage_F07,service_outage,True
+MM0015,"Since yesterday transaction di hang, ma money never come back.",Pidgin,failed_transfer,failed_transfer_F04,failed_transfer,True
+MM0441,Notre marché entier est sans service de portefeuille depuis midi.,French,service_outage,service_outage_F11,service_outage,True
+MM0427,"Call di pass, na money menu no di answer for here.",Pidgin,service_outage,service_outage_F07,service_outage,True
+MM0099,"Bank say dem send for ma wallet, money never enter.",Pidgin,failed_transfer,failed_transfer_F26,failed_transfer,True
+MM0581,Quelles précautions prendre pour garder mon code confidentiel?,French,general_enquiry,general_enquiry_F21,pin_account_access,False
+MM0582,What precautions should I take to keep my PIN private?,English,general_enquiry,general_enquiry_F21,general_enquiry,True
+MM0196,"Je connais le destinataire, but I selected the wrong person.",Mixed,wrong_recipient,wrong_recipient_F25,wrong_recipient,True
+MM0519,How a fit get list for last month transaction them?,Pidgin,general_enquiry,general_enquiry_F05,general_enquiry,True
+MM0082,"The deposit receipt is correct, but my balance has not updated.",English,failed_transfer,failed_transfer_F21,failed_transfer,True
+MM0211,"Man for kiosk hold part of ma deposit, no receipt.",Pidgin,agent_misconduct,agent_misconduct_F03,agent_misconduct,True
+MM0013,"Ça reste en attente depuis hier, sans retour dans mon portefeuille.",French,failed_transfer,failed_transfer_F04,general_enquiry,False
+MM0212,"Une partie du dépôt a été gardée, with no receipt.",Mixed,agent_misconduct,agent_misconduct_F03,agent_misconduct,True
+MM0084,"Le dépôt est enregistré, but my wallet balance never changed.",Mixed,failed_transfer,failed_transfer_F21,failed_transfer,True
+MM0523,This wallet fit receive money from other network?,Pidgin,general_enquiry,general_enquiry_F06,general_enquiry,True
+MM0158,The numbers start alike and I did not check the ending.,English,wrong_recipient,wrong_recipient_F15,wrong_recipient,True
+MM0384,"Le solde s'affiche, but my transaction PIN is rejected.",Mixed,pin_account_access,pin_account_access_F21,pin_account_access,True
+MM0083,"Dem record deposit fine, but ma balance never change.",Pidgin,failed_transfer,failed_transfer_F21,agent_misconduct,False
+MM0251,Person say if a add small money dem no go check ID.,Pidgin,agent_misconduct,agent_misconduct_F13,failed_transfer,False
+MM0176,Le contact enregistré était ancien; I paid the wrong person.,Mixed,wrong_recipient,wrong_recipient_F19,wrong_recipient,True
+MM0398,Face verification keeps failing and prevents wallet access.,English,pin_account_access,pin_account_access_F25,pin_account_access,True
+MM0271,"Service di work, but dem want priority fee before dem serve me.",Pidgin,agent_misconduct,agent_misconduct_F18,agent_misconduct,True
+MM0335,"Registered SIM don lost, a no fit verify myself again.",Pidgin,pin_account_access,pin_account_access_F09,pin_account_access,True
+MM0496,"Plusieurs codes marchands ne s'ouvrent plus, all since the same time.",Mixed,service_outage,service_outage_F25,service_outage,True
+MM0522,Can this wallet receive money from another network?,English,general_enquiry,general_enquiry_F06,general_enquiry,True
+MM0385,J'ai signalé la perte du téléphone et souhaite rétablir mon accès sécurisé.,French,pin_account_access,pin_account_access_F22,wrong_recipient,False
+MM0250,The attendant offered to skip identification if I paid extra.,English,agent_misconduct,agent_misconduct_F13,agent_misconduct,True
+MM0002,"Transfer says successful, but my brother's wallet is still empty.",English,failed_transfer,failed_transfer_F01,pin_account_access,False
+MM0443,"Since midday, wallet service no di work for whole market.",Pidgin,service_outage,service_outage_F11,service_outage,True
+MM0209,Le monsieur a gardé une partie de mon dépôt sans reçu.,French,agent_misconduct,agent_misconduct_F03,agent_misconduct,True
+MM0386,I reported my lost phone and need secure wallet access restored.,English,pin_account_access,pin_account_access_F22,pin_account_access,True
+MM0475,"Other service di work, na this wallet one fail for all man.",Pidgin,service_outage,service_outage_F19,service_outage,True
+MM0334,I lost the registered SIM and can no longer authenticate.,English,pin_account_access,pin_account_access_F09,service_outage,False
+MM0524,"Depuis un autre réseau, can someone send to this wallet?",Mixed,general_enquiry,general_enquiry_F06,general_enquiry,True
+MM0473,"Les comptes de plusieurs opérateurs fonctionnent, sauf ce service-ci pour tous.",French,service_outage,service_outage_F19,service_outage,True
+MM0442,Wallet services have been unavailable across our market since midday.,English,service_outage,service_outage_F11,service_outage,True
+MM0100,"La banque a envoyé l'argent, but it never reached my wallet.",Mixed,failed_transfer,failed_transfer_F26,failed_transfer,True
+MM0097,"La banque annonce le virement vers mon portefeuille, il reste vide.",French,failed_transfer,failed_transfer_F26,agent_misconduct,False
+MM0195,"A sabi the person, but no be yi a be want pay.",Pidgin,wrong_recipient,wrong_recipient_F25,wrong_recipient,True
+MM0249,On m'a proposé de payer davantage pour éviter la vérification d'identité.,French,agent_misconduct,agent_misconduct_F13,general_enquiry,False
+MM0272,"Le service fonctionne, but they demand a priority payment.",Mixed,agent_misconduct,agent_misconduct_F18,failed_transfer,False
+MM0132,Deux contacts portent le même nom; I chose the wrong one.,Mixed,wrong_recipient,wrong_recipient_F08,wrong_recipient,True
+MM0129,"Deux contacts ont le même prénom, j'ai payé le mauvais.",French,wrong_recipient,wrong_recipient_F08,wrong_recipient,True
+MM0498,Merchant payment codes stopped opening in several shops at once.,English,service_outage,service_outage_F25,service_outage,True
+MM0081,Le dépôt enregistré au guichet manque encore dans mon solde.,French,failed_transfer,failed_transfer_F21,agent_misconduct,False
+MM0001,"Le transfert est marqué réussi, mais mon frère n'a rien reçu.",French,failed_transfer,failed_transfer_F01,wrong_recipient,False
+MM0383,"A fit see balance, but ma validation code no di pass.",Pidgin,pin_account_access,pin_account_access_F21,pin_account_access,True
+MM0157,"Le numéro commence pareil, je n'ai pas vérifié la fin.",French,wrong_recipient,wrong_recipient_F15,wrong_recipient,True
+MM0595,"Money weh a keep for wallet fit get interest, or na just saving?",Pidgin,general_enquiry,general_enquiry_F25,general_enquiry,True
+MM0520,"Pour le relevé du mois passé, what should I do?",Mixed,general_enquiry,general_enquiry_F05,general_enquiry,True
+MM0270,"The counter is operating, but I am charged for imaginary priority access.",English,agent_misconduct,agent_misconduct_F18,agent_misconduct,True
+MM0004,"Le transfert affiche réussi, but my brother received nothing.",Mixed,failed_transfer,failed_transfer_F01,failed_transfer,True

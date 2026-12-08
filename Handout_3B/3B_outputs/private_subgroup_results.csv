@@ -1,0 +1,19 @@
+﻿grouping,group,n,genuine_reference_n,suspected_scam_n,false_positives,false_positive_rate,scam_recall
+country,Cameroon,14,8,6,1,0.125,1.0
+country,Egypt,7,7,0,0,0.0,
+country,Kenya,10,0,10,0,,0.7
+country,Mauritius,1,1,0,0,0.0,
+country,Nigeria,15,4,11,0,0.0,0.8181818181818182
+country,South Africa,27,18,9,0,0.0,0.4444444444444444
+country,Sudan,1,1,0,0,0.0,
+language,English,58,31,27,0,0.0,0.6296296296296297
+language,English/French (review),6,0,6,0,,1.0
+language,French,8,8,0,1,0.125,
+language,en,3,0,3,0,,1.0
+source_dataset,AfriScam real_world Employment fraud,3,0,3,0,,1.0
+source_dataset,Africa Check quoted advert,27,0,27,0,,0.6296296296296297
+source_dataset,EMSCAD African-location subset,11,11,0,0,0.0,
+source_dataset,FNE Cameroon,8,8,0,1,0.125,
+source_dataset,Moniepoint official Greenhouse board,4,4,0,0,0.0,
+source_dataset,Stop Arnaque 237 curator excerpt,6,0,6,0,,1.0
+source_dataset,Takealot Group official Greenhouse board,16,16,0,0,0.0,

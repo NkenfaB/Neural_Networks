@@ -1,0 +1,37 @@
+HARDEST STAGE
+
+For our simulated service, Stage 4—responding or referring—is the
+hardest. Identifying a question is not enough: the system also needs
+current, approved information and a reliable referral destination.
+
+Registration deadlines, document requirements and scholarship
+information may change. An outdated standard response could mislead
+students even when the enquiry was correctly categorised.
+
+This is a design judgement based on our simulated workflow,
+not a finding confirmed through a staff interview.
+
+FEASIBILITY VERDICT
+
+VERDICT: BUILD A NARROWER VERSION
+
+Start with an English-and-French FAQ assistant covering registration,
+required documents, fee-payment procedures, student ID cards,
+accommodation, scholarships and request submission.
+
+Use only approved standard responses maintained by the responsible
+office. Refer personal cases, exceptions, unclear enquiries and
+requests without an approved answer to staff.
+
+The assistant should not decide scholarship eligibility, approve
+late registration, allocate accommodation or resolve payment disputes.
+
+Our simulated dataset contains 16 routine enquiries and 14 staff
+referrals. These counts illustrate the proposed boundary; they do
+not measure the proportion of real enquiries that could be automated.
+
+Before implementation, staff must validate the workflow, approve
+the responses and agree who will keep information current.
+
+This design could reduce repetitive answering, but we have not
+measured time savings, costs or staffing effects.

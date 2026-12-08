@@ -1,0 +1,19 @@
+{
+  "random_state": 42,
+  "working_comments": 400,
+  "heldout_comments": 100,
+  "model_ids": {
+    "French": "almanach/camembert-base",
+    "Multilingual": "google-bert/bert-base-multilingual-cased"
+  },
+  "package_versions": {
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "transformers": "4.44.2",
+    "tokenizers": "0.19.1",
+    "sentencepiece": "0.2.3",
+    "emoji": "2.16.0",
+    "regex": "2026.11.23"
+  },
+  "shared_source_videos": 23
+}

@@ -1,0 +1,417 @@
+﻿sample_id,language_label,original_text,cleaned_text,word,french_pieces,multilingual_pieces,unknown_present,max_pieces
+TT0064,mostly_french,Tjr yde avec les bon plans 🙌🏾,tjr yde avec les bon plans emoji_raising_hands_medium dark_skin_tone,dark_skin_tone,▁d | ark | _ | s | kin | _ | ton | e,dark | _ | skin | _ | tone,False,8
+TT0036,mostly_french,on peut charger j'espère,on peut charger j'espère,j'espère,▁j | ' | espère,j | ' | es | ##p | ##ère,False,5
+TT0267,mostly_french,voilà une bonne sauce d'arachide,voilà une bonne sauce d'arachide,d'arachide,▁d | ' | a | rach | ide,d | ' | ara | ##chid | ##e,False,5
+TT0270,mostly_french,la sauce d’arachides que je vais faire avec Dieu seul sait🤣🤣🤣🤣🤣,la sauce d'arachides que je vais faire avec dieu seul sait emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,d'arachides,▁d | ' | a | rach | ides,d | ' | ara | ##chid | ##es,False,5
+TT0044,mostly_french,il y a tjrs le cabaret?,il y a tjrs le cabaret,tjrs,▁t | j | r | s,tj | ##rs,False,4
+TT0045,mostly_french,le ndolè et les spaghettis comment ?,le ndolè et les spaghettis comment,spaghettis,▁spaghetti | s,sp | ##agh | ##etti | ##s,False,4
+TT0150,mostly_french,la livreuse n’est pas professionnel. Elle rit pourqoui?😂😂😂,la livreuse n'est pas professionnel elle rit pourqoui emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,pourqoui,▁pour | q | oui,pour | ##q | ##ou | ##i,False,4
+TT0184,mostly_english,The gentleman,the gentleman,gentleman,▁ | gent | le | man,gent | ##leman,False,4
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,seriously,▁se | r | ious | ly,seriously,False,4
+TT0315,mostly_french,j'ib,j'ib,j'ib,▁j | ' | ib,j | ' | i | ##b,False,4
+TT0331,mostly_french,laisse le numéro pour que j'aille à la boutique,laisse le numéro pour que j'aille à la boutique,j'aille,▁j | ' | aille,j | ' | ail | ##le,False,4
+TT0362,mostly_french,jt'm ❤️toujours,jt'm emoji_red_heart toujours,jt'm,▁j | t | ' | m,j | ##t | ' | m,False,4
+TT0381,mostly_french,Bonjour svp vous vendez la lace frontale360?,bonjour svp vous vendez la lace frontale360,frontale360,▁frontale | 360,frontal | ##e | ##36 | ##0,False,4
+TT0392,mostly_french,Ne met pas le deo sur l’habit frero,ne met pas le deo sur l'habit frero,l'habit,▁l | ' | habit,l | ' | hab | ##it,False,4
+TT0408,mostly_french,L’envie de taguer des gens 🤣👋🏽,l'envie de taguer des gens emoji_rolling_on_the_floor_laughing emoji_waving_hand_medium_skin_tone,l'envie,▁l | ' | envie,l | ' | en | ##vie,False,4
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,quelqu'un,▁quelqu | ' | un,quel | ##qu | ' | un,False,4
+TT0005,mostly_french,on peut emballer?,on peut emballer,emballer,▁emb | aller,em | ##ball | ##er,False,3
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,c'est,▁c | ' | est,c | ' | est,False,3
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,l'info,▁l | ' | info,l | ' | info,False,3
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,j'y,▁j | ' | y,j | ' | y,False,3
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,c'était,▁c | ' | était,c | ' | était,False,3
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,magnifique,▁magnifique,mag | ##ni | ##fique,False,3
+TT0041,mostly_french,Tu gouttais seulement?😭😭,tu gouttais seulement emoji_loudly_crying_face emoji_loudly_crying_face,gouttais,▁gout | tais,go | ##utta | ##is,False,3
+TT0045,mostly_french,le ndolè et les spaghettis comment ?,le ndolè et les spaghettis comment,ndolè,▁n | dol | è,n | ##dol | ##è,False,3
+TT0048,mostly_french,la prochaine fois invite moi,la prochaine fois invite moi,prochaine,▁prochaine,pro | ##cha | ##ine,False,3
+TT0060,mostly_english,Are drinks included?,are drinks included,drinks,▁d | rink | s,drink | ##s,False,3
+TT0060,mostly_english,Are drinks included?,are drinks included,included,▁inclu | de | d,included,False,3
+TT0064,mostly_french,Tjr yde avec les bon plans 🙌🏾,tjr yde avec les bon plans emoji_raising_hands_medium dark_skin_tone,tjr,▁t | j | r,tj | ##r,False,3
+TT0102,mostly_pidgin,Na really herrrrh😂😂😂😂😂😂,na really herrh emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,herrh,▁her | r | h,her | ##r | ##h,False,3
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,auntie,▁au | nt | ie,aun | ##tie,False,3
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,dunno,▁d | un | no,dun | ##no,False,3
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,buea,▁bu | e | a,bu | ##ea,False,3
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,bamenda,▁ba | men | da,ba | ##mend | ##a,False,3
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,spoil,▁s | po | il,sp | ##oi | ##l,False,3
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,eeh,▁e | e | h,ee | ##h,False,3
+TT0150,mostly_french,la livreuse n’est pas professionnel. Elle rit pourqoui?😂😂😂,la livreuse n'est pas professionnel elle rit pourqoui emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,n'est,▁n | ' | est,n | ' | est,False,3
+TT0165,mostly_pidgin,<NAME> short so yi be short of words 😂,<name> short so yi be short of words emoji_face_with_tears_of_joy,words,▁ | word | s,words,False,3
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,channel,▁ | chan | nel,channel,False,3
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,these,▁the | s | e,these,False,3
+TT0174,mostly_pidgin,I go laugh God no de tiktok 😂,i go laugh god no de tiktok emoji_face_with_tears_of_joy,tiktok,▁ti | kt | ok,tik | ##tok,False,3
+TT0224,mostly_english,please where exactly in Yaounde?,please where exactly in yaounde,please,▁ | ple | ase,pl | ##eas | ##e,False,3
+TT0224,mostly_english,please where exactly in Yaounde?,please where exactly in yaounde,yaounde,▁ya | ound | e,yao | ##unde,False,3
+TT0234,mostly_french,J’en avais besoin merci beaucoup ❤️,j'en avais besoin merci beaucoup emoji_red_heart,j'en,▁j | ' | en,j | ' | en,False,3
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,mamayo,▁ma | ma | yo,mama | ##yo,False,3
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,you're,▁you | ' | re,you | ' | re,False,3
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,don't,▁don | ' | t,don | ' | t,False,3
+TT0263,mostly_english,he does retails too?,he does retails too,retails,▁re | tail | s,retail | ##s,False,3
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,ehee,▁eh | e | e,ehe | ##e,False,3
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,womeii,▁wo | me | ii,wo | ##mei | ##i,False,3
+TT0289,mostly_pidgin,no na that rice di confuse ei 😂😂😂,no na that rice di confuse ei emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,confuse,▁confus | e,con | ##fus | ##e,False,3
+TT0292,mostly_pidgin,<NAME> sef di try all way for hold yiself 😂😂😂,<name> sef di try all way for hold yiself emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,yiself,▁y | is | elf,yi | ##self,False,3
+TT0293,mixed,the way am seeing the experience ei make me go ahead ahead 😳😂😂😅,the way am seeing the experience ei make me go ahead ahead emoji_flushed_face emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_grinning_face_with_sweat,seeing,▁se | e | ing,seeing,False,3
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,inversé,▁inversé,in | ##vers | ##é,False,3
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,qu'elles,▁qu | ' | elles,qu | ' | elles,False,3
+TT0312,mostly_french,vous livrer au Burkina,vous livrer au burkina,burkina,▁bur | kin | a,bu | ##rkin | ##a,False,3
+TT0322,mostly_french,ma goooo t'es tellement belle,ma goo t'es tellement belle,t'es,▁t | ' | es,t | ' | es,False,3
+TT0324,mostly_french,Vous avez aussi les laptop gaming?,vous avez aussi les laptop gaming,laptop,▁la | p | top,lap | ##top,False,3
+TT0339,mostly_french,chaussures la c'est a combien ?,chaussures la c'est a combien,chaussures,▁chaussures,cha | ##uss | ##ures,False,3
+TT0351,mostly_french,Boutique où ?ou est ce qu on peut en avoir ici au Cameroun svp,boutique où ou est ce qu on peut en avoir ici au cameroun svp,cameroun,▁cam | ero | un,came | ##rou | ##n,False,3
+TT0355,mostly_french,Avec la chaussure ?😔,avec la chaussure emoji_pensive_face,chaussure,▁chaussure,cha | ##uss | ##ure,False,3
+TT0371,mostly_english,we're are you located,we're are you located,we're,▁we | ' | re,we | ' | re,False,3
+TT0371,mostly_english,we're are you located,we're are you located,located,▁l | oc | ated,located,False,3
+TT0381,mostly_french,Bonjour svp vous vendez la lace frontale360?,bonjour svp vous vendez la lace frontale360,bonjour,▁bonjour,bon | ##jou | ##r,False,3
+TT0385,mostly_french,Bonsoir s’il vous plaît vous ouvrez le dimanche ?,bonsoir s'il vous plaît vous ouvrez le dimanche,s'il,▁s | ' | il,s | ' | il,False,3
+TT0389,mostly_french,10mil cest pour les 3 boules?,10mil cest pour les 3 boules,10mil,▁10 | m | il,10 | ##mil,False,3
+TT0398,mostly_french,Moi je n’aime pas mettre le deo sur ma peau,moi je n'aime pas mettre le deo sur ma peau,n'aime,▁n | ' | aime,n | ' | aime,False,3
+TT0404,mostly_french,Et ils n’ont même pas honte 😒,et ils n'ont même pas honte emoji_unamused_face,n'ont,▁n | ' | ont,n | ' | ont,False,3
+TT0410,mostly_french,Intéressant mais le prix là ment trop,intéressant mais le prix là ment trop,intéressant,▁intéressant,int | ##ére | ##ssant,False,3
+TT0422,mostly_french,Douala ?,douala,douala,▁d | ou | ala,doua | ##la,False,3
+TT0424,mostly_french,intéressé,intéressé,intéressé,▁intéressé,int | ##ére | ##ssé,False,3
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,d'abord,▁d | ' | abord,d | ' | abord,False,3
+TT0450,mostly_french,dc c'est moi seule qui trouve jolie ta perruque Quoi 😂😂😂😂😂,dc c'est moi seule qui trouve jolie ta perruque quoi emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,perruque,▁perruque,per | ##ru | ##que,False,3
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,recommande,▁recommande,re | ##com | ##mande,False,3
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,m'a,▁m | ' | a,m | ' | a,False,3
+TT0463,mostly_french,J’utilise un iPhone XR qui peut repasser vos perruques,j'utilise un iphone xr qui peut repasser vos perruques,j'utilise,▁j | ' | utilise,j | ' | utilise,False,3
+TT0463,mostly_french,J’utilise un iPhone XR qui peut repasser vos perruques,j'utilise un iphone xr qui peut repasser vos perruques,repasser,▁repasser,rep | ##asse | ##r,False,3
+TT0463,mostly_french,J’utilise un iPhone XR qui peut repasser vos perruques,j'utilise un iphone xr qui peut repasser vos perruques,perruques,▁perruque | s,per | ##ru | ##ques,False,3
+TT0488,mostly_french,suis interressé,suis interressé,interressé,▁inter | re | ssé,inter | ##ress | ##é,False,3
+TT0494,mostly_french,le soleil d'hier lundi c'était seulement la rencune 🤣🤣,le soleil d'hier lundi c'était seulement la rencune emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,d'hier,▁d | ' | hier,d | ' | hier,False,3
+TT0494,mostly_french,le soleil d'hier lundi c'était seulement la rencune 🤣🤣,le soleil d'hier lundi c'était seulement la rencune emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,rencune,▁ren | c | une,ren | ##cun | ##e,False,3
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,sers,▁s | ers,ser | ##s,False,2
+TT0015,mostly_french,ma chérie jure que c'est 5k,ma chérie jure que c'est 5k,chérie,▁chérie,ch | ##érie,False,2
+TT0015,mostly_french,ma chérie jure que c'est 5k,ma chérie jure que c'est 5k,5k,▁5 | k,5 | ##k,False,2
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,étais,▁étais,éta | ##is,False,2
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,fermé,▁fermé,fer | ##mé,False,2
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,buffet,▁buffet,bu | ##ffet,False,2
+TT0029,mostly_french,6 tours massah 😳 🥰,6 tours massah emoji_flushed_face emoji_smiling_face_with_hearts,massah,▁mass | ah,massa | ##h,False,2
+TT0035,mostly_french,on fait comment pour vous joindre ib?,on fait comment pour vous joindre ib,joindre,▁joindre,join | ##dre,False,2
+TT0035,mostly_french,on fait comment pour vous joindre ib?,on fait comment pour vous joindre ib,ib,▁ | ib,i | ##b,False,2
+TT0036,mostly_french,on peut charger j'espère,on peut charger j'espère,charger,▁charger,charge | ##r,False,2
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,yde,▁y | de,y | ##de,False,2
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,dla,▁d | la,dla,False,2
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,svp,▁svp,sv | ##p,False,2
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,préciser,▁préciser,précise | ##r,False,2
+TT0044,mostly_french,il y a tjrs le cabaret?,il y a tjrs le cabaret,cabaret,▁cabaret,ca | ##baret,False,2
+TT0048,mostly_french,la prochaine fois invite moi,la prochaine fois invite moi,invite,▁invite,in | ##vite,False,2
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,demain,▁demain,dem | ##ain,False,2
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,voulant,▁voulant,vo | ##ulant,False,2
+TT0083,mostly_french,Ta manger 5000 milles comme ça,ta manger 5000 milles comme ça,manger,▁manger,mange | ##r,False,2
+TT0083,mostly_french,Ta manger 5000 milles comme ça,ta manger 5000 milles comme ça,milles,▁mille | s,milles,False,2
+TT0088,mostly_french,Les enfants payent combien,les enfants payent combien,payent,▁paye | nt,pay | ##ent,False,2
+TT0088,mostly_french,Les enfants payent combien,les enfants payent combien,combien,▁combien,com | ##bien,False,2
+TT0102,mostly_pidgin,Na really herrrrh😂😂😂😂😂😂,na really herrh emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,really,▁re | ally,really,False,2
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,heard,▁he | ard,heard,False,2
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,where,▁ | where,where,False,2
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,they,▁the | y,they,False,2
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,exactly,▁exact | ly,exactly,False,2
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,stopby,▁stop | by,stop | ##by,False,2
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,today,▁to | day,today,False,2
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,now,▁n | ow,now,False,2
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,ie,▁ | ie,ie,False,2
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,reach,▁re | ach,reach,False,2
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,una,▁un | a,una,False,2
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,song,▁son | g,song,False,2
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,sais,▁sais,sai | ##s,False,2
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,booster,▁booster,bo | ##oster,False,2
+TT0150,mostly_french,la livreuse n’est pas professionnel. Elle rit pourqoui?😂😂😂,la livreuse n'est pas professionnel elle rit pourqoui emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,livreuse,▁livre | use,livre | ##use,False,2
+TT0152,mostly_french,publicité,publicité,publicité,▁publicité,public | ##ité,False,2
+TT0165,mostly_pidgin,<NAME> short so yi be short of words 😂,<name> short so yi be short of words emoji_face_with_tears_of_joy,yi,▁y | i,yi,False,2
+TT0169,mostly_french,explique moi cmt installé photoshop,explique moi cmt installé photoshop,cmt,▁cm | t,cm | ##t,False,2
+TT0169,mostly_french,explique moi cmt installé photoshop,explique moi cmt installé photoshop,photoshop,▁photo | shop,photos | ##hop,False,2
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,explain,▁exp | lain,explain,False,2
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,designs,▁design | s,designs,False,2
+TT0174,mostly_pidgin,I go laugh God no de tiktok 😂,i go laugh god no de tiktok emoji_face_with_tears_of_joy,laugh,▁la | ugh,lau | ##gh,False,2
+TT0174,mostly_pidgin,I go laugh God no de tiktok 😂,i go laugh god no de tiktok emoji_face_with_tears_of_joy,god,▁go | d,god,False,2
+TT0177,mostly_pidgin,🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣 ma no talk because wanna like make people talk 🤣🤣,emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing ma no talk because wanna like make people talk emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,because,▁ | because,because,False,2
+TT0177,mostly_pidgin,🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣 ma no talk because wanna like make people talk 🤣🤣,emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing ma no talk because wanna like make people talk emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,wanna,▁w | anna,wa | ##nna,False,2
+TT0178,mostly_pidgin,Waket don change 😂,waket don change emoji_face_with_tears_of_joy,waket,▁wa | ket,wake | ##t,False,2
+TT0189,mostly_pidgin,bro na life 🧬🤣🤣,bro na life emoji_dna emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,life,▁ | life,life,False,2
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,them,▁the | m,them,False,2
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,promise,▁promis | e,promise,False,2
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,iphone,▁iphone,i | ##phone,False,2
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,lost,▁l | ost,lost,False,2
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,airport,▁air | port,airport,False,2
+TT0214,mostly_pidgin,😂😂😂all man don wise true true,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy all man don wise true true,wise,▁w | ise,wise,False,2
+TT0214,mostly_pidgin,😂😂😂all man don wise true true,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy all man don wise true true,true,▁tru | e,true,False,2
+TT0218,mostly_english,How much for a plate,how much for a plate,how,▁h | ow,how,False,2
+TT0218,mostly_english,How much for a plate,how much for a plate,much,▁m | uch,much,False,2
+TT0234,mostly_french,J’en avais besoin merci beaucoup ❤️,j'en avais besoin merci beaucoup emoji_red_heart,avais,▁avais,av | ##ais,False,2
+TT0236,mostly_english,Mice,mice,mice,▁mi | ce,mic | ##e,False,2
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,mean,▁me | an,mean,False,2
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,absolute,▁absolu | te,absolute,False,2
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,ask,▁a | sk,ask,False,2
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,money,▁mon | ey,money,False,2
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,yet,▁y | et,yet,False,2
+TT0263,mostly_english,he does retails too?,he does retails too,does,▁do | es,does,False,2
+TT0263,mostly_english,he does retails too?,he does retails too,too,▁ | too,too,False,2
+TT0267,mostly_french,voilà une bonne sauce d'arachide,voilà une bonne sauce d'arachide,voilà,▁voilà,voi | ##là,False,2
+TT0267,mostly_french,voilà une bonne sauce d'arachide,voilà une bonne sauce d'arachide,sauce,▁sauce,sau | ##ce,False,2
+TT0270,mostly_french,la sauce d’arachides que je vais faire avec Dieu seul sait🤣🤣🤣🤣🤣,la sauce d'arachides que je vais faire avec dieu seul sait emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,vais,▁vais,vai | ##s,False,2
+TT0282,mostly_pidgin,😂😂😂 God abeg 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy god abeg emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,abeg,▁ab | eg,ab | ##eg,False,2
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,waty,▁wa | ty,wat | ##y,False,2
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,nor,▁n | or,nor,False,2
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,why,▁w | hy,why,False,2
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,dey,▁de | y,de | ##y,False,2
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,give,▁g | ive,give,False,2
+TT0289,mostly_pidgin,no na that rice di confuse ei 😂😂😂,no na that rice di confuse ei emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,rice,▁ | rice,rice,False,2
+TT0289,mostly_pidgin,no na that rice di confuse ei 😂😂😂,no na that rice di confuse ei emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,ei,▁ | ei,ei,False,2
+TT0292,mostly_pidgin,<NAME> sef di try all way for hold yiself 😂😂😂,<name> sef di try all way for hold yiself emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,sef,▁se | f,sef,False,2
+TT0292,mostly_pidgin,<NAME> sef di try all way for hold yiself 😂😂😂,<name> sef di try all way for hold yiself emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,try,▁ | try,try,False,2
+TT0292,mostly_pidgin,<NAME> sef di try all way for hold yiself 😂😂😂,<name> sef di try all way for hold yiself emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,way,▁ | way,way,False,2
+TT0292,mostly_pidgin,<NAME> sef di try all way for hold yiself 😂😂😂,<name> sef di try all way for hold yiself emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,hold,▁ | hold,hold,False,2
+TT0293,mixed,the way am seeing the experience ei make me go ahead ahead 😳😂😂😅,the way am seeing the experience ei make me go ahead ahead emoji_flushed_face emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_grinning_face_with_sweat,ahead,▁a | head,ahead,False,2
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,droites,▁droite | s,droite | ##s,False,2
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,pouvais,▁pouvais,pou | ##vais,False,2
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,puissent,▁puissent,puisse | ##nt,False,2
+TT0312,mostly_french,vous livrer au Burkina,vous livrer au burkina,livrer,▁livrer,livre | ##r,False,2
+TT0322,mostly_french,ma goooo t'es tellement belle,ma goo t'es tellement belle,goo,▁go | o,go | ##o,False,2
+TT0322,mostly_french,ma goooo t'es tellement belle,ma goo t'es tellement belle,tellement,▁tellement,telle | ##ment,False,2
+TT0323,mostly_french,salut je veux la 14 pro,salut je veux la 14 pro,veux,▁veux,veu | ##x,False,2
+TT0324,mostly_french,Vous avez aussi les laptop gaming?,vous avez aussi les laptop gaming,avez,▁avez,ave | ##z,False,2
+TT0324,mostly_french,Vous avez aussi les laptop gaming?,vous avez aussi les laptop gaming,gaming,▁ | gaming,ga | ##ming,False,2
+TT0331,mostly_french,laisse le numéro pour que j'aille à la boutique,laisse le numéro pour que j'aille à la boutique,boutique,▁boutique,bout | ##ique,False,2
+TT0373,mostly_english,Waw 🥰 your work is neat,waw emoji_smiling_face_with_hearts your work is neat,waw,▁wa | w,wa | ##w,False,2
+TT0373,mostly_english,Waw 🥰 your work is neat,waw emoji_smiling_face_with_hearts your work is neat,neat,▁ne | at,ne | ##at,False,2
+TT0376,mostly_english,nice hair,nice hair,nice,▁nice,nic | ##e,False,2
+TT0376,mostly_english,nice hair,nice hair,hair,▁h | air,hair,False,2
+TT0381,mostly_french,Bonjour svp vous vendez la lace frontale360?,bonjour svp vous vendez la lace frontale360,vendez,▁vend | ez,vende | ##z,False,2
+TT0381,mostly_french,Bonjour svp vous vendez la lace frontale360?,bonjour svp vous vendez la lace frontale360,lace,▁la | ce,lac | ##e,False,2
+TT0385,mostly_french,Bonsoir s’il vous plaît vous ouvrez le dimanche ?,bonsoir s'il vous plaît vous ouvrez le dimanche,bonsoir,▁bonsoir,bons | ##oir,False,2
+TT0385,mostly_french,Bonsoir s’il vous plaît vous ouvrez le dimanche ?,bonsoir s'il vous plaît vous ouvrez le dimanche,plaît,▁plaît,pla | ##ît,False,2
+TT0385,mostly_french,Bonsoir s’il vous plaît vous ouvrez le dimanche ?,bonsoir s'il vous plaît vous ouvrez le dimanche,ouvrez,▁ouvre | z,ouvre | ##z,False,2
+TT0389,mostly_french,10mil cest pour les 3 boules?,10mil cest pour les 3 boules,cest,▁c | est,ces | ##t,False,2
+TT0389,mostly_french,10mil cest pour les 3 boules?,10mil cest pour les 3 boules,boules,▁boules,bou | ##les,False,2
+TT0392,mostly_french,Ne met pas le deo sur l’habit frero,ne met pas le deo sur l'habit frero,deo,▁de | o,deo,False,2
+TT0392,mostly_french,Ne met pas le deo sur l’habit frero,ne met pas le deo sur l'habit frero,frero,▁fr | ero,fr | ##ero,False,2
+TT0394,mostly_french,On ne met pas le parfum sur l’habit 😭,on ne met pas le parfum sur l'habit emoji_loudly_crying_face,parfum,▁parfum,par | ##fum,False,2
+TT0400,mostly_french,Le parfum ou deo c’est pour les vêtements famille ?,le parfum ou deo c'est pour les vêtements famille,vêtements,▁vêtements,v | ##êtements,False,2
+TT0404,mostly_french,Et ils n’ont même pas honte 😒,et ils n'ont même pas honte emoji_unamused_face,honte,▁honte,hon | ##te,False,2
+TT0408,mostly_french,L’envie de taguer des gens 🤣👋🏽,l'envie de taguer des gens emoji_rolling_on_the_floor_laughing emoji_waving_hand_medium_skin_tone,taguer,▁ta | guer,tag | ##uer,False,2
+TT0410,mostly_french,Intéressant mais le prix là ment trop,intéressant mais le prix là ment trop,ment,▁ | ment,ment,False,2
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,viande,▁viande,via | ##nde,False,2
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,mil,▁m | il,mil,False,2
+TT0450,mostly_french,dc c'est moi seule qui trouve jolie ta perruque Quoi 😂😂😂😂😂,dc c'est moi seule qui trouve jolie ta perruque quoi emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,dc,▁d | c,d | ##c,False,2
+TT0450,mostly_french,dc c'est moi seule qui trouve jolie ta perruque Quoi 😂😂😂😂😂,dc c'est moi seule qui trouve jolie ta perruque quoi emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,jolie,▁jolie,jo | ##lie,False,2
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,pareil,▁pareil,pare | ##il,False,2
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,sors,▁sors,sor | ##s,False,2
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,achat,▁achat,ach | ##at,False,2
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,viendra,▁viendra,vien | ##dra,False,2
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,acheter,▁acheter,ach | ##eter,False,2
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,vendeur,▁vendeur,vende | ##ur,False,2
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,hein,▁hein,he | ##in,False,2
+TT0460,mostly_french,Genre si tu as le 11 on ne te filme pas ? lol,genre si tu as le 11 on ne te filme pas lol,as,▁a | s,as,False,2
+TT0460,mostly_french,Genre si tu as le 11 on ne te filme pas ? lol,genre si tu as le 11 on ne te filme pas lol,filme,▁film | e,filme,False,2
+TT0460,mostly_french,Genre si tu as le 11 on ne te filme pas ? lol,genre si tu as le 11 on ne te filme pas lol,lol,▁lol,lo | ##l,False,2
+TT0463,mostly_french,J’utilise un iPhone XR qui peut repasser vos perruques,j'utilise un iphone xr qui peut repasser vos perruques,xr,▁x | r,x | ##r,False,2
+TT0468,mostly_french,Vous allez nous dire la vérité un jour,vous allez nous dire la vérité un jour,allez,▁allez,alle | ##z,False,2
+TT0494,mostly_french,le soleil d'hier lundi c'était seulement la rencune 🤣🤣,le soleil d'hier lundi c'était seulement la rencune emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,lundi,▁lundi,lu | ##ndi,False,2
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,blend,▁bl | end,ble | ##nd,False,2
+TT0005,mostly_french,on peut emballer?,on peut emballer,on,▁on,on,False,1
+TT0005,mostly_french,on peut emballer?,on peut emballer,peut,▁peut,peut,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,la,▁la,la,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,manière,▁manière,manière,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,que,▁que,que,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,tu,▁tu,tu,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,te,▁te,te,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,interdit,▁interdit,interdit,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,de,▁de,de,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,construire,▁construire,construire,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,les,▁les,les,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,montagnes,▁montagnes,montagnes,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,avec,▁avec,avec,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,ses,▁ses,ses,False,1
+TT0013,mostly_french,La manière que tu te sers la c'est interdit de construire les montagnes avec ses plats ?,la manière que tu te sers la c'est interdit de construire les montagnes avec ses plats,plats,▁plats,plats,False,1
+TT0015,mostly_french,ma chérie jure que c'est 5k,ma chérie jure que c'est 5k,ma,▁ma,ma,False,1
+TT0015,mostly_french,ma chérie jure que c'est 5k,ma chérie jure que c'est 5k,jure,▁jure,jure,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci,▁merci,merci,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,pour,▁pour,pour,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,sa,▁sa,sa,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,fait,▁fait,fait,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,trois,▁trois,trois,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,semaines,▁semaines,semaines,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,et,▁et,et,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,en,▁en,en,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,ce,▁ce,ce,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,concerne,▁concerne,concerne,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,le,▁le,le,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,qualité,▁qualité,qualité,False,1
+TT0028,mostly_french,Merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,merci pour l'info j'y étais sa fait trois semaines et c'était fermé en ce concerne le buffet qualité prix magnifique,prix,▁prix,prix,False,1
+TT0029,mostly_french,6 tours massah 😳 🥰,6 tours massah emoji_flushed_face emoji_smiling_face_with_hearts,tours,▁tours,tours,False,1
+TT0033,mostly_french,C’est tout les jours?,c'est tout les jours,tout,▁tout,tout,False,1
+TT0033,mostly_french,C’est tout les jours?,c'est tout les jours,jours,▁jours,jours,False,1
+TT0035,mostly_french,on fait comment pour vous joindre ib?,on fait comment pour vous joindre ib,comment,▁comment,comment,False,1
+TT0035,mostly_french,on fait comment pour vous joindre ib?,on fait comment pour vous joindre ib,vous,▁vous,vous,False,1
+TT0041,mostly_french,Tu gouttais seulement?😭😭,tu gouttais seulement emoji_loudly_crying_face emoji_loudly_crying_face,seulement,▁seulement,seulement,False,1
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,c,▁c,c,False,1
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,situé,▁situé,situé,False,1
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,où,▁où,où,False,1
+TT0042,mostly_french,c situé où yde ou dla? svp préciser,c situé où yde ou dla svp préciser,ou,▁ou,ou,False,1
+TT0044,mostly_french,il y a tjrs le cabaret?,il y a tjrs le cabaret,il,▁il,il,False,1
+TT0044,mostly_french,il y a tjrs le cabaret?,il y a tjrs le cabaret,y,▁y,y,False,1
+TT0044,mostly_french,il y a tjrs le cabaret?,il y a tjrs le cabaret,a,▁a,a,False,1
+TT0048,mostly_french,la prochaine fois invite moi,la prochaine fois invite moi,fois,▁fois,fois,False,1
+TT0048,mostly_french,la prochaine fois invite moi,la prochaine fois invite moi,moi,▁moi,moi,False,1
+TT0052,mostly_french,Ta voix 🥰,ta voix emoji_smiling_face_with_hearts,ta,▁ta,ta,False,1
+TT0052,mostly_french,Ta voix 🥰,ta voix emoji_smiling_face_with_hearts,voix,▁voix,voix,False,1
+TT0060,mostly_english,Are drinks included?,are drinks included,are,▁are,are,False,1
+TT0064,mostly_french,Tjr yde avec les bon plans 🙌🏾,tjr yde avec les bon plans emoji_raising_hands_medium dark_skin_tone,bon,▁bon,bon,False,1
+TT0064,mostly_french,Tjr yde avec les bon plans 🙌🏾,tjr yde avec les bon plans emoji_raising_hands_medium dark_skin_tone,plans,▁plans,plans,False,1
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,je,▁je,je,False,1
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,suis,▁suis,suis,False,1
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,là,▁là,là,False,1
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,bas,▁bas,bas,False,1
+TT0065,mostly_french,"Demain je suis là-bas, Dieu voulant",demain je suis là bas dieu voulant,dieu,▁dieu,dieu,False,1
+TT0068,mostly_french,je dois faire un tour là bas,je dois faire un tour là bas,dois,▁dois,dois,False,1
+TT0068,mostly_french,je dois faire un tour là bas,je dois faire un tour là bas,faire,▁faire,faire,False,1
+TT0068,mostly_french,je dois faire un tour là bas,je dois faire un tour là bas,un,▁un,un,False,1
+TT0068,mostly_french,je dois faire un tour là bas,je dois faire un tour là bas,tour,▁tour,tour,False,1
+TT0083,mostly_french,Ta manger 5000 milles comme ça,ta manger 5000 milles comme ça,comme,▁comme,comme,False,1
+TT0083,mostly_french,Ta manger 5000 milles comme ça,ta manger 5000 milles comme ça,ça,▁ça,ça,False,1
+TT0088,mostly_french,Les enfants payent combien,les enfants payent combien,enfants,▁enfants,enfants,False,1
+TT0092,mostly_english,good,good,good,▁good,good,False,1
+TT0102,mostly_pidgin,Na really herrrrh😂😂😂😂😂😂,na really herrh emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,na,▁na,na,False,1
+TT0116,mostly_pidgin,😂😂😂😂😂😂de running no easy,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy de running no easy,running,▁running,running,False,1
+TT0116,mostly_pidgin,😂😂😂😂😂😂de running no easy,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy de running no easy,no,▁no,no,False,1
+TT0116,mostly_pidgin,😂😂😂😂😂😂de running no easy,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy de running no easy,easy,▁easy,easy,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,i,▁i,i,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,just,▁just,just,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,over,▁over,over,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,like,▁like,like,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,me,▁me,me,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,you,▁you,you,False,1
+TT0119,mostly_pidgin,I just over like me you ya auntie 😂🤣,i just over like me you ya auntie emoji_face_with_tears_of_joy emoji_rolling_on_the_floor_laughing,ya,▁ya,ya,False,1
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,about,▁about,about,False,1
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,this,▁this,this,False,1
+TT0131,mostly_english,heard about this place dunno where they are,heard about this place dunno where they are,place,▁place,place,False,1
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,in,▁in,in,False,1
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,will,▁will,will,False,1
+TT0133,mostly_english,Where exactly in Buea will like to stopby today,where exactly in buea will like to stopby today,to,▁to,to,False,1
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,time,▁time,time,False,1
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,décide,▁décide,décide,False,1
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,for,▁for,for,False,1
+TT0137,mixed,Now ie reach Bamenda ie time una décide for spoil we song eeeeh,now ie reach bamenda ie time una décide for spoil we song eeh,we,▁we,we,False,1
+TT0138,mostly_english,I love this version of the song more 😅,i love this version of the song more emoji_grinning_face_with_sweat,love,▁love,love,False,1
+TT0138,mostly_english,I love this version of the song more 😅,i love this version of the song more emoji_grinning_face_with_sweat,version,▁version,version,False,1
+TT0138,mostly_english,I love this version of the song more 😅,i love this version of the song more emoji_grinning_face_with_sweat,of,▁of,of,False,1
+TT0138,mostly_english,I love this version of the song more 😅,i love this version of the song more emoji_grinning_face_with_sweat,the,▁the,the,False,1
+TT0138,mostly_english,I love this version of the song more 😅,i love this version of the song more emoji_grinning_face_with_sweat,more,▁more,more,False,1
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon,▁mon,mon,False,1
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,problème,▁problème,problème,False,1
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,ne,▁ne,ne,False,1
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,pas,▁pas,pas,False,1
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,quelques,▁quelques,quelques,False,1
+TT0142,mostly_french,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,mon problème c'est que je ne sais pas comment booster avec quelques compte le faire,compte,▁compte,compte,False,1
+TT0150,mostly_french,la livreuse n’est pas professionnel. Elle rit pourqoui?😂😂😂,la livreuse n'est pas professionnel elle rit pourqoui emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,professionnel,▁professionnel,professionnel,False,1
+TT0150,mostly_french,la livreuse n’est pas professionnel. Elle rit pourqoui?😂😂😂,la livreuse n'est pas professionnel elle rit pourqoui emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,elle,▁elle,elle,False,1
+TT0150,mostly_french,la livreuse n’est pas professionnel. Elle rit pourqoui?😂😂😂,la livreuse n'est pas professionnel elle rit pourqoui emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,rit,▁rit,rit,False,1
+TT0165,mostly_pidgin,<NAME> short so yi be short of words 😂,<name> short so yi be short of words emoji_face_with_tears_of_joy,short,▁short,short,False,1
+TT0165,mostly_pidgin,<NAME> short so yi be short of words 😂,<name> short so yi be short of words emoji_face_with_tears_of_joy,so,▁so,so,False,1
+TT0165,mostly_pidgin,<NAME> short so yi be short of words 😂,<name> short so yi be short of words emoji_face_with_tears_of_joy,be,▁be,be,False,1
+TT0169,mostly_french,explique moi cmt installé photoshop,explique moi cmt installé photoshop,explique,▁explique,explique,False,1
+TT0169,mostly_french,explique moi cmt installé photoshop,explique moi cmt installé photoshop,installé,▁installé,installé,False,1
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,do,▁do,do,False,1
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,have,▁have,have,False,1
+TT0170,mostly_english,Do you have a YouTube channel where you explain designs like these?,do you have a youtube channel where you explain designs like these,youtube,▁youtube,youtube,False,1
+TT0174,mostly_pidgin,I go laugh God no de tiktok 😂,i go laugh god no de tiktok emoji_face_with_tears_of_joy,go,▁go,go,False,1
+TT0177,mostly_pidgin,🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣 ma no talk because wanna like make people talk 🤣🤣,emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing ma no talk because wanna like make people talk emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,talk,▁talk,talk,False,1
+TT0177,mostly_pidgin,🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣 ma no talk because wanna like make people talk 🤣🤣,emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing ma no talk because wanna like make people talk emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,make,▁make,make,False,1
+TT0177,mostly_pidgin,🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣 ma no talk because wanna like make people talk 🤣🤣,emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing ma no talk because wanna like make people talk emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,people,▁people,people,False,1
+TT0178,mostly_pidgin,Waket don change 😂,waket don change emoji_face_with_tears_of_joy,don,▁don,don,False,1
+TT0178,mostly_pidgin,Waket don change 😂,waket don change emoji_face_with_tears_of_joy,change,▁change,change,False,1
+TT0189,mostly_pidgin,bro na life 🧬🤣🤣,bro na life emoji_dna emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,bro,▁bro,bro,False,1
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,after,▁after,after,False,1
+TT0210,mostly_pidgin,After them don promise you iPhone 18 bag go lost for airport 😂😂😂😂😂,after them don promise you iphone 18 bag go lost for airport emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,bag,▁bag,bag,False,1
+TT0214,mostly_pidgin,😂😂😂all man don wise true true,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy all man don wise true true,all,▁all,all,False,1
+TT0214,mostly_pidgin,😂😂😂all man don wise true true,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy all man don wise true true,man,▁man,man,False,1
+TT0218,mostly_english,How much for a plate,how much for a plate,plate,▁plate,plate,False,1
+TT0234,mostly_french,J’en avais besoin merci beaucoup ❤️,j'en avais besoin merci beaucoup emoji_red_heart,besoin,▁besoin,besoin,False,1
+TT0234,mostly_french,J’en avais besoin merci beaucoup ❤️,j'en avais besoin merci beaucoup emoji_red_heart,beaucoup,▁beaucoup,beaucoup,False,1
+TT0242,mostly_french,comment savoir que le client a vu 3 fois,comment savoir que le client a vu 3 fois,savoir,▁savoir,savoir,False,1
+TT0242,mostly_french,comment savoir que le client a vu 3 fois,comment savoir que le client a vu 3 fois,client,▁client,client,False,1
+TT0242,mostly_french,comment savoir que le client a vu 3 fois,comment savoir que le client a vu 3 fois,vu,▁vu,vu,False,1
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,best,▁best,best,False,1
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,and,▁and,and,False,1
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,from,▁from,from,False,1
+TT0252,mostly_english,mamayo you're just the best I mean absolute best like seriously people do.this and ask for money from people yet you don't free,mamayo you're just the best i mean absolute best like seriously people do this and ask for money from people yet you don't free,free,▁free,free,False,1
+TT0263,mostly_english,he does retails too?,he does retails too,he,▁he,he,False,1
+TT0264,mostly_french,La livreuse qui rit là c’est trop de vice 🤣🤣,la livreuse qui rit là c'est trop de vice emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,qui,▁qui,qui,False,1
+TT0264,mostly_french,La livreuse qui rit là c’est trop de vice 🤣🤣,la livreuse qui rit là c'est trop de vice emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,trop,▁trop,trop,False,1
+TT0264,mostly_french,La livreuse qui rit là c’est trop de vice 🤣🤣,la livreuse qui rit là c'est trop de vice emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,vice,▁vice,vice,False,1
+TT0267,mostly_french,voilà une bonne sauce d'arachide,voilà une bonne sauce d'arachide,une,▁une,une,False,1
+TT0267,mostly_french,voilà une bonne sauce d'arachide,voilà une bonne sauce d'arachide,bonne,▁bonne,bonne,False,1
+TT0270,mostly_french,la sauce d’arachides que je vais faire avec Dieu seul sait🤣🤣🤣🤣🤣,la sauce d'arachides que je vais faire avec dieu seul sait emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,seul,▁seul,seul,False,1
+TT0270,mostly_french,la sauce d’arachides que je vais faire avec Dieu seul sait🤣🤣🤣🤣🤣,la sauce d'arachides que je vais faire avec dieu seul sait emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,sait,▁sait,sait,False,1
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,petite,▁petite,petite,False,1
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,derrière,▁derrière,derrière,False,1
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,gar,▁gar,gar,False,1
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,à,▁à,à,False,1
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,été,▁été,été,False,1
+TT0271,mostly_french,la petite voix derrière 😅😅😅le gar là à été mauvais eheee🤣🤣🤣🤣,la petite voix derrière emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat emoji_grinning_face_with_sweat le gar là à été mauvais ehee emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,mauvais,▁mauvais,mauvais,False,1
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,u,▁u,u,False,1
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,that,▁that,that,False,1
+TT0288,mostly_pidgin,😂😂😂 womeiii <NAME> na really waty nor why u dey give that man work 😂😂,emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy womeii <name> na really waty nor why u dey give that man work emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,work,▁work,work,False,1
+TT0289,mostly_pidgin,no na that rice di confuse ei 😂😂😂,no na that rice di confuse ei emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,di,▁di,di,False,1
+TT0293,mixed,the way am seeing the experience ei make me go ahead ahead 😳😂😂😅,the way am seeing the experience ei make me go ahead ahead emoji_flushed_face emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_grinning_face_with_sweat,am,▁am,am,False,1
+TT0293,mixed,the way am seeing the experience ei make me go ahead ahead 😳😂😂😅,the way am seeing the experience ei make me go ahead ahead emoji_flushed_face emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_grinning_face_with_sweat,experience,▁experience,experience,False,1
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,images,▁images,images,False,1
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,se,▁se,se,False,1
+TT0295,mostly_french,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,les images de la droites tu pouvais les inversé pour qu'elles puissent se suivre,suivre,▁suivre,suivre,False,1
+TT0312,mostly_french,vous livrer au Burkina,vous livrer au burkina,au,▁au,au,False,1
+TT0322,mostly_french,ma goooo t'es tellement belle,ma goo t'es tellement belle,belle,▁belle,belle,False,1
+TT0323,mostly_french,salut je veux la 14 pro,salut je veux la 14 pro,salut,▁salut,salut,False,1
+TT0323,mostly_french,salut je veux la 14 pro,salut je veux la 14 pro,pro,▁pro,pro,False,1
+TT0324,mostly_french,Vous avez aussi les laptop gaming?,vous avez aussi les laptop gaming,aussi,▁aussi,aussi,False,1
+TT0331,mostly_french,laisse le numéro pour que j'aille à la boutique,laisse le numéro pour que j'aille à la boutique,laisse,▁laisse,laisse,False,1
+TT0331,mostly_french,laisse le numéro pour que j'aille à la boutique,laisse le numéro pour que j'aille à la boutique,numéro,▁numéro,numéro,False,1
+TT0342,mostly_french,tu es ou a dla,tu es ou a dla,es,▁es,es,False,1
+TT0351,mostly_french,Boutique où ?ou est ce qu on peut en avoir ici au Cameroun svp,boutique où ou est ce qu on peut en avoir ici au cameroun svp,est,▁est,est,False,1
+TT0351,mostly_french,Boutique où ?ou est ce qu on peut en avoir ici au Cameroun svp,boutique où ou est ce qu on peut en avoir ici au cameroun svp,qu,▁qu,qu,False,1
+TT0351,mostly_french,Boutique où ?ou est ce qu on peut en avoir ici au Cameroun svp,boutique où ou est ce qu on peut en avoir ici au cameroun svp,avoir,▁avoir,avoir,False,1
+TT0351,mostly_french,Boutique où ?ou est ce qu on peut en avoir ici au Cameroun svp,boutique où ou est ce qu on peut en avoir ici au cameroun svp,ici,▁ici,ici,False,1
+TT0362,mostly_french,jt'm ❤️toujours,jt'm emoji_red_heart toujours,toujours,▁toujours,toujours,False,1
+TT0373,mostly_english,Waw 🥰 your work is neat,waw emoji_smiling_face_with_hearts your work is neat,your,▁your,your,False,1
+TT0373,mostly_english,Waw 🥰 your work is neat,waw emoji_smiling_face_with_hearts your work is neat,is,▁is,is,False,1
+TT0385,mostly_french,Bonsoir s’il vous plaît vous ouvrez le dimanche ?,bonsoir s'il vous plaît vous ouvrez le dimanche,dimanche,▁dimanche,dimanche,False,1
+TT0392,mostly_french,Ne met pas le deo sur l’habit frero,ne met pas le deo sur l'habit frero,met,▁met,met,False,1
+TT0392,mostly_french,Ne met pas le deo sur l’habit frero,ne met pas le deo sur l'habit frero,sur,▁sur,sur,False,1
+TT0398,mostly_french,Moi je n’aime pas mettre le deo sur ma peau,moi je n'aime pas mettre le deo sur ma peau,mettre,▁mettre,mettre,False,1
+TT0398,mostly_french,Moi je n’aime pas mettre le deo sur ma peau,moi je n'aime pas mettre le deo sur ma peau,peau,▁peau,peau,False,1
+TT0400,mostly_french,Le parfum ou deo c’est pour les vêtements famille ?,le parfum ou deo c'est pour les vêtements famille,famille,▁famille,famille,False,1
+TT0404,mostly_french,Et ils n’ont même pas honte 😒,et ils n'ont même pas honte emoji_unamused_face,ils,▁ils,ils,False,1
+TT0404,mostly_french,Et ils n’ont même pas honte 😒,et ils n'ont même pas honte emoji_unamused_face,même,▁même,même,False,1
+TT0408,mostly_french,L’envie de taguer des gens 🤣👋🏽,l'envie de taguer des gens emoji_rolling_on_the_floor_laughing emoji_waving_hand_medium_skin_tone,des,▁des,des,False,1
+TT0408,mostly_french,L’envie de taguer des gens 🤣👋🏽,l'envie de taguer des gens emoji_rolling_on_the_floor_laughing emoji_waving_hand_medium_skin_tone,gens,▁gens,gens,False,1
+TT0410,mostly_french,Intéressant mais le prix là ment trop,intéressant mais le prix là ment trop,mais,▁mais,mais,False,1
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,enfin,▁enfin,enfin,False,1
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,pense,▁pense,pense,False,1
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,nous,▁nous,nous,False,1
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,avant,▁avant,avant,False,1
+TT0435,mostly_french,Enfin elle pense à nous 🙂‍↕️avant c’était d’abord le pain viande à 20 mil,enfin elle pense à nous emoji_head_shaking_vertically avant c'était d'abord le pain viande à 20 mil,pain,▁pain,pain,False,1
+TT0450,mostly_french,dc c'est moi seule qui trouve jolie ta perruque Quoi 😂😂😂😂😂,dc c'est moi seule qui trouve jolie ta perruque quoi emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,seule,▁seule,seule,False,1
+TT0450,mostly_french,dc c'est moi seule qui trouve jolie ta perruque Quoi 😂😂😂😂😂,dc c'est moi seule qui trouve jolie ta perruque quoi emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,trouve,▁trouve,trouve,False,1
+TT0450,mostly_french,dc c'est moi seule qui trouve jolie ta perruque Quoi 😂😂😂😂😂,dc c'est moi seule qui trouve jolie ta perruque quoi emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy emoji_face_with_tears_of_joy,quoi,▁quoi,quoi,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,mes,▁mes,mes,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,encore,▁encore,encore,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,pa,▁pa,pa,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,si,▁si,si,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,lancé,▁lancé,lancé,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,d,▁d,d,False,1
+TT0451,mostly_french,Moi tjrs c est pareil mes je recommande encore je sais pa si on m’a lancé sors d achat en ligne 🥹,moi tjrs c est pareil mes je recommande encore je sais pa si on m'a lancé sors d achat en ligne emoji_face_holding_back_tears,ligne,▁ligne,ligne,False,1
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,donc,▁donc,donc,False,1
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,personne,▁personne,personne,False,1
+TT0456,mostly_french,Donc personne ne viendra acheter chez moi ? 😭😔 le vendeur là aussi hein 😭,donc personne ne viendra acheter chez moi emoji_loudly_crying_face emoji_pensive_face le vendeur là aussi hein emoji_loudly_crying_face,chez,▁chez,chez,False,1
+TT0460,mostly_french,Genre si tu as le 11 on ne te filme pas ? lol,genre si tu as le 11 on ne te filme pas lol,genre,▁genre,genre,False,1
+TT0463,mostly_french,J’utilise un iPhone XR qui peut repasser vos perruques,j'utilise un iphone xr qui peut repasser vos perruques,vos,▁vos,vos,False,1
+TT0468,mostly_french,Vous allez nous dire la vérité un jour,vous allez nous dire la vérité un jour,dire,▁dire,dire,False,1
+TT0468,mostly_french,Vous allez nous dire la vérité un jour,vous allez nous dire la vérité un jour,vérité,▁vérité,vérité,False,1
+TT0468,mostly_french,Vous allez nous dire la vérité un jour,vous allez nous dire la vérité un jour,jour,▁jour,jour,False,1
+TT0494,mostly_french,le soleil d'hier lundi c'était seulement la rencune 🤣🤣,le soleil d'hier lundi c'était seulement la rencune emoji_rolling_on_the_floor_laughing emoji_rolling_on_the_floor_laughing,soleil,▁soleil,soleil,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,va,▁va,va,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,prendre,▁prendre,prendre,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,feu,▁feu,feu,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,pleine,▁pleine,pleine,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,route,▁route,route,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,cette,▁cette,cette,False,1
+TT0496,mostly_french,la blend hair de quelqu'un va prendre feu en pleine route cette année,la blend hair de quelqu'un va prendre feu en pleine route cette année,année,▁année,année,False,1

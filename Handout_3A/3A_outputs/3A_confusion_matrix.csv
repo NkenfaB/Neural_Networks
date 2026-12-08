@@ -1,0 +1,7 @@
+﻿,agent_misconduct,failed_transfer,general_enquiry,pin_account_access,service_outage,wrong_recipient
+agent_misconduct,11,2,1,0,1,0
+failed_transfer,3,9,1,1,0,1
+general_enquiry,1,0,13,1,0,0
+pin_account_access,0,0,0,12,1,2
+service_outage,0,1,0,0,14,0
+wrong_recipient,0,0,0,0,0,15

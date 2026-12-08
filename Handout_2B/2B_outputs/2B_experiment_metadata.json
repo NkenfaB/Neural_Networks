@@ -1,0 +1,23 @@
+{
+  "dataset_file": "2B_Cameroonian_Pidgin_2000.csv",
+  "dataset_sha256": "dc8c47caf0cd6faeaddfb7e3c06ead101cdcf01bfd063f7340cbd4899303d49b",
+  "training_entries": 1600,
+  "heldout_entries": 400,
+  "requested_bpe_vocab_sizes": [
+    1000,
+    4000,
+    8000
+  ],
+  "bpe_type": "byte-level BPE",
+  "minimum_merge_frequency": 1,
+  "baseline_id": "google-bert/bert-base-multilingual-cased",
+  "baseline_revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+  "fertility_definition": "Total tokens divided by total regex-defined words on punctuation-filtered held-out text; internal hyphens and apostrophes retained; no added special tokens.",
+  "spelling_policy": "We preserve source lexical spellings and capitalization.\nWe normalize Unicode to NFC, apostrophe style and whitespace.\nWe do not stem, remove stop words or merge spelling variants automatically.\nStandalone punctuation is excluded from fertility evaluation.\nInternal apostrophes and hyphens remain part of the counted word.\nThe source contains spelling variation; no fully standardized\nCameroonian Pidgin orthography is claimed.",
+  "package_versions": {
+    "pandas": "2.2.3",
+    "tokenizers": "0.19.1",
+    "transformers": "4.44.2",
+    "huggingface-hub": "0.36.2"
+  }
+}

@@ -1,0 +1,4 @@
+﻿tokenizer,requested_vocab_size,actual_vocab_size,training_entries
+BPE_1000,1000,1000,1600
+BPE_4000,4000,2776,1600
+BPE_8000,8000,2776,1600

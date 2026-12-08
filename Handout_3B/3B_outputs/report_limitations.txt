@@ -1,0 +1,20 @@
+This experiment used 400 short Africa-wide recruitment excerpts:
+237 genuine-reference and 163 suspected-scam examples, including
+64 Cameroon rows.
+
+Reference labels were inherited from published datasets,
+official recruitment sources and fact-checks. They were not
+independently established gold labels. Twenty-eight curator
+examples have uncertain real-world origins.
+
+Some texts are interview invitations or recruitment claims
+rather than full vacancy adverts. Excerpts may omit important
+context. Source, company, country, language and message style
+may be associated with the label.
+
+Campaign grouping was automatic and preliminary. Independent
+annotator agreement was not measured in this solo workflow.
+
+The results do not establish performance on real Cameroonian
+NGO enquiries. Any operational use should involve private
+human review, not automatic blocking or public accusations.

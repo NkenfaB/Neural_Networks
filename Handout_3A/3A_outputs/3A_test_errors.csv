@@ -1,0 +1,17 @@
+﻿sample_id,text,language,actual,family_id,predicted,correct
+MM0583,Wetin a fit do make ma PIN remain secret?,Pidgin,general_enquiry,general_enquiry_F21,agent_misconduct,False
+MM0269,"Le service est disponible, pourtant on me fait payer une prétendue priorité.",French,agent_misconduct,agent_misconduct_F18,service_outage,False
+MM0428,"Les appels passent, but the money-service menu does not.",Mixed,service_outage,service_outage_F07,failed_transfer,False
+MM0387,"A report lost phone, now a want recover access safely.",Pidgin,pin_account_access,pin_account_access_F22,wrong_recipient,False
+MM0581,Quelles précautions prendre pour garder mon code confidentiel?,French,general_enquiry,general_enquiry_F21,pin_account_access,False
+MM0013,"Ça reste en attente depuis hier, sans retour dans mon portefeuille.",French,failed_transfer,failed_transfer_F04,general_enquiry,False
+MM0083,"Dem record deposit fine, but ma balance never change.",Pidgin,failed_transfer,failed_transfer_F21,agent_misconduct,False
+MM0251,Person say if a add small money dem no go check ID.,Pidgin,agent_misconduct,agent_misconduct_F13,failed_transfer,False
+MM0385,J'ai signalé la perte du téléphone et souhaite rétablir mon accès sécurisé.,French,pin_account_access,pin_account_access_F22,wrong_recipient,False
+MM0002,"Transfer says successful, but my brother's wallet is still empty.",English,failed_transfer,failed_transfer_F01,pin_account_access,False
+MM0334,I lost the registered SIM and can no longer authenticate.,English,pin_account_access,pin_account_access_F09,service_outage,False
+MM0097,"La banque annonce le virement vers mon portefeuille, il reste vide.",French,failed_transfer,failed_transfer_F26,agent_misconduct,False
+MM0249,On m'a proposé de payer davantage pour éviter la vérification d'identité.,French,agent_misconduct,agent_misconduct_F13,general_enquiry,False
+MM0272,"Le service fonctionne, but they demand a priority payment.",Mixed,agent_misconduct,agent_misconduct_F18,failed_transfer,False
+MM0081,Le dépôt enregistré au guichet manque encore dans mon solde.,French,failed_transfer,failed_transfer_F21,agent_misconduct,False
+MM0001,"Le transfert est marqué réussi, mais mon frère n'a rien reçu.",French,failed_transfer,failed_transfer_F01,wrong_recipient,False

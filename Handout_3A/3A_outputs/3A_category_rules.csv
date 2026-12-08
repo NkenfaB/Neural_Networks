@@ -1,0 +1,7 @@
+﻿category,rule
+failed_transfer,"A specific transaction failed, remained pending, was duplicated or was debited without correct settlement. No wrong recipient or primary conduct complaint is asserted."
+wrong_recipient,"The customer explicitly used the wrong recipient, contact or destination account and wants correction or recovery."
+agent_misconduct,"The main complaint alleges improper conduct: invented fees, withheld cash, threats, privacy breaches or unauthorized actions."
+pin_account_access,"The main problem is authentication, PIN recovery, wallet unlock, identity verification or securing/recovering account access."
+service_outage,Explicit evidence indicates a shared technical interruption affecting multiple users or accounts.
+general_enquiry,"A question about normal procedures, fees, limits or features, without an actual incident requiring another category."

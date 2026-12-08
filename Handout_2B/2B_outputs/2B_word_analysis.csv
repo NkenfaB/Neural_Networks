@@ -1,0 +1,874 @@
+﻿word,heldout_frequency,BPE_1000_pieces,BPE_1000_count,BPE_4000_pieces,BPE_4000_count,BPE_8000_pieces,BPE_8000_count,Multilingual_BERT_pieces,Multilingual_BERT_count,baseline_minus_BPE8000
+Plan,1,ĠP | l | an,3,ĠPl | an,2,ĠPl | an,2,Plan,1,-1
+them,149,Ġthem,1,Ġthem,1,Ġthem,1,them,1,0
+di,212,Ġdi,1,Ġdi,1,Ġdi,1,di,1,0
+fail,1,Ġfa | il,2,Ġfa | il,2,Ġfa | il,2,fail,1,-1
+time,24,Ġtime,1,Ġtime,1,Ġtime,1,time,1,0
+weh,181,Ġweh,1,Ġweh,1,Ġweh,1,we | ##h,2,1
+people,55,Ġpeople,1,Ġpeople,1,Ġpeople,1,people,1,0
+no,102,Ġno,1,Ġno,1,Ġno,1,no,1,0
+discuss,1,Ġdis | c | us | s,4,Ġdiscuss,1,Ġdiscuss,1,discuss,1,0
+about-am,2,Ġabout | - | am,3,Ġabout | - | am,3,Ġabout | - | am,3,about | - | am,3,0
+For,17,ĠFor,1,ĠFor,1,ĠFor,1,For,1,0
+true,10,Ġtrue,1,Ġtrue,1,Ġtrue,1,true,1,0
+thing,46,Ġthing,1,Ġthing,1,Ġthing,1,thing,1,0
+e,60,Ġe,1,Ġe,1,Ġe,1,e,1,0
+get,70,Ġget,1,Ġget,1,Ġget,1,get,1,0
+pacha,1,Ġp | ach | a,3,Ġpacha,1,Ġpacha,1,pa | ##cha,2,1
+and,83,Ġand,1,Ġand,1,Ġand,1,and,1,0
+dei,44,Ġdei,1,Ġdei,1,Ġdei,1,dei,1,0
+right,4,Ġri | ght,2,Ġright,1,Ġright,1,right,1,0
+mean,7,Ġmean,1,Ġmean,1,Ġmean,1,mean,1,0
+the,87,Ġthe,1,Ġthe,1,Ġthe,1,the,1,0
+same,5,Ġsame,1,Ġsame,1,Ġsame,1,same,1,0
+Magazin,1,ĠM | a | g | a | z | in,6,ĠMa | gaz | in,3,ĠMa | gaz | in,3,Magazin,1,-2
+dem,96,Ġdem,1,Ġdem,1,Ġdem,1,dem,1,0
+wi,83,Ġwi,1,Ġwi,1,Ġwi,1,wi,1,0
+get-am,8,Ġget | - | am,3,Ġget | - | am,3,Ġget | - | am,3,get | - | am,3,0
+evri,4,Ġe | v | ri,3,Ġevri,1,Ġevri,1,ev | ##ri,2,1
+mun,2,Ġm | un,2,Ġm | un,2,Ġm | un,2,mun,1,-1
+an,29,Ġan,1,Ġan,1,Ġan,1,an,1,0
+nyu,1,Ġn | y | u,3,Ġnyu,1,Ġnyu,1,ny | ##u,2,1
+ting,28,Ġting,1,Ġting,1,Ġting,1,ting,1,0
+dey,20,Ġdey,1,Ġdey,1,Ġdey,1,de | ##y,2,1
+komot,9,Ġkomot,1,Ġkomot,1,Ġkomot,1,komot,1,0
+fo,142,Ġfo,1,Ġfo,1,Ġfo,1,f | ##o,2,1
+konvenshon,2,Ġk | on | ven | sh | on,5,Ġk | on | ven | shon,4,Ġk | on | ven | shon,4,kon | ##vens | ##hon,3,-1
+Weiti,13,ĠWeiti,1,ĠWeiti,1,ĠWeiti,1,Wei | ##ti,2,1
+fit,88,Ġfit,1,Ġfit,1,Ġfit,1,fit,1,0
+meik,15,Ġmeik,1,Ġmeik,1,Ġmeik,1,mei | ##k,2,1
+sei,27,Ġsei,1,Ġsei,1,Ġsei,1,sei,1,0
+len,1,Ġle | n,2,Ġlen,1,Ġlen,1,len,1,0
+taim,18,Ġtaim,1,Ġtaim,1,Ġtaim,1,tai | ##m,2,1
+advais,2,Ġad | va | is,3,Ġadvais,1,Ġadvais,1,ad | ##vais,2,1
+We,18,ĠWe,1,ĠWe,1,ĠWe,1,We,1,0
+keep,2,Ġke | ep,2,Ġkeep,1,Ġkeep,1,keep,1,0
+some,32,Ġsome,1,Ġsome,1,Ġsome,1,some,1,0
+this,29,Ġthis,1,Ġthis,1,Ġthis,1,this,1,0
+topic,1,Ġt | op | ic,3,Ġtopic,1,Ġtopic,1,topic,1,0
+so,19,Ġso,1,Ġso,1,Ġso,1,so,1,0
+that,13,Ġthat,1,Ġthat,1,Ġthat,1,that,1,0
+we,155,Ġwe,1,Ġwe,1,Ġwe,1,we,1,0
+go,104,Ġgo,1,Ġgo,1,Ġgo,1,go,1,0
+read-am,2,Ġread | - | am,3,Ġread | - | am,3,Ġread | - | am,3,read | - | am,3,0
+again,7,Ġagain,1,Ġagain,1,Ġagain,1,again,1,0
+after,4,Ġafter,1,Ġafter,1,Ġafter,1,after,1,0
+sometime,3,Ġsomet | ime,2,Ġsometime,1,Ġsometime,1,some | ##time,2,1
+E,17,ĠE,1,ĠE,1,ĠE,1,E,1,0
+be,198,Ġbe,1,Ġbe,1,Ġbe,1,be,1,0
+memba,2,Ġmemba,1,Ġmemba,1,Ġmemba,1,me | ##mba,2,1
+me,18,Ġme,1,Ġme,1,Ġme,1,me,1,0
+say,56,Ġsay,1,Ġsay,1,Ġsay,1,say,1,0
+A,63,ĠA,1,ĠA,1,ĠA,1,A,1,0
+for,279,Ġfor,1,Ġfor,1,Ġfor,1,for,1,0
+kam,16,Ġkam,1,Ġkam,1,Ġkam,1,kam,1,0
+meeting,5,Ġmeeting,1,Ġmeeting,1,Ġmeeting,1,meeting,1,0
+Ma,3,ĠM | a,2,ĠMa,1,ĠMa,1,Ma,1,0
+woman,6,Ġwoman,1,Ġwoman,1,Ġwoman,1,woman,1,0
+too-weh,1,Ġtoo | - | w | e | h,5,Ġtoo | - | we | h,4,Ġtoo | - | we | h,4,too | - | we | ##h,4,0
+ih,72,Ġih,1,Ġih,1,Ġih,1,ih,1,0
+ever,6,Ġever,1,Ġever,1,Ġever,1,ever,1,0
+tire-be,1,Ġti | re | - | b | e,5,Ġtire | - | b | e,4,Ġtire | - | b | e,4,tire | - | be,3,-1
+support,5,Ġsupport,1,Ġsupport,1,Ġsupport,1,support,1,0
+hard,6,Ġhard,1,Ġhard,1,Ġhard,1,hard,1,0
+fix,5,Ġfi | x,2,Ġfix,1,Ġfix,1,fi | ##x,2,1
+problem,17,Ġproblem,1,Ġproblem,1,Ġproblem,1,problem,1,0
+or,16,Ġor,1,Ġor,1,Ġor,1,or,1,0
+try,9,Ġtry,1,Ġtry,1,Ġtry,1,try,1,0
+make,40,Ġmake,1,Ġmake,1,Ġmake,1,make,1,0
+peace,6,Ġpeace,1,Ġpeace,1,Ġpeace,1,peace,1,0
+Ih,25,ĠIh,1,ĠIh,1,ĠIh,1,I | ##h,2,1
+want,15,Ġwant,1,Ġwant,1,Ġwant,1,want,1,0
+sense,4,Ġsense,1,Ġsense,1,Ġsense,1,sense,1,0
+glad,9,Ġglad,1,Ġglad,1,Ġglad,1,g | ##lad,2,1
+like,25,Ġlike,1,Ġlike,1,Ġlike,1,like,1,0
+yi,65,Ġyi,1,Ġyi,1,Ġyi,1,yi,1,0
+too,15,Ġtoo,1,Ġtoo,1,Ġtoo,1,too,1,0
+So,13,ĠSo,1,ĠSo,1,ĠSo,1,So,1,0
+salute,2,Ġs | al | ut | e,4,Ġsalute,1,Ġsalute,1,salute,1,0
+country,12,Ġcountry,1,Ġcountry,1,Ġcountry,1,country,1,0
+talk,30,Ġtalk,1,Ġtalk,1,Ġtalk,1,talk,1,0
+Wuna,2,ĠW | una,2,ĠWuna,1,ĠWuna,1,Wu | ##na,2,1
+still,7,Ġstill,1,Ġstill,1,Ġstill,1,still,1,0
+tight,5,Ġti | ght,2,Ġtight,1,Ġtight,1,tight,1,0
+as,20,Ġas,1,Ġas,1,Ġas,1,as,1,0
+wuna,5,Ġwuna,1,Ġwuna,1,Ġwuna,1,w | ##una,2,1
+before,5,Ġbefore,1,Ġbefore,1,Ġbefore,1,before,1,0
+No,3,ĠNo,1,ĠNo,1,ĠNo,1,No,1,0
+just,4,Ġjust,1,Ġjust,1,Ġjust,1,just,1,0
+feel,9,Ġfeel,1,Ġfeel,1,Ġfeel,1,feel,1,0
+ya,23,Ġya,1,Ġya,1,Ġya,1,ya,1,0
+brother,12,Ġbrother,1,Ġbrother,1,Ġbrother,1,brother,1,0
+really,12,Ġreally,1,Ġreally,1,Ġreally,1,really,1,0
+mean-am,1,Ġmean | - | am,3,Ġmean | - | am,3,Ġmean | - | am,3,mean | - | am,3,0
+vex,6,Ġvex,1,Ġvex,1,Ġvex,1,ve | ##x,2,1
+you,30,Ġyou,1,Ġyou,1,Ġyou,1,you,1,0
+And,18,ĠAnd,1,ĠAnd,1,ĠAnd,1,And,1,0
+how,28,Ġhow,1,Ġhow,1,Ġhow,1,how,1,0
+gain,2,Ġg | ain,2,Ġgain,1,Ġgain,1,gain,1,0
+if,19,Ġif,1,Ġif,1,Ġif,1,if,1,0
+do-am,14,Ġdo | - | am,3,Ġdo | - | am,3,Ġdo | - | am,3,do | - | am,3,0
+when,10,Ġwhen,1,Ġwhen,1,Ġwhen,1,when,1,0
+family,8,Ġfamily,1,Ġfamily,1,Ġfamily,1,family,1,0
+fine,25,Ġfine,1,Ġfine,1,Ġfine,1,fine,1,0
+whole,3,Ġwho | le,2,Ġwhole,1,Ġwhole,1,whole,1,0
+This,7,ĠThis,1,ĠThis,1,ĠThis,1,This,1,0
+one,28,Ġone,1,Ġone,1,Ġone,1,one,1,0
+congregation,11,Ġcongregation,1,Ġcongregation,1,Ġcongregation,1,congregation,1,0
+Na,28,ĠNa,1,ĠNa,1,ĠNa,1,Na,1,0
+helep,30,Ġhelep,1,Ġhelep,1,Ġhelep,1,hele | ##p,2,1
+work,21,Ġwork,1,Ġwork,1,Ġwork,1,work,1,0
+sotee,8,Ġs | ot | ee,3,Ġsotee,1,Ġsotee,1,sot | ##ee,2,1
+regular,1,Ġre | g | ul | ar,4,Ġre | gul | ar,3,Ġre | gul | ar,3,regular,1,-2
+pioneer,6,Ġp | ion | eer,3,Ġpioneer,1,Ġpioneer,1,pioneer,1,0
+plan-am,1,Ġpl | an | - | am,4,Ġplan | - | am,3,Ġplan | - | am,3,plan | - | am,3,0
+Meik,2,ĠMeik,1,ĠMeik,1,ĠMeik,1,Mei | ##k,2,1
+yu,39,Ġyu,1,Ġyu,1,Ġyu,1,yu,1,0
+laik,11,Ġlaik,1,Ġlaik,1,Ġlaik,1,lai | ##k,2,1
+man,19,Ġman,1,Ġman,1,Ġman,1,man,1,0
+nie,1,Ġn | i | e,3,Ġnie,1,Ġnie,1,nie,1,0
+lek,7,Ġle | k,2,Ġlek,1,Ġlek,1,le | ##k,2,1
+sef,4,Ġsef,1,Ġsef,1,Ġsef,1,sef,1,0
+Wi,6,ĠWi,1,ĠWi,1,ĠWi,1,Wi,1,0
+sho,9,Ġsho,1,Ġsho,1,Ġsho,1,sh | ##o,2,1
+bi,52,Ġbi,1,Ġbi,1,Ġbi,1,bi,1,0
+redi,3,Ġre | d | i,3,Ġredi,1,Ġredi,1,red | ##i,2,1
+tuu,5,Ġtuu,1,Ġtuu,1,Ġtuu,1,tu | ##u,2,1
+dai,4,Ġd | ai,2,Ġdai,1,Ġdai,1,dai,1,0
+broda,5,Ġbroda,1,Ġbroda,1,Ġbroda,1,bro | ##da,2,1
+min,3,Ġm | in,2,Ġmin,1,Ġmin,1,min,1,0
+haus,4,Ġha | us,2,Ġhaus,1,Ġhaus,1,hau | ##s,2,1
+tai,2,Ġta | i,2,Ġtai,1,Ġtai,1,tai,1,0
+hat,8,Ġhat,1,Ġhat,1,Ġhat,1,hat,1,0
+witi,7,Ġwiti,1,Ġwiti,1,Ġwiti,1,wit | ##i,2,1
+de,27,Ġde,1,Ġde,1,Ġde,1,de,1,0
+wei,10,Ġwei,1,Ġwei,1,Ġwei,1,wei,1,0
+pipul,21,Ġpipul,1,Ġpipul,1,Ġpipul,1,pi | ##pul,2,1
+luk,1,Ġluk,1,Ġluk,1,Ġluk,1,lu | ##k,2,1
+mi,6,Ġmi,1,Ġmi,1,Ġmi,1,mi,1,0
+One,3,ĠO | n | e,3,ĠOne,1,ĠOne,1,One,1,0
+way,18,Ġway,1,Ġway,1,Ġway,1,way,1,0
+na,61,Ġna,1,Ġna,1,Ġna,1,na,1,0
+follow,3,Ġfollow,1,Ġfollow,1,Ġfollow,1,follow,1,0
+their,32,Ġtheir,1,Ġtheir,1,Ġtheir,1,their,1,0
+example,5,Ġexample,1,Ġexample,1,Ġexample,1,example,1,0
+kind,7,Ġkind,1,Ġkind,1,Ġkind,1,kind,1,0
+faith,5,Ġfaith,1,Ġfaith,1,Ġfaith,1,faith,1,0
+they,69,Ġthey,1,Ġthey,1,Ġthey,1,they,1,0
+Afta,2,ĠAf | ta,2,ĠAfta,1,ĠAfta,1,Af | ##ta,2,1
+nain,1,Ġna | in,2,Ġna | in,2,Ġna | in,2,nai | ##n,2,0
+pas,1,Ġpas,1,Ġpas,1,Ġpas,1,pas,1,0
+baptais,4,Ġbap | ta | is,3,Ġbaptais,1,Ġbaptais,1,ba | ##pta | ##is,3,2
+dis,20,Ġdis,1,Ġdis,1,Ġdis,1,dis,1,0
+teacher,3,Ġte | a | c | her,4,Ġteacher,1,Ġteacher,1,teacher,1,0
+know,14,Ġknow,1,Ġknow,1,Ġknow,1,know,1,0
+teach,4,Ġteach,1,Ġteach,1,Ġteach,1,teach,1,0
+four,2,Ġf | our,2,Ġfour,1,Ġfour,1,four,1,0
+big,8,Ġbig,1,Ġbig,1,Ġbig,1,big,1,0
+sister,11,Ġsister,1,Ġsister,1,Ġsister,1,sister,1,0
+stay,7,Ġstay,1,Ġstay,1,Ġstay,1,stay,1,0
+house,3,Ġhouse,1,Ġhouse,1,Ġhouse,1,house,1,0
+When,7,ĠWhen,1,ĠWhen,1,ĠWhen,1,When,1,0
+visit,4,Ġv | isit,2,Ġvisit,1,Ġvisit,1,visit,1,0
+far,4,Ġf | ar,2,Ġfar,1,Ġfar,1,far,1,0
+invite,1,Ġin | vite,2,Ġinvite,1,Ġinvite,1,in | ##vite,2,1
+with,32,Ġwith,1,Ġwith,1,Ġwith,1,with,1,0
+field,1,Ġfi | e | ld,3,Ġfield,1,Ġfield,1,field,1,0
+sevice,1,Ġse | vice,2,Ġse | vice,2,Ġse | vice,2,se | ##vice,2,0
+Ivin,2,ĠI | vin,2,ĠIvin,1,ĠIvin,1,I | ##vin,2,1
+don,36,Ġdon,1,Ġdon,1,Ġdon,1,don,1,0
+oda,8,Ġoda,1,Ġoda,1,Ġoda,1,oda,1,0
+hau,15,Ġhau,1,Ġhau,1,Ġhau,1,hau,1,0
+du,13,Ġdu,1,Ġdu,1,Ġdu,1,du,1,0
+sabi,4,Ġs | a | b | i,4,Ġsabi,1,Ġsabi,1,sa | ##bi,2,1
+must,2,Ġm | ust,2,Ġmust,1,Ġmust,1,must,1,0
+leave,5,Ġleave,1,Ġleave,1,Ġleave,1,leave,1,0
+anything,4,Ġanything,1,Ġanything,1,Ġanything,1,anything,1,0
+fool,3,Ġfo | ol,2,Ġfool,1,Ġfool,1,f | ##ool,2,1
+langa,3,Ġl | ang | a,3,Ġlanga,1,Ġlanga,1,lang | ##a,2,1
+cargo,2,Ġcar | g | o,3,Ġcargo,1,Ġcargo,1,cargo,1,0
+any,11,Ġany,1,Ġany,1,Ġany,1,any,1,0
+akwara,1,Ġa | k | w | ara,4,Ġakwara,1,Ġakwara,1,ak | ##wara,2,1
+fashion,8,Ġfashion,1,Ġfashion,1,Ġfashion,1,fashion,1,0
+Trai,1,ĠT | r | ai,3,ĠT | rai,2,ĠT | rai,2,Tra | ##i,2,0
+ondastan,2,Ġon | d | ast | an,4,Ġondastan,1,Ġondastan,1,ondas | ##tan,2,1
+reli,1,Ġre | li,2,Ġreli,1,Ġreli,1,re | ##li,2,1
+fil,5,Ġfil,1,Ġfil,1,Ġfil,1,fil,1,0
+Sotee,1,ĠS | ot | ee,3,ĠS | ot | ee,3,ĠS | ot | ee,3,So | ##tee,2,-1
+put,8,Ġput,1,Ġput,1,Ġput,1,put,1,0
+mind,1,Ġm | ind,2,Ġmind,1,Ġmind,1,mind,1,0
+read,5,Ġread,1,Ġread,1,Ġread,1,read,1,0
+public,1,Ġpu | b | li | c,4,Ġpublic,1,Ġpublic,1,public,1,0
+encourage,2,Ġencourage,1,Ġencourage,1,Ġencourage,1,encourage,1,0
+Why,6,ĠWhy,1,ĠWhy,1,ĠWhy,1,Why,1,0
+believe,3,Ġbe | li | e | ve,4,Ġbelieve,1,Ġbelieve,1,believe,1,0
+weikop,2,Ġwe | ik | op,3,Ġweikop,1,Ġweikop,1,wei | ##kop,2,1
+Thing,3,ĠTh | ing,2,ĠThing,1,ĠThing,1,Thing,1,0
+bad,15,Ġbad,1,Ġbad,1,Ġbad,1,bad,1,0
+black,2,Ġb | l | ack,3,Ġblack,1,Ġblack,1,black,1,0
+white,2,Ġwh | ite,2,Ġwhite,1,Ġwhite,1,white,1,0
+join,8,Ġjoin,1,Ġjoin,1,Ġjoin,1,join,1,0
+together,3,Ġto | get | her,3,Ġtogether,1,Ġtogether,1,together,1,0
+act,2,Ġa | ct,2,Ġact,1,Ġact,1,act,1,0
+plenty,27,Ġplenty,1,Ġplenty,1,Ġplenty,1,pl | ##enty,2,1
+pass,7,Ġpass,1,Ġpass,1,Ġpass,1,pass,1,0
+old,3,Ġold,1,Ġold,1,Ġold,1,old,1,0
+because,10,Ġbecause,1,Ġbecause,1,Ġbecause,1,because,1,0
+obey,2,Ġobey,1,Ġobey,1,Ġobey,1,ob | ##ey,2,1
+law,2,Ġlaw,1,Ġlaw,1,Ġlaw,1,law,1,0
+start,10,Ġstart,1,Ġstart,1,Ġstart,1,start,1,0
+hala,1,Ġha | l | a,3,Ġhala,1,Ġhala,1,hala,1,0
+other,19,Ġother,1,Ġother,1,Ġother,1,other,1,0
+Who,1,ĠWh | o,2,ĠWh | o,2,ĠWh | o,2,Who,1,-1
+decide,4,Ġdecide,1,Ġdecide,1,Ġdecide,1,decide,1,0
+which,7,Ġwhich,1,Ġwhich,1,Ġwhich,1,which,1,0
+attend,1,Ġa | t | t | e | nd,5,Ġat | te | nd,3,Ġat | te | nd,3,attend,1,-2
+Plenty,7,ĠPlenty,1,ĠPlenty,1,ĠPlenty,1,Pl | ##enty,2,1
+clean,1,Ġc | le | an,3,Ġclean,1,Ġclean,1,clean,1,0
+Som,6,ĠSom,1,ĠSom,1,ĠSom,1,Som,1,0
+sofa,3,Ġsof | a,2,Ġsofa,1,Ġsofa,1,so | ##fa,2,1
+loss-am,1,Ġl | os | s | - | am,5,Ġloss | - | am,3,Ġloss | - | am,3,loss | - | am,3,0
+An,4,ĠAn,1,ĠAn,1,ĠAn,1,An,1,0
+den,8,Ġde | n,2,Ġden,1,Ġden,1,den,1,0
+yus,8,Ġyus,1,Ġyus,1,Ġyus,1,yu | ##s,2,1
+len-am,1,Ġle | n | - | am,4,Ġlen | - | am,3,Ġlen | - | am,3,len | - | am,3,0
+wen,4,Ġwe | n,2,Ġwen,1,Ġwen,1,we | ##n,2,1
+disishon,2,Ġdis | ishon,2,Ġdisishon,1,Ġdisishon,1,dis | ##ish | ##on,3,2
+papa,7,Ġpapa,1,Ġpapa,1,Ġpapa,1,papa,1,0
+mami,9,Ġmami,1,Ġmami,1,Ġmami,1,mam | ##i,2,1
+separate,1,Ġse | p | ar | at | e,5,Ġseparate,1,Ġseparate,1,separate,1,0
+divorce,1,Ġdi | v | or | ce,4,Ġdivorce,1,Ġdivorce,1,divorce,1,0
+If,7,ĠIf,1,ĠIf,1,ĠIf,1,If,1,0
+good,6,Ġgood,1,Ġgood,1,Ġgood,1,good,1,0
+first,6,Ġfirst,1,Ġfirst,1,Ġfirst,1,first,1,0
+student,1,Ġstud | ent,2,Ġstudent,1,Ġstudent,1,student,1,0
+affect,1,Ġaffect,1,Ġaffect,1,Ġaffect,1,affect,1,0
+live,3,Ġli | ve,2,Ġlive,1,Ġlive,1,live,1,0
+life,9,Ġlife,1,Ġlife,1,Ġlife,1,life,1,0
+miting,3,Ġmit | ing,2,Ġmiting,1,Ġmiting,1,mit | ##ing,2,1
+giv,6,Ġgiv,1,Ġgiv,1,Ġgiv,1,gi | ##v,2,1
+pawa,3,Ġp | a | w | a,4,Ġpawa,1,Ġpawa,1,pa | ##wa,2,1
+trong,6,Ġtrong,1,Ġtrong,1,Ġtrong,1,trong,1,0
+Pipul,1,ĠP | ipul,2,ĠPipul,1,ĠPipul,1,Pi | ##pul,2,1
+ma,21,Ġma,1,Ġma,1,Ġma,1,ma,1,0
+soap,2,Ġso | ap,2,Ġso | ap,2,Ġso | ap,2,soap,1,-1
+tel,2,Ġte | l,2,Ġtel,1,Ġtel,1,tel,1,0
+abaut-am,1,Ġabaut | - | am,3,Ġabaut | - | am,3,Ġabaut | - | am,3,ab | ##aut | - | am,4,1
+Wai,2,ĠW | ai,2,ĠWai,1,ĠWai,1,W | ##ai,2,1
+som,22,Ġsom,1,Ġsom,1,Ġsom,1,som,1,0
+fain,10,Ġfain,1,Ġfain,1,Ġfain,1,fai | ##n,2,1
+websait,3,Ġwe | b | s | ait,4,Ġwebs | ait,2,Ġwebs | ait,2,web | ##sait,2,0
+prich,5,Ġprich,1,Ġprich,1,Ġprich,1,pri | ##ch,2,1
+wich,3,Ġwi | ch,2,Ġwich,1,Ġwich,1,wi | ##ch,2,1
+hapen,4,Ġhapen,1,Ġhapen,1,Ġhapen,1,ha | ##pen,2,1
+But,23,ĠBut,1,ĠBut,1,ĠBut,1,But,1,0
+forget,1,Ġfor | get,2,Ġforget,1,Ġforget,1,for | ##get,2,1
+reason,5,Ġreason,1,Ġreason,1,Ġreason,1,reason,1,0
+why,7,Ġwhy,1,Ġwhy,1,Ġwhy,1,why,1,0
+preach,10,Ġpreach,1,Ġpreach,1,Ġpreach,1,pre | ##ach,2,1
+tell,9,Ġtell,1,Ġtell,1,Ġtell,1,tell,1,0
+about,14,Ġabout,1,Ġabout,1,Ġabout,1,about,1,0
+end,1,Ġend,1,Ġend,1,Ġend,1,end,1,0
+wicked,1,Ġwicked,1,Ġwicked,1,Ġwicked,1,wi | ##cked,2,1
+world,8,Ġworld,1,Ġworld,1,Ġworld,1,world,1,0
+forever,1,Ġfor | e | ver,3,Ġforever,1,Ġforever,1,for | ##ever,2,1
+now,5,Ġno | w,2,Ġnow,1,Ġnow,1,now,1,0
+something,4,Ġsomething,1,Ġsomething,1,Ġsomething,1,something,1,0
+book,5,Ġbook,1,Ġbook,1,Ġbook,1,book,1,0
+Today,2,ĠT | od | ay,3,ĠToday,1,ĠToday,1,Today,1,0
+over,10,Ġover,1,Ġover,1,Ġover,1,over,1,0
+heart,6,Ġheart,1,Ġheart,1,Ġheart,1,heart,1,0
+electronic,1,Ġe | le | ct | r | on | ic,6,Ġelectronic,1,Ġelectronic,1,electronic,1,0
+That,3,ĠTh | at,2,ĠThat,1,ĠThat,1,That,1,0
+original,1,Ġor | i | g | in | al,5,Ġor | ig | in | al,4,Ġor | ig | in | al,4,original,1,-3
+text,1,Ġte | xt,2,Ġte | xt,2,Ġte | xt,2,text,1,-1
+all,21,Ġall,1,Ġall,1,Ġall,1,all,1,0
+fall,3,Ġfall,1,Ġfall,1,Ġfall,1,fall,1,0
+use,8,Ġuse,1,Ġuse,1,Ġuse,1,use,1,0
+week,2,Ġwe | e | k,3,Ġweek,1,Ġweek,1,week,1,0
+see,13,Ġsee,1,Ġsee,1,Ġsee,1,see,1,0
+circuit,2,Ġc | ir | c | u | it,5,Ġcircuit,1,Ġcircuit,1,circuit,1,0
+overseer,2,Ġo | v | ers | eer,4,Ġoverseer,1,Ġoverseer,1,over | ##see | ##r,3,2
+park,1,Ġp | ar | k,3,Ġpar | k,2,Ġpar | k,2,park,1,-1
+trailer,1,Ġtr | ai | le | r,4,Ġtrailer,1,Ġtrailer,1,trailer,1,0
+farm,2,Ġf | ar | m,3,Ġfarm,1,Ġfarm,1,farm,1,0
+hate,2,Ġhat | e,2,Ġhate,1,Ġhate,1,hat | ##e,2,1
+holy,3,Ġho | ly,2,Ġholy,1,Ġholy,1,holy,1,0
+spirit,4,Ġspirit,1,Ġspirit,1,Ġspirit,1,spirit,1,0
+give,13,Ġgive,1,Ġgive,1,Ġgive,1,give,1,0
+courage,1,Ġcou | r | age,3,Ġcourage,1,Ġcourage,1,courage,1,0
+You,10,ĠYou,1,ĠYou,1,ĠYou,1,You,1,0
+understand,5,Ġunderstand,1,Ġunderstand,1,Ġunderstand,1,understand,1,0
+vow,2,Ġv | ow,2,Ġvow,1,Ġvow,1,vo | ##w,2,1
+make-am,5,Ġmake | - | am,3,Ġmake | - | am,3,Ġmake | - | am,3,make | - | am,3,0
+serious,4,Ġser | i | ou | s,4,Ġserious,1,Ġserious,1,serious,1,0
+Daa,2,ĠD | aa,2,ĠDaa,1,ĠDaa,1,Da | ##a,2,1
+wan,7,Ġwan,1,Ġwan,1,Ġwan,1,wa | ##n,2,1
+prepee,1,Ġpre | p | ee,3,Ġprepee,1,Ġprepee,1,pre | ##pe | ##e,3,2
+fear,4,Ġfear,1,Ġfear,1,Ġfear,1,fear,1,0
+story,3,Ġstor | y,2,Ġstory,1,Ġstory,1,story,1,0
+fruit,3,Ġfr | u | it,3,Ġfruit,1,Ġfruit,1,fruit,1,0
+truth,3,Ġtr | ut | h,3,Ġtruth,1,Ġtruth,1,truth,1,0
+poor,1,Ġp | o | or,3,Ġpoor,1,Ġpoor,1,poor,1,0
+but,7,Ġbut,1,Ġbut,1,Ġbut,1,but,1,0
+pikin,15,Ġpikin,1,Ġpikin,1,Ġpikin,1,pi | ##kin,2,1
+ask,6,Ġask,1,Ġask,1,Ġask,1,ask,1,0
+question,8,Ġquestion,1,Ġquestion,1,Ġquestion,1,question,1,0
+show,10,Ġshow,1,Ġshow,1,Ġshow,1,show,1,0
+tok,12,Ġtok,1,Ġtok,1,Ġtok,1,tok,1,0
+abaut,9,Ġabaut,1,Ġabaut,1,Ġabaut,1,ab | ##aut,2,1
+weiti,16,Ġweiti,1,Ġweiti,1,Ġweiti,1,weit | ##i,2,1
+atikul,3,Ġa | t | ik | ul,4,Ġatikul,1,Ġatikul,1,ati | ##kul,2,1
+light,2,Ġli | ght,2,Ġlight,1,Ġlight,1,light,1,0
+shine,2,Ġsh | ine,2,Ġshine,1,Ġshine,1,shi | ##ne,2,1
+imagine-am,1,Ġim | a | g | ine | - | am,6,Ġim | ag | ine | - | am,5,Ġim | ag | ine | - | am,5,ima | ##gine | - | am,4,-1
+add,2,Ġad | d,2,Ġadd,1,Ġadd,1,add,1,0
+fire-wood,1,Ġfi | re | - | w | oo | d,6,Ġfire | - | w | ood,4,Ġfire | - | w | ood,4,fire | - | wood,3,-1
+fire,1,Ġfi | re,2,Ġfire,1,Ġfire,1,fire,1,0
+catch,2,Ġc | at | ch,3,Ġcatch,1,Ġcatch,1,catch,1,0
+pretend,1,Ġpr | et | e | nd,4,Ġpretend,1,Ġpretend,1,pret | ##end,2,1
+love,4,Ġlove,1,Ġlove,1,Ġlove,1,love,1,0
+Now,2,ĠN | ow,2,ĠN | ow,2,ĠN | ow,2,Now,1,-1
+The,9,ĠThe,1,ĠThe,1,ĠThe,1,The,1,0
+driver,1,Ġd | ri | ver,3,Ġdriver,1,Ġdriver,1,driver,1,0
+motor,2,Ġm | ot | or,3,Ġmotor,1,Ġmotor,1,motor,1,0
+strong,6,Ġstrong,1,Ġstrong,1,Ġstrong,1,strong,1,0
+drive,1,Ġd | ri | ve,3,Ġdrive,1,Ġdrive,1,drive,1,0
+road,1,Ġr | o | ad,3,Ġroad,1,Ġroad,1,road,1,0
+spoil,1,Ġsp | o | il,3,Ġspoil,1,Ġspoil,1,sp | ##oi | ##l,3,2
+do,22,Ġdo,1,Ġdo,1,Ġdo,1,do,1,0
+yong,1,Ġy | ong,2,Ġyong,1,Ġyong,1,yon | ##g,2,1
+elda,1,Ġeld | a,2,Ġelda,1,Ġelda,1,el | ##da,2,1
+kongrigeishon,5,Ġkong | rige | ishon,3,Ġkongrigeishon,1,Ġkongrigeishon,1,kong | ##rige | ##ish | ##on,4,3
+wok,10,Ġwok,1,Ġwok,1,Ġwok,1,wo | ##k,2,1
+grou,1,Ġgrou,1,Ġgrou,1,Ġgrou,1,gr | ##ou,2,1
+agein,4,Ġagein,1,Ġagein,1,Ġagein,1,age | ##in,2,1
+trut,1,Ġtr | ut,2,Ġtr | ut,2,Ġtr | ut,2,tr | ##ut,2,0
+even,11,Ġeven,1,Ġeven,1,Ġeven,1,even,1,0
+happen,6,Ġhappen,1,Ġhappen,1,Ġhappen,1,happen,1,0
+fight,5,Ġfight,1,Ġfight,1,Ġfight,1,fight,1,0
+fashon,6,Ġfash | on,2,Ġfashon,1,Ġfashon,1,fa | ##sh | ##on,3,2
+year,8,Ġyear,1,Ġyear,1,Ġyear,1,year,1,0
+self,9,Ġself,1,Ġself,1,Ġself,1,self,1,0
+hope,1,Ġh | ope,2,Ġhope,1,Ġhope,1,hope,1,0
+wait-am,1,Ġwait | - | am,3,Ġwait | - | am,3,Ġwait | - | am,3,wait | - | am,3,0
+After,5,ĠAf | ter,2,ĠAfter,1,ĠAfter,1,After,1,0
+voice,1,Ġv | o | ice,3,Ġvoice,1,Ġvoice,1,voice,1,0
+word,1,Ġwor | d,2,Ġword,1,Ġword,1,word,1,0
+break,1,Ġb | re | ak,3,Ġbre | ak,2,Ġbre | ak,2,break,1,-1
+son,1,Ġs | on,2,Ġson,1,Ġson,1,son,1,0
+laif,10,Ġlai | f,2,Ġlaif,1,Ġlaif,1,lai | ##f,2,1
+grong,3,Ġgr | ong,2,Ġgrong,1,Ġgrong,1,gr | ##ong,2,1
+need,9,Ġneed,1,Ġneed,1,Ġneed,1,need,1,0
+place,12,Ġplace,1,Ġplace,1,Ġplace,1,place,1,0
+deh,5,Ġdeh,1,Ġdeh,1,Ġdeh,1,de | ##h,2,1
+feel-am,1,Ġfeel | - | am,3,Ġfeel | - | am,3,Ġfeel | - | am,3,feel | - | am,3,0
+person,19,Ġperson,1,Ġperson,1,Ġperson,1,person,1,0
+free,5,Ġfree,1,Ġfree,1,Ġfree,1,free,1,0
+from,6,Ġfrom,1,Ġfrom,1,Ġfrom,1,from,1,0
+strong-head,1,Ġstrong | - | he | ad,4,Ġstrong | - | head,3,Ġstrong | - | head,3,strong | - | head,3,0
+cause-am,1,Ġc | ause | - | am,4,Ġcause | - | am,3,Ġcause | - | am,3,cause | - | am,3,0
+think,17,Ġthink,1,Ġthink,1,Ġthink,1,think,1,0
+better,4,Ġbetter,1,Ġbetter,1,Ġbetter,1,better,1,0
+How,7,ĠHow,1,ĠHow,1,ĠHow,1,How,1,0
+masa,1,Ġma | s | a,3,Ġmasa,1,Ġmasa,1,masa,1,0
+day,1,Ġday,1,Ġday,1,Ġday,1,day,1,0
+manuscript,1,Ġman | us | c | ri | pt,5,Ġman | us | cri | pt,4,Ġman | us | cri | pt,4,manuscript,1,-3
+survive,1,Ġsu | r | v | ive,4,Ġsur | v | ive,3,Ġsur | v | ive,3,survive,1,-2
+reach,2,Ġre | ach,2,Ġreach,1,Ġreach,1,reach,1,0
+today,1,Ġt | od | ay,3,Ġtoday,1,Ġtoday,1,today,1,0
+check,4,Ġche | ck,2,Ġcheck,1,Ġcheck,1,check,1,0
+good-heart,1,Ġgood | - | heart,3,Ġgood | - | heart,3,Ġgood | - | heart,3,good | - | heart,3,0
+deep,3,Ġde | ep,2,Ġdeep,1,Ġdeep,1,deep,1,0
+respect,6,Ġrespect,1,Ġrespect,1,Ġrespect,1,respect,1,0
+exampul,2,Ġexampul,1,Ġexampul,1,Ġexampul,1,ex | ##amp | ##ul,3,2
+eva,2,Ġe | va,2,Ġeva,1,Ġeva,1,eva,1,0
+si,4,Ġsi,1,Ġsi,1,Ġsi,1,si,1,0
+gud,2,Ġg | ud,2,Ġgud,1,Ġgud,1,gud,1,0
+peson,5,Ġpeson,1,Ġpeson,1,Ġpeson,1,peso | ##n,2,1
+lai,1,Ġlai,1,Ġlai,1,Ġlai,1,lai,1,0
+impotan,3,Ġimp | otan,2,Ġimpotan,1,Ġimpotan,1,im | ##pot | ##an,3,2
+yus-am,5,Ġyus | - | am,3,Ġyus | - | am,3,Ġyus | - | am,3,yu | ##s | - | am,4,1
+bak-am,1,Ġb | ak | - | am,4,Ġbak | - | am,3,Ġbak | - | am,3,bak | - | am,3,0
+blesing,1,Ġble | s | ing,3,Ġblesing,1,Ġblesing,1,ble | ##sing,2,1
+baptize,4,Ġbaptize,1,Ġbaptize,1,Ġbaptize,1,ba | ##pti | ##ze,3,2
+take,5,Ġtake,1,Ġtake,1,Ġtake,1,take,1,0
+All,3,ĠA | ll,2,ĠAll,1,ĠAll,1,All,1,0
+new,6,Ġnew,1,Ġnew,1,Ġnew,1,new,1,0
+mitop,4,Ġmit | op,2,Ġmitop,1,Ġmitop,1,mito | ##p,2,1
+Dey,1,ĠDey,1,ĠDey,1,ĠDey,1,De | ##y,2,1
+liv,1,Ġli | v,2,Ġliv,1,Ġliv,1,liv,1,0
+continue,7,Ġcontinue,1,Ġcontinue,1,Ġcontinue,1,continue,1,0
+sin,5,Ġsin,1,Ġsin,1,Ġsin,1,sin,1,0
+easy,3,Ġeasy,1,Ġeasy,1,Ġeasy,1,easy,1,0
+travel,1,Ġtr | ave | l,3,Ġtr | ave | l,3,Ġtr | ave | l,3,travel,1,-2
+missionary,2,Ġm | is | s | ion | ar | y,6,Ġmissionary,1,Ġmissionary,1,missionary,1,0
+of,6,Ġof,1,Ġof,1,Ġof,1,of,1,0
+elder,8,Ġeld | er,2,Ġelder,1,Ġelder,1,elder,1,0
+tink,6,Ġtink,1,Ġtink,1,Ġtink,1,tin | ##k,2,1
+wuman,3,Ġw | um | an,3,Ġwuman,1,Ġwuman,1,w | ##uman,2,1
+nid-am,3,Ġn | id | - | am,4,Ġnid | - | am,3,Ġnid | - | am,3,nid | - | am,3,0
+chus-am,2,Ġch | us | - | am,4,Ġchus | - | am,3,Ġchus | - | am,3,chu | ##s | - | am,4,1
+BECAUSE,1,ĠB | E | C | A | U | S | E,7,ĠB | E | C | A | U | S | E,7,ĠB | E | C | A | U | S | E,7,BE | ##CA | ##US | ##E,4,-3
+best,3,Ġbest,1,Ġbest,1,Ġbest,1,best,1,0
+ou,6,Ġou,1,Ġou,1,Ġou,1,ou,1,0
+sista,2,Ġsis | ta,2,Ġsista,1,Ġsista,1,sista,1,0
+anoda,1,Ġan | od | a,3,Ġan | od | a,3,Ġan | od | a,3,ano | ##da,2,-1
+kontri,3,Ġkont | ri,2,Ġkontri,1,Ġkontri,1,kon | ##tri,2,1
+jos,3,Ġjos,1,Ġjos,1,Ġjos,1,jos,1,0
+dinai,1,Ġdi | n | ai,3,Ġdi | n | ai,3,Ġdi | n | ai,3,dina | ##i,2,-1
+teik-am,2,Ġteik | - | am,3,Ġteik | - | am,3,Ġteik | - | am,3,te | ##ik | - | am,4,1
+bikos,1,Ġbikos,1,Ġbikos,1,Ġbikos,1,bi | ##kos,2,1
+oun,1,Ġou | n,2,Ġoun,1,Ġoun,1,ou | ##n,2,1
+here,1,Ġhe | re,2,Ġhe | re,2,Ġhe | re,2,here,1,-1
+beta,2,Ġbe | ta,2,Ġbeta,1,Ġbeta,1,beta,1,0
+belt,1,Ġbe | l | t,3,Ġbelt,1,Ġbelt,1,belt,1,0
+soldier,2,Ġso | ld | i | er,4,Ġsoldier,1,Ġsoldier,1,soldier,1,0
+sword,1,Ġs | w | or | d,4,Ġsword,1,Ġsword,1,sword,1,0
+knife,1,Ġk | n | i | fe,4,Ġk | ni | fe,3,Ġk | ni | fe,3,kn | ##ife,2,-1
+Some,3,ĠSome,1,ĠSome,1,ĠSome,1,Some,1,0
+worship,4,Ġworship,1,Ġworship,1,Ġworship,1,worship,1,0
+Plenti,1,ĠPlent | i,2,ĠPlenti,1,ĠPlenti,1,Pl | ##enti,2,1
+ol,12,Ġol,1,Ġol,1,Ġol,1,ol,1,0
+kona,2,Ġk | on | a,3,Ġkona,1,Ġkona,1,kon | ##a,2,1
+kain,5,Ġkain,1,Ġkain,1,Ġkain,1,kai | ##n,2,1
+kul-hat,1,Ġk | ul | - | h | at,5,Ġkul | - | hat,3,Ġkul | - | hat,3,ku | ##l | - | hat,4,1
+Smol,1,ĠS | m | ol,3,ĠS | m | ol,3,ĠS | m | ol,3,Sm | ##ol,2,-1
+dia,4,Ġdia,1,Ġdia,1,Ġdia,1,dia,1,0
+protekt,1,Ġpr | ot | e | kt,4,Ġprotekt,1,Ġprotekt,1,pro | ##tek | ##t,3,2
+Ol,2,ĠO | l,2,ĠOl,1,ĠOl,1,Ol,1,0
+si-am,2,Ġsi | - | am,3,Ġsi | - | am,3,Ġsi | - | am,3,si | - | am,3,0
+korekt,5,Ġkorekt,1,Ġkorekt,1,Ġkorekt,1,kor | ##ekt,2,1
+enjoi,1,Ġenj | o | i,3,Ġenjoi,1,Ġenjoi,1,en | ##jo | ##i,3,2
+change,11,Ġchange,1,Ġchange,1,Ġchange,1,change,1,0
+argue,2,Ġar | g | ue,3,Ġargue,1,Ġargue,1,argue,1,0
+sorry,1,Ġsor | ry,2,Ġsorry,1,Ġsorry,1,sor | ##ry,2,1
+then,2,Ġthe | n,2,Ġthen,1,Ġthen,1,then,1,0
+control,2,Ġcontrol,1,Ġcontrol,1,Ġcontrol,1,control,1,0
+punish,2,Ġp | un | ish,3,Ġpunish,1,Ġpunish,1,pun | ##ish,2,1
+check-am,1,Ġche | ck | - | am,4,Ġcheck | - | am,3,Ġcheck | - | am,3,check | - | am,3,0
+push,2,Ġpush,1,Ġpush,1,Ġpush,1,push,1,0
+remain,2,Ġrem | ain,2,Ġremain,1,Ġremain,1,remain,1,0
+quiet,1,Ġq | u | i | et,4,Ġquiet,1,Ġquiet,1,quiet,1,0
+gift,1,Ġgi | f | t,3,Ġgift,1,Ġgift,1,gift,1,0
+plan,2,Ġpl | an,2,Ġplan,1,Ġplan,1,plan,1,0
+serve,2,Ġser | ve,2,Ġserve,1,Ġserve,1,serve,1,0
+Think,1,ĠTh | ink,2,ĠThink,1,ĠThink,1,Think,1,0
+war,1,Ġwar,1,Ġwar,1,Ġwar,1,war,1,0
+sick,2,Ġs | ick,2,Ġsick,1,Ġsick,1,sick,1,0
+die,4,Ġdie,1,Ġdie,1,Ġdie,1,die,1,0
+study,5,Ġstudy,1,Ġstudy,1,Ġstudy,1,study,1,0
+two,3,Ġtwo,1,Ġtwo,1,Ġtwo,1,two,1,0
+see-am,3,Ġsee | - | am,3,Ġsee | - | am,3,Ġsee | - | am,3,see | - | am,3,0
+chairman,1,Ġch | a | ir | m | an,5,Ġchair | m | an,3,Ġchair | m | an,3,chairman,1,-2
+announce,1,Ġan | n | ou | n | ce,5,Ġan | n | ou | n | ce,5,Ġan | n | ou | n | ce,5,anno | ##unce,2,-3
+during,1,Ġdu | r | ing,3,Ġdu | r | ing,3,Ġdu | r | ing,3,during,1,-2
+important,7,Ġimportant,1,Ġimportant,1,Ġimportant,1,important,1,0
+part,1,Ġpart,1,Ġpart,1,Ġpart,1,part,1,0
+enter,2,Ġe | nt | er,3,Ġenter,1,Ġenter,1,enter,1,0
+hall,1,Ġh | all,2,Ġh | all,2,Ġh | all,2,hall,1,-1
+They,9,ĠThey,1,ĠThey,1,ĠThey,1,They,1,0
+danger,2,Ġd | anger,2,Ġdanger,1,Ġdanger,1,danger,1,0
+rich,2,Ġ | rich,2,Ġrich,1,Ġrich,1,rich,1,0
+treat,2,Ġtreat,1,Ġtreat,1,Ġtreat,1,treat,1,0
+bring,2,Ġbring,1,Ġbring,1,Ġbring,1,bring,1,0
+benefit,4,Ġbe | n | ef | it,4,Ġbenefit,1,Ġbenefit,1,benefit,1,0
+De,1,ĠD | e,2,ĠDe,1,ĠDe,1,De,1,0
+kweshon,1,Ġk | w | e | sh | on,5,Ġkweshon,1,Ġkweshon,1,k | ##wes | ##hon,3,2
+folo,1,Ġfo | l | o,3,Ġfolo,1,Ġfolo,1,f | ##olo,2,1
+cheik,3,Ġche | ik,2,Ġcheik,1,Ġcheik,1,che | ##ik,2,1
+everlasting,1,Ġever | l | ast | ing,4,Ġeverlasting,1,Ġeverlasting,1,ever | ##lasti | ##ng,3,2
+sign,1,Ġsi | g | n,3,Ġsi | gn,2,Ġsi | gn,2,sign,1,-1
+loss,1,Ġl | os | s,3,Ġloss,1,Ġloss,1,loss,1,0
+head,3,Ġhe | ad,2,Ġhead,1,Ġhead,1,head,1,0
+moni,2,Ġm | on | i,3,Ġmoni,1,Ġmoni,1,mon | ##i,2,1
+learn-am,3,Ġlearn | - | am,3,Ġlearn | - | am,3,Ġlearn | - | am,3,learn | - | am,3,0
+weit,1,Ġwe | it,2,Ġweit,1,Ġweit,1,weit,1,0
+tich,2,Ġt | ich,2,Ġtich,1,Ġtich,1,ti | ##ch,2,1
+disaipul,2,Ġdis | a | ipul,3,Ġdisaipul,1,Ġdisaipul,1,disa | ##ip | ##ul,3,2
+Taim,2,ĠT | a | im,3,ĠTaim,1,ĠTaim,1,Tai | ##m,2,1
+chus,4,Ġch | us,2,Ġchus,1,Ġchus,1,chu | ##s,2,1
+hier-am,1,Ġhi | er | - | am,4,Ġhier | - | am,3,Ġhier | - | am,3,hier | - | am,3,0
+luk-am,1,Ġluk | - | am,3,Ġluk | - | am,3,Ġluk | - | am,3,lu | ##k | - | am,4,1
+Instead,2,ĠI | n | stead,3,ĠInstead,1,ĠInstead,1,Instead,1,0
+complete,1,Ġcomp | le | t | e,4,Ġcomplete,1,Ġcomplete,1,complete,1,0
+witness,1,Ġw | it | n | e | ss,5,Ġwitness,1,Ġwitness,1,witness,1,0
+news,3,Ġnews,1,Ġnews,1,Ġnews,1,news,1,0
+small,4,Ġsmall,1,Ġsmall,1,Ġsmall,1,small,1,0
+Sometime,2,ĠSom | etime,2,ĠSometime,1,ĠSometime,1,Some | ##time,2,1
+send,1,Ġse | nd,2,Ġsend,1,Ġsend,1,send,1,0
+receive,1,Ġre | ce | ive,3,Ġre | ce | ive,3,Ġre | ce | ive,3,receive,1,-2
+letter,1,Ġletter,1,Ġletter,1,Ġletter,1,letter,1,0
+humble,2,Ġh | um | ble,3,Ġhumble,1,Ġhumble,1,hu | ##mble,2,1
+decision,3,Ġdecision,1,Ġdecision,1,Ġdecision,1,decision,1,0
+Since,2,ĠS | in | ce,3,ĠSince,1,ĠSince,1,Since,1,0
+perfect,3,Ġp | er | fect,3,Ġperfect,1,Ġperfect,1,perfect,1,0
+struggle,3,Ġstr | ug | g | le,4,Ġstruggle,1,Ġstruggle,1,struggle,1,0
+regret,1,Ġre | g | r | et,4,Ġregret,1,Ġregret,1,re | ##gret,2,1
+only,5,Ġonly,1,Ġonly,1,Ġonly,1,only,1,0
+mistake,2,Ġmistake,1,Ġmistake,1,Ġmistake,1,mis | ##take,2,1
+leave-am,3,Ġleave | - | am,3,Ġleave | - | am,3,Ġleave | - | am,3,leave | - | am,3,0
+proud,2,Ġpr | ou | d,3,Ġproud,1,Ġproud,1,proud,1,0
+suffer,3,Ġsuffer,1,Ġsuffer,1,Ġsuffer,1,su | ##ffer,2,1
+company,2,Ġcomp | an | y,3,Ġcompany,1,Ġcompany,1,company,1,0
+useless,1,Ġuse | le | ss,3,Ġuseless,1,Ġuseless,1,use | ##less,2,1
+wrong,1,Ġwr | ong,2,Ġwrong,1,Ġwrong,1,wrong,1,0
+bifo,2,Ġbi | f | o,3,Ġbifo,1,Ġbifo,1,bi | ##fo,2,1
+daa,3,Ġdaa,1,Ġdaa,1,Ġdaa,1,da | ##a,2,1
+troubul,1,Ġtrou | b | ul,3,Ġtroubul,1,Ġtroubul,1,tro | ##ub | ##ul,3,2
+stat,2,Ġst | at,2,Ġstat,1,Ġstat,1,stat,1,0
+run,1,Ġr | un,2,Ġrun,1,Ġrun,1,run,1,0
+another,1,Ġan | other,2,Ġanother,1,Ġanother,1,another,1,0
+lie-lie,1,Ġlie | - | li | e,4,Ġlie | - | lie,3,Ġlie | - | lie,3,lie | - | lie,3,0
+god,1,Ġgo | d,2,Ġgod,1,Ġgod,1,god,1,0
+rule,1,Ġr | u | le,3,Ġrule,1,Ġrule,1,rule,1,0
+heaven,1,Ġhe | a | ven,3,Ġheaven,1,Ġheaven,1,he | ##aven,2,1
+earth,1,Ġe | art | h,3,Ġearth,1,Ġearth,1,earth,1,0
+magazine,1,Ġma | g | a | z | ine,5,Ġmagazine,1,Ġmagazine,1,magazine,1,0
+power,1,Ġpower,1,Ġpower,1,Ġpower,1,power,1,0
+win,1,Ġw | in,2,Ġwin,1,Ġwin,1,win,1,0
+Fo,4,ĠFo,1,ĠFo,1,ĠFo,1,F | ##o,2,1
+buy,1,Ġbu | y,2,Ġbuy,1,Ġbuy,1,buy,1,0
+credit,1,Ġc | re | d | it,4,Ġcre | d | it,3,Ġcre | d | it,3,credit,1,-2
+card,1,Ġc | ard,2,Ġcard,1,Ġcard,1,card,1,0
+deny-am,1,Ġdeny | - | am,3,Ġdeny | - | am,3,Ġdeny | - | am,3,den | ##y | - | am,4,1
+school,7,Ġschool,1,Ġschool,1,Ġschool,1,school,1,0
+Then,2,ĠThen,1,ĠThen,1,ĠThen,1,Then,1,0
+use-am,3,Ġuse | - | am,3,Ġuse | - | am,3,Ġuse | - | am,3,use | - | am,3,0
+Even,5,ĠEven,1,ĠEven,1,ĠEven,1,Even,1,0
+chance,2,Ġchan | ce,2,Ġchance,1,Ġchance,1,chance,1,0
+stranger,2,Ġstr | anger,2,Ġstranger,1,Ġstranger,1,strange | ##r,2,1
+inside,3,Ġinside,1,Ġinside,1,Ġinside,1,inside,1,0
+stil,2,Ġst | il,2,Ġstil,1,Ġstil,1,stil,1,0
+bear,1,Ġbe | ar,2,Ġbear,1,Ġbear,1,bear,1,0
+surrender,1,Ġsu | r | re | nd | er,5,Ġsurrender,1,Ġsurrender,1,surrender,1,0
+stop,2,Ġstop,1,Ġstop,1,Ġstop,1,stop,1,0
+Komot,1,Ġ | K | om | ot,4,ĠK | om | ot,3,ĠK | om | ot,3,Kom | ##ot,2,-1
+since,2,Ġsin | ce,2,Ġsince,1,Ġsince,1,since,1,0
+God,2,ĠGod,1,ĠGod,1,ĠGod,1,God,1,0
+neim,2,Ġne | im,2,Ġne | im,2,Ġne | im,2,nei | ##m,2,0
+onli,3,Ġon | li,2,Ġonli,1,Ġonli,1,on | ##li,2,1
+smol,4,Ġsm | ol,2,Ġsmol,1,Ġsmol,1,smo | ##l,2,1
+pleis,5,Ġpleis,1,Ġpleis,1,Ġpleis,1,pl | ##eis,2,1
+ivin,2,Ġi | vin,2,Ġivin,1,Ġivin,1,i | ##vin,2,1
+ul,1,Ġ | ul,2,Ġul,1,Ġul,1,ul,1,0
+kopi,1,Ġk | op | i,3,Ġkopi,1,Ġkopi,1,kopi,1,0
+skripcho,1,Ġsk | ri | p | ch | o,5,Ġsk | ri | p | cho,4,Ġsk | ri | p | cho,4,sk | ##rip | ##cho,3,-1
+tausen,1,Ġta | use | n,3,Ġta | use | n,3,Ġta | use | n,3,tau | ##sen,2,-1
+leader,2,Ġle | ad | er,3,Ġleader,1,Ġleader,1,leader,1,0
+Ou,2,ĠO | u,2,ĠOu,1,ĠOu,1,Ou,1,0
+rait,2,Ġr | ait,2,Ġrait,1,Ġrait,1,rai | ##t,2,1
+bak,3,Ġb | ak,2,Ġbak,1,Ġbak,1,bak,1,0
+listen,2,Ġl | ist | en,3,Ġlisten,1,Ġlisten,1,listen,1,0
+Number,1,ĠN | u | mb | er,4,ĠN | umb | er,3,ĠN | umb | er,3,Number,1,-2
+move,3,Ġmove,1,Ġmove,1,Ġmove,1,move,1,0
+worry,1,Ġworry,1,Ġworry,1,Ġworry,1,wo | ##rry,2,1
+trust,1,Ġtr | ust,2,Ġtrust,1,Ġtrust,1,trust,1,0
+friend,6,Ġfriend,1,Ġfriend,1,Ġfriend,1,friend,1,0
+different-different,1,Ġdifferent | - | d | i | fferent,5,Ġdifferent | - | different,3,Ġdifferent | - | different,3,different | - | different,3,0
+learn,3,Ġlearn,1,Ġlearn,1,Ġlearn,1,learn,1,0
+culture,1,Ġc | ult | ure,3,Ġculture,1,Ġculture,1,culture,1,0
+Which,3,ĠWhich,1,ĠWhich,1,ĠWhich,1,W | ##hic | ##h,3,2
+next,3,Ġnext,1,Ġnext,1,Ġnext,1,next,1,0
+simpul,1,Ġs | im | p | ul,4,Ġsimpul,1,Ġsimpul,1,sim | ##pul,2,1
+explein,2,Ġex | ple | in,3,Ġexplein,1,Ġexplein,1,ex | ##ple | ##in,3,2
+ondastan-am,1,Ġon | d | ast | an | - | am,6,Ġondastan | - | am,3,Ġondastan | - | am,3,ondas | ##tan | - | am,4,1
+different,3,Ġdifferent,1,Ġdifferent,1,Ġdifferent,1,different,1,0
+hear,2,Ġhear,1,Ġhear,1,Ġhear,1,hear,1,0
+mature,1,Ġma | t | ure,3,Ġma | t | ure,3,Ġma | t | ure,3,mature,1,-2
+welkam,4,Ġwe | lk | am,3,Ġwelkam,1,Ġwelkam,1,wel | ##kam,2,1
+succeed,2,Ġsu | c | ceed,3,Ġsucceed,1,Ġsucceed,1,succeed,1,0
+du-am,2,Ġdu | - | am,3,Ġdu | - | am,3,Ġdu | - | am,3,du | - | am,3,0
+Fear,1,ĠF | ear,2,ĠF | ear,2,ĠF | ear,2,Fear,1,-1
+behave,2,Ġbe | h | ave,3,Ġbehave,1,Ġbehave,1,be | ##hav | ##e,3,2
+Bot,5,ĠBot,1,ĠBot,1,ĠBot,1,Bot,1,0
+message,2,Ġme | ss | age,3,Ġmessage,1,Ġmessage,1,message,1,0
+whether,4,Ġw | he | ther,3,Ġwhether,1,Ġwhether,1,whether,1,0
+enjoyment,2,Ġenjoy | ment,2,Ġenjoy | ment,2,Ġenjoy | ment,2,enjoy | ##ment,2,0
+disciple,1,Ġdis | c | ip | le,4,Ġdisciple,1,Ġdisciple,1,disc | ##iple,2,1
+taya,2,Ġt | ay | a,3,Ġtaya,1,Ġtaya,1,tay | ##a,2,1
+ron,1,Ġr | on,2,Ġron,1,Ġron,1,ro | ##n,2,1
+Any,1,ĠA | ny,2,ĠAny,1,ĠAny,1,Any,1,0
+trouwei,1,Ġtrou | w | ei,3,Ġtrouwei,1,Ġtrouwei,1,tro | ##uwe | ##i,3,2
+take-am,1,Ġtake | - | am,3,Ġtake | - | am,3,Ġtake | - | am,3,take | - | am,3,0
+back,1,Ġback,1,Ġback,1,Ġback,1,back,1,0
+married,2,Ġmarried,1,Ġmarried,1,Ġmarried,1,married,1,0
+pay,2,Ġp | ay,2,Ġpay,1,Ġpay,1,pay,1,0
+debt,1,Ġde | b | t,3,Ġdebt,1,Ġdebt,1,debt,1,0
+never,3,Ġne | ver,2,Ġnever,1,Ġnever,1,never,1,0
+tradition,1,Ġtr | ad | it | ion,4,Ġtr | ad | ition,3,Ġtr | ad | ition,3,tradition,1,-2
+nothing,1,Ġno | thing,2,Ġnothing,1,Ġnothing,1,nothing,1,0
+ready,1,Ġread | y,2,Ġready,1,Ġready,1,ready,1,0
+direct,1,Ġdi | rect,2,Ġdirect,1,Ġdirect,1,direct,1,0
+especially,2,Ġe | s | pe | ci | ally,5,Ġespecially,1,Ġespecially,1,especially,1,0
+faithful,1,Ġfaith | ful,2,Ġfaithful,1,Ġfaithful,1,faith | ##ful,2,1
+discreet,1,Ġdis | c | re | et,4,Ġdiscreet,1,Ġdiscreet,1,disc | ##ree | ##t,3,2
+slave,1,Ġs | l | ave,3,Ġslave,1,Ġslave,1,slave,1,0
+wori,2,Ġwor | i,2,Ġwori,1,Ġwori,1,wo | ##ri,2,1
+foseika,1,Ġfo | se | ik | a,4,Ġfoseika,1,Ġfoseika,1,fos | ##eik | ##a,3,2
+graun,3,Ġgr | a | un,3,Ġgraun,1,Ġgraun,1,grau | ##n,2,1
+finish,4,Ġfin | ish,2,Ġfinish,1,Ġfinish,1,finish,1,0
+nova,1,Ġno | va,2,Ġnova,1,Ġnova,1,nova,1,0
+answer,2,Ġanswer,1,Ġanswer,1,Ġanswer,1,answer,1,0
+like-am,1,Ġlike | - | am,3,Ġlike | - | am,3,Ġlike | - | am,3,like | - | am,3,0
+rison,1,Ġr | ison,2,Ġrison,1,Ġrison,1,ri | ##son,2,1
+wai,3,Ġw | ai,2,Ġwai,1,Ġwai,1,wa | ##i,2,1
+respekt,5,Ġrespe | kt,2,Ġrespekt,1,Ġrespekt,1,resp | ##ekt,2,1
+ova,3,Ġo | va,2,Ġova,1,Ġova,1,ova,1,0
+hed,1,Ġhe | d,2,Ġhe | d,2,Ġhe | d,2,hed,1,-1
+foget,1,Ġfo | get,2,Ġfo | get,2,Ġfo | get,2,fog | ##et,2,0
+treinja,2,Ġtre | in | j | a,4,Ġtreinja,1,Ġtreinja,1,trei | ##nja,2,1
+Wan,1,ĠW | an,2,ĠWan,1,ĠWan,1,Wan,1,0
+drop,2,Ġdr | op,2,Ġdrop,1,Ġdrop,1,drop,1,0
+wata,2,Ġw | at | a,3,Ġwata,1,Ġwata,1,wat | ##a,2,1
+plenti,9,Ġplenti,1,Ġplenti,1,Ġplenti,1,pl | ##enti,2,1
+bot,2,Ġb | ot,2,Ġbot,1,Ġbot,1,bot,1,0
+wet,1,Ġwe | t,2,Ġwe | t,2,Ġwe | t,2,wet,1,-1
+As,5,ĠAs,1,ĠAs,1,ĠAs,1,As,1,0
+toilet,1,Ġto | i | le | t,4,Ġto | ile | t,3,Ġto | ile | t,3,toile | ##t,2,-1
+wild,1,Ġwi | ld,2,Ġwild,1,Ġwild,1,wild,1,0
+face,2,Ġf | ace,2,Ġface,1,Ġface,1,face,1,0
+tattoo,1,Ġt | at | t | oo,4,Ġt | at | t | oo,4,Ġt | at | t | oo,4,tatt | ##oo,2,-2
+skin,3,Ġsk | in,2,Ġskin,1,Ġskin,1,skin,1,0
+condemn,1,Ġc | ond | e | m | n,5,Ġcond | em | n,3,Ġcond | em | n,3,conde | ##mn,2,-1
+who,1,Ġwho,1,Ġwho,1,Ġwho,1,who,1,0
+Den,1,ĠD | en,2,ĠDen,1,ĠDen,1,Den,1,0
+en,1,Ġen,1,Ġen,1,Ġen,1,en,1,0
+paragraf,1,Ġp | ara | g | r | a | f,6,Ġp | ara | gr | a | f,5,Ġp | ara | gr | a | f,5,para | ##graf,2,-3
+hed-tok,1,Ġhe | d | - | t | ok,5,Ġhe | d | - | t | ok,5,Ġhe | d | - | t | ok,5,hed | - | tok,3,-2
+insaid,2,Ġinsaid,1,Ġinsaid,1,Ġinsaid,1,ins | ##aid,2,1
+buk,3,Ġb | uk,2,Ġbuk,1,Ġbuk,1,bu | ##k,2,1
+dip,2,Ġdi | p,2,Ġdip,1,Ġdip,1,di | ##p,2,1
+rid-am,2,Ġri | d | - | am,4,Ġrid | - | am,3,Ġrid | - | am,3,ri | ##d | - | am,4,1
+People,2,ĠPe | ople,2,ĠPeople,1,ĠPeople,1,People,1,0
+tru,2,Ġtru,1,Ġtru,1,Ġtru,1,tr | ##u,2,1
+cause,1,Ġc | ause,2,Ġcause,1,Ġcause,1,cause,1,0
+pain,2,Ġp | ain,2,Ġpain,1,Ġpain,1,pain,1,0
+sorry-sorry,1,Ġsor | ry | - | s | or | ry,6,Ġsorry | - | s | or | ry,5,Ġsorry | - | s | or | ry,5,sor | ##ry | - | sor | ##ry,5,0
+fix-am,1,Ġfi | x | - | am,4,Ġfix | - | am,3,Ġfix | - | am,3,fi | ##x | - | am,4,1
+own,3,Ġown,1,Ġown,1,Ġown,1,own,1,0
+wori-wori,1,Ġwor | i | - | w | or | i,6,Ġwori | - | w | or | i,5,Ġwori | - | w | or | i,5,wo | ##ri | - | wo | ##ri,5,0
+hambok,1,Ġh | am | b | ok,4,Ġhambok,1,Ġhambok,1,ham | ##bok,2,1
+seim,2,Ġse | im,2,Ġseim,1,Ġseim,1,sei | ##m,2,1
+sorry-heart,1,Ġsor | ry | - | heart,4,Ġsorry | - | heart,3,Ġsorry | - | heart,3,sor | ##ry | - | heart,4,1
+teik,4,Ġteik,1,Ġteik,1,Ġteik,1,te | ##ik,2,1
+stan,1,Ġst | an,2,Ġstan,1,Ġstan,1,stan,1,0
+Teach,1,ĠT | e | ach,3,ĠT | e | ach,3,ĠT | e | ach,3,Tea | ##ch,2,-1
+prepare,1,Ġpre | p | are,3,Ġprepare,1,Ġprepare,1,prepare,1,0
+waka,2,Ġw | ak | a,3,Ġwaka,1,Ġwaka,1,wa | ##ka,2,1
+save,1,Ġs | ave,2,Ġsave,1,Ġsave,1,save,1,0
+nak,1,Ġna | k,2,Ġnak,1,Ġnak,1,nak,1,0
+foot,2,Ġfo | ot,2,Ġfoot,1,Ġfoot,1,foot,1,0
+Place,2,ĠP | l | ace,3,ĠPlace,1,ĠPlace,1,Place,1,0
+sakrifais,1,Ġs | ak | ri | f | a | is,6,Ġsakrifais,1,Ġsakrifais,1,sa | ##kr | ##ifa | ##is,4,3
+meik-am,3,Ġmeik | - | am,3,Ġmeik | - | am,3,Ġmeik | - | am,3,mei | ##k | - | am,4,1
+prayer,1,Ġpr | ay | er,3,Ġprayer,1,Ġprayer,1,prayer,1,0
+young,4,Ġyoung,1,Ġyoung,1,Ġyoung,1,young,1,0
+enjoy,1,Ġenjoy,1,Ġenjoy,1,Ġenjoy,1,enjoy,1,0
+wash,2,Ġw | ash,2,Ġwash,1,Ġwash,1,was | ##h,2,1
+open,2,Ġ | op | en,3,Ġopen,1,Ġopen,1,open,1,0
+Hau,2,ĠH | a | u,3,ĠHau,1,ĠHau,1,Ha | ##u,2,1
+disaid,2,Ġdis | aid,2,Ġdisaid,1,Ġdisaid,1,disa | ##id,2,1
+lesson,1,Ġle | ss | on,3,Ġlesson,1,Ġlesson,1,less | ##on,2,1
+kari-am,1,Ġk | ar | i | - | am,5,Ġkari | - | am,3,Ġkari | - | am,3,kar | ##i | - | am,4,1
+blessing,4,Ġblessing,1,Ġblessing,1,Ġblessing,1,ble | ##ssing,2,1
+experience,1,Ġex | p | er | i | en | ce,6,Ġex | p | er | i | ence,5,Ġex | p | er | i | ence,5,experience,1,-4
+counsel,1,Ġcou | n | se | l,4,Ġcou | n | se | l,4,Ġcou | n | se | l,4,co | ##unsel,2,-2
+organize,1,Ġor | g | an | i | ze,5,Ġorgan | i | ze,3,Ġorgan | i | ze,3,organize,1,-2
+happy,1,Ġhapp | y,2,Ġhappy,1,Ġhappy,1,happy,1,0
+afta,3,Ġaf | ta,2,Ġaf | ta,2,Ġaf | ta,2,af | ##ta,2,0
+grow,6,Ġgrow,1,Ġgrow,1,Ġgrow,1,grow,1,0
+dat,1,Ġd | at,2,Ġdat,1,Ġdat,1,dat,1,0
+eni,2,Ġeni,1,Ġeni,1,Ġeni,1,eni,1,0
+govemen,1,Ġgo | ve | m | en,4,Ġgovemen,1,Ġgovemen,1,gov | ##emen,2,1
+Tink,1,ĠT | ink,2,ĠTink,1,ĠTink,1,Tin | ##k,2,1
+invait,1,Ġin | va | it,3,Ġinvait,1,Ġinvait,1,in | ##vait,2,1
+blood,2,Ġb | l | oo | d,4,Ġblood,1,Ġblood,1,blood,1,0
+holi,1,Ġh | ol | i,3,Ġh | ol | i,3,Ġh | ol | i,3,hol | ##i,2,-1
+ponish,1,Ġp | on | ish,3,Ġponish,1,Ġponish,1,po | ##nish,2,1
+Just,2,Ġ | J | ust,3,ĠJust,1,ĠJust,1,Just,1,0
+watchman,1,Ġw | at | ch | m | an,5,Ġwatch | m | an,3,Ġwatch | m | an,3,watch | ##man,2,-1
+up,1,Ġu | p,2,Ġup,1,Ġup,1,up,1,0
+night,2,Ġn | i | ght,3,Ġnight,1,Ġnight,1,night,1,0
+tru-tru,1,Ġtru | - | t | r | u,5,Ġtru | - | t | ru,4,Ġtru | - | t | ru,4,tr | ##u | - | tr | ##u,5,1
+Learn,1,Ġ | L | e | arn,4,ĠL | e | arn,3,ĠL | e | arn,3,Lear | ##n,2,-1
+song,1,Ġs | ong,2,Ġsong,1,Ġsong,1,song,1,0
+come,1,Ġcome,1,Ġcome,1,Ġcome,1,come,1,0
+very,1,Ġ | ver | y,3,Ġvery,1,Ġvery,1,very,1,0
+zink,1,Ġ | z | ink,3,Ġ | z | ink,3,Ġ | z | ink,3,zin | ##k,2,-1
+window,1,Ġw | ind | ow,3,Ġwindow,1,Ġwindow,1,window,1,0
+door,1,Ġdo | or,2,Ġdoor,1,Ġdoor,1,door,1,0
+promis-am,1,Ġprom | is | - | am,4,Ġpromis | - | am,3,Ġpromis | - | am,3,pro | ##mis | - | am,4,1
+build,2,Ġbu | i | ld,3,Ġbuild,1,Ġbuild,1,build,1,0
+alter,1,Ġa | l | ter,3,Ġal | ter,2,Ġal | ter,2,alter,1,-1
+temple,2,Ġte | m | ple,3,Ġtemple,1,Ġtemple,1,temple,1,0
+had,1,Ġh | ad,2,Ġh | ad,2,Ġh | ad,2,had,1,-1
+cheinj,3,Ġche | in | j,3,Ġcheinj,1,Ġcheinj,1,che | ##in | ##j,3,2
+tok-am,1,Ġtok | - | am,3,Ġtok | - | am,3,Ġtok | - | am,3,tok | - | am,3,0
+research,1,Ġre | se | ar | ch,4,Ġre | se | ar | ch,4,Ġre | se | ar | ch,4,research,1,-3
+Helep,1,ĠH | e | lep,3,ĠH | e | lep,3,ĠH | e | lep,3,He | ##le | ##p,3,0
+idea,1,Ġi | d | e | a,4,Ġidea,1,Ġidea,1,idea,1,0
+politics,1,Ġp | ol | iti | c | s,5,Ġpolitics,1,Ġpolitics,1,politics,1,0
+normal,1,Ġn | or | m | al,4,Ġnormal,1,Ġnormal,1,normal,1,0
+Ting,1,ĠT | ing,2,ĠTing,1,ĠTing,1,Tin | ##g,2,1
+pik,1,Ġpik,1,Ġpik,1,Ġpik,1,pi | ##k,2,1
+vois,1,Ġv | o | is,3,Ġv | o | is,3,Ġv | o | is,3,voi | ##s,2,-1
+sing,2,Ġsing,1,Ġsing,1,Ġsing,1,sing,1,0
+disfellowship,1,Ġdis | fe | llow | ship,4,Ġdis | fe | llow | ship,4,Ġdis | fe | llow | ship,4,dis | ##fel | ##low | ##ship,4,0
+cake,1,Ġc | ake,2,Ġc | ake,2,Ġc | ake,2,ca | ##ke,2,0
+step,1,Ġst | ep,2,Ġstep,1,Ġstep,1,step,1,0
+jump,1,Ġj | um | p,3,Ġj | um | p,3,Ġj | um | p,3,jump,1,-2
+high,2,Ġhi | gh,2,Ġhigh,1,Ġhigh,1,high,1,0
+great,1,Ġg | re | at,3,Ġgreat,1,Ġgreat,1,great,1,0
+tribulation,1,Ġt | ri | b | ul | ation,5,Ġtribulation,1,Ġtribulation,1,tribu | ##lation,2,1
+slack,1,Ġs | l | ack,3,Ġs | l | ack,3,Ġs | l | ack,3,sl | ##ack,2,-1
+preaching,2,Ġpreach | ing,2,Ġpreaching,1,Ġpreaching,1,pre | ##aching,2,1
+Problem,1,ĠP | r | o | blem,4,ĠProblem,1,ĠProblem,1,Problem,1,0
+mashin,1,Ġma | sh | in,3,Ġmashin,1,Ġmashin,1,mas | ##hin,2,1
+boil,1,Ġb | o | il,3,Ġb | oil,2,Ġb | oil,2,bo | ##il,2,0
+print,1,Ġpr | in | t,3,Ġprint,1,Ġprint,1,print,1,0
+ofis,1,Ġof | is,2,Ġof | is,2,Ġof | is,2,of | ##is,2,0
+myuzik,2,Ġm | y | u | z | ik,5,Ġmy | u | z | ik,4,Ġmy | u | z | ik,4,my | ##uzi | ##k,3,-1
+fim,2,Ġf | im,2,Ġf | im,2,Ġf | im,2,fim,1,-1
+deiti,1,Ġde | iti,2,Ġde | iti,2,Ġde | iti,2,dei | ##ti,2,0
+entertainment,1,Ġe | nt | er | t | ain | ment,6,Ġentertainment,1,Ġentertainment,1,entertainment,1,0
+group,1,Ġgrou | p,2,Ġgroup,1,Ġgroup,1,group,1,0
+Elda,1,ĠE | ld | a,3,ĠEld | a,2,ĠEld | a,2,El | ##da,2,0
+telefoun,1,Ġte | le | f | ou | n,5,Ġtelefoun,1,Ġtelefoun,1,tele | ##fo | ##un,3,2
+lisin,1,Ġl | is | in,3,Ġlisin,1,Ġlisin,1,li | ##sin,2,1
+program,2,Ġpro | g | r | am,4,Ġprogram,1,Ġprogram,1,program,1,0
+on,1,Ġon,1,Ġon,1,Ġon,1,on,1,0
+record-am,1,Ġre | c | or | d | - | am,6,Ġre | c | ord | - | am,5,Ġre | c | ord | - | am,5,record | - | am,3,-2
+muv,1,Ġm | u | v,3,Ġmuv,1,Ġmuv,1,mu | ##v,2,1
+kop,1,Ġk | op,2,Ġk | op,2,Ġk | op,2,kop,1,-1
+Give,1,ĠG | ive,2,ĠGive,1,ĠGive,1,Give,1,0
+five,1,Ġfi | ve,2,Ġfi | ve,2,Ġfi | ve,2,five,1,-1
+concern,2,Ġcon | c | er | n,4,Ġcon | c | er | n,4,Ġcon | c | er | n,4,concern,1,-3
+against,2,Ġagain | st,2,Ġagainst,1,Ġagainst,1,against,1,0
+body,2,Ġb | od | y,3,Ġbody,1,Ġbody,1,body,1,0
+want-am,2,Ġwant | - | am,3,Ġwant | - | am,3,Ġwant | - | am,3,want | - | am,3,0
+money,2,Ġmoney,1,Ġmoney,1,Ġmoney,1,money,1,0
+chop,3,Ġchop,1,Ġchop,1,Ġchop,1,cho | ##p,2,1
+doctor,1,Ġdo | ct | or,3,Ġdoctor,1,Ġdoctor,1,doctor,1,0
+medicine,1,Ġme | d | ic | ine,4,Ġmedicine,1,Ġmedicine,1,medicine,1,0
+evolution,1,Ġe | v | ol | ut | ion,5,Ġe | v | ol | ut | ion,5,Ġe | v | ol | ut | ion,5,evolution,1,-4
+roud,1,Ġr | ou | d,3,Ġr | oud,2,Ġr | oud,2,ro | ##ud,2,0
+boxing,1,Ġb | o | x | ing,4,Ġb | o | x | ing,4,Ġb | o | x | ing,4,boxing,1,-3
+glad-heart,1,Ġglad | - | heart,3,Ġglad | - | heart,3,Ġglad | - | heart,3,g | ##lad | - | heart,4,1
+master,1,Ġma | st | er,3,Ġma | st | er,3,Ġma | st | er,3,master,1,-2
+diferen,3,Ġdi | fer | en,3,Ġdiferen,1,Ġdiferen,1,di | ##fere | ##n,3,2
+animol,1,Ġan | im | ol,3,Ġanimol,1,Ġanimol,1,ani | ##mol,2,1
+rid,2,Ġri | d,2,Ġrid,1,Ġrid,1,ri | ##d,2,1
+page,1,Ġp | age,2,Ġp | age,2,Ġp | age,2,page,1,-1
+Bad,1,ĠB | ad,2,ĠB | ad,2,ĠB | ad,2,Bad,1,-1
+correct,4,Ġcorrect,1,Ġcorrect,1,Ġcorrect,1,correct,1,0
+advice,1,Ġadvice,1,Ġadvice,1,Ġadvice,1,advice,1,0
+everyday,1,Ġever | y | d | ay,4,Ġeveryday,1,Ġeveryday,1,every | ##day,2,1
+Another,2,ĠAn | other,2,ĠAn | other,2,ĠAn | other,2,Another,1,-1
+warn,1,Ġw | arn,2,Ġwarn,1,Ġwarn,1,war | ##n,2,1
+peipa,1,Ġpe | ip | a,3,Ġpeipa,1,Ġpeipa,1,pe | ##ipa,2,1
+boyfriend,1,Ġb | oy | f | rie | nd,5,Ġboy | f | rie | nd,4,Ġboy | f | rie | nd,4,boyfriend,1,-3
+government,2,Ġgo | ver | n | ment,4,Ġgovernment,1,Ġgovernment,1,government,1,0
+trai,1,Ġtr | ai,2,Ġtrai,1,Ġtrai,1,trai,1,0
+laik-am,2,Ġlaik | - | am,3,Ġlaik | - | am,3,Ġlaik | - | am,3,lai | ##k | - | am,4,1
+sport,1,Ġs | port,2,Ġsport,1,Ġsport,1,sport,1,0
+territory,1,Ġt | er | r | it | or | y,6,Ġt | er | r | it | or | y,6,Ġt | er | r | it | or | y,6,territory,1,-5
+moto-saikul,1,Ġm | ot | o | - | s | a | ik | ul,8,Ġmot | o | - | sa | ikul,5,Ġmot | o | - | sa | ikul,5,moto | - | sai | ##kul,4,-1
+ask-am,1,Ġask | - | am,3,Ġask | - | am,3,Ġask | - | am,3,ask | - | am,3,0
+Memba,1,ĠM | e | mb | a,4,ĠMemba,1,ĠMemba,1,Mem | ##ba,2,1
+stori,1,Ġstor | i,2,Ġstori,1,Ġstori,1,stor | ##i,2,1
+with-am,1,Ġwith | - | am,3,Ġwith | - | am,3,Ġwith | - | am,3,with | - | am,3,0
+Because,2,ĠBe | cause,2,ĠBecause,1,ĠBecause,1,Because,1,0
+condition,1,Ġc | ond | it | ion,4,Ġcondition,1,Ġcondition,1,condition,1,0
+color,1,Ġc | ol | or,3,Ġcolor,1,Ġcolor,1,color,1,0
+quick-quick,1,Ġquick | - | quick,3,Ġquick | - | quick,3,Ġquick | - | quick,3,quick | - | quick,3,0
+weak,1,Ġwe | ak,2,Ġweak,1,Ġweak,1,weak,1,0
+arrange,1,Ġar | r | an | ge,4,Ġarrange,1,Ġarrange,1,arra | ##nge,2,1
+principal,1,Ġpr | in | c | ip | al,5,Ġprin | c | ip | al,4,Ġprin | c | ip | al,4,principal,1,-3
+gri,1,Ġgri,1,Ġgri,1,Ġgri,1,gr | ##i,2,1
+either,1,Ġe | it | her,3,Ġe | it | her,3,Ġe | it | her,3,either,1,-2
+neck,1,Ġne | ck,2,Ġne | ck,2,Ġne | ck,2,neck,1,-1
+discourage,1,Ġdis | courage,2,Ġdiscourage,1,Ġdiscourage,1,disco | ##ura | ##ge,3,2
+gold,1,Ġgo | ld,2,Ġgold,1,Ġgold,1,gold,1,0
+boy,1,Ġb | oy,2,Ġboy,1,Ġboy,1,boy,1,0
+name,2,Ġn | ame,2,Ġname,1,Ġname,1,name,1,0
+honor,2,Ġh | on | or,3,Ġhonor,1,Ġhonor,1,honor,1,0
+will,1,Ġwi | ll,2,Ġwi | ll,2,Ġwi | ll,2,will,1,-1
+lukot,1,Ġlukot,1,Ġlukot,1,Ġlukot,1,lu | ##kot,2,1
+sik,2,Ġs | ik,2,Ġsik,1,Ġsik,1,sik,1,0
+gein,1,Ġg | e | in,3,Ġgein,1,Ġgein,1,ge | ##in,2,1
+stei,1,Ġst | ei,2,Ġstei,1,Ġstei,1,st | ##ei,2,1
+Me,1,ĠM | e,2,ĠM | e,2,ĠM | e,2,Me,1,-1
+partner,1,Ġpart | ner,2,Ġpartner,1,Ġpartner,1,partner,1,0
+back-am,1,Ġback | - | am,3,Ġback | - | am,3,Ġback | - | am,3,back | - | am,3,0
+shake-shake,1,Ġsh | ake | - | sh | ake,5,Ġshake | - | shake,3,Ġshake | - | shake,3,sh | ##ake | - | sh | ##ake,5,2
+matter,1,Ġma | tter,2,Ġmatter,1,Ġmatter,1,matter,1,0
+article,2,Ġar | ti | c | le,4,Ġarticle,1,Ġarticle,1,article,1,0
+explain-am,1,Ġex | plain | - | am,4,Ġexplain | - | am,3,Ġexplain | - | am,3,explain | - | am,3,0
+more,1,Ġmore,1,Ġmore,1,Ġmore,1,more,1,0
+Yes,1,ĠY | e | s,3,ĠYes,1,ĠYes,1,Yes,1,0
+corner,1,Ġcorner,1,Ġcorner,1,Ġcorner,1,corner,1,0
+gather,1,Ġg | at | her,3,Ġgather,1,Ġgather,1,ga | ##ther,2,1
+occasion,1,Ġo | c | c | as | ion,5,Ġo | cc | as | ion,4,Ġo | cc | as | ion,4,occasion,1,-3
+ono,1,Ġon | o,2,Ġono,1,Ġono,1,ono,1,0
+marit,1,Ġmar | it,2,Ġmarit,1,Ġmarit,1,mari | ##t,2,1
+proof,1,Ġpr | oo | f,3,Ġproof,1,Ġproof,1,proof,1,0
+sperm,1,Ġsp | er | m,3,Ġsp | er | m,3,Ġsp | er | m,3,sp | ##erm,2,-1
+egg,1,Ġe | g | g,3,Ġe | g | g,3,Ġe | g | g,3,egg,1,-2
+seed,1,Ġsee | d,2,Ġseed,1,Ġseed,1,seed,1,0
+plant-am,1,Ġpl | ant | - | am,4,Ġplant | - | am,3,Ġplant | - | am,3,plant | - | am,3,0
+ground,1,Ġgrou | nd,2,Ġground,1,Ġground,1,ground,1,0
+accept,1,Ġa | c | ce | pt,4,Ġa | c | cept,3,Ġa | c | cept,3,accept,1,-2
+mos,1,Ġm | os,2,Ġmos,1,Ġmos,1,mos,1,0
+kuk,1,Ġk | uk,2,Ġk | uk,2,Ġk | uk,2,ku | ##k,2,0
+speshal,1,Ġs | pe | sh | al,4,Ġspeshal,1,Ġspeshal,1,sp | ##esh | ##al,3,2
+blou-am,1,Ġb | l | ou | - | am,5,Ġbl | ou | - | am,4,Ġbl | ou | - | am,4,bl | ##ou | - | am,4,0
+soldja,1,Ġso | ld | j | a,4,Ġsold | ja,2,Ġsold | ja,2,sold | ##ja,2,0
+fait,1,Ġfa | it,2,Ġfait,1,Ġfait,1,fait,1,0
+find,1,Ġfind,1,Ġfind,1,Ġfind,1,find,1,0
+need-am,1,Ġneed | - | am,3,Ġneed | - | am,3,Ġneed | - | am,3,need | - | am,3,0
+patron,1,Ġp | at | r | on,4,Ġpat | ron,2,Ġpat | ron,2,patron,1,-1
+send-am,1,Ġse | nd | - | am,4,Ġsend | - | am,3,Ġsend | - | am,3,send | - | am,3,0
+lie,2,Ġlie,1,Ġlie,1,Ġlie,1,lie,1,0
+forgive,1,Ġfor | g | ive,3,Ġforgive,1,Ġforgive,1,for | ##give,2,1
+Whether,1,ĠW | he | ther,3,ĠWhether,1,ĠWhether,1,W | ##het | ##her,3,2
+theocratic,1,Ġthe | o | c | r | at | ic,6,Ġthe | o | c | r | at | ic,6,Ġthe | o | c | r | at | ic,6,theo | ##crat | ##ic,3,-3
+Brother,1,ĠB | r | other,3,ĠBrother,1,ĠBrother,1,Brother,1,0
+publisher,1,Ġpu | b | l | is | her,5,Ġpublisher,1,Ġpublisher,1,publisher,1,0
+special,1,Ġs | pe | ci | al,4,Ġspecial,1,Ġspecial,1,special,1,0
+favor,1,Ġfa | v | or,3,Ġfavor,1,Ġfavor,1,favor,1,0
+Tank,1,ĠT | an | k,3,ĠT | an | k,3,ĠT | an | k,3,Tank,1,-2
+hear-am,1,Ġhear | - | am,3,Ġhear | - | am,3,Ġhear | - | am,3,hear | - | am,3,0
+wiked,1,Ġwi | ked,2,Ġwiked,1,Ġwiked,1,wi | ##ked,2,1
+han,1,Ġh | an,2,Ġhan,1,Ġhan,1,han,1,0
+Church,1,Ġ | C | h | ur | ch,5,ĠChurch,1,ĠChurch,1,Church,1,0
+fight-am,1,Ġfight | - | am,3,Ġfight | - | am,3,Ġfight | - | am,3,fight | - | am,3,0
+kungosa,1,Ġk | un | g | os | a,5,Ġk | un | g | os | a,5,Ġk | un | g | os | a,5,kung | ##osa,2,-3
+Explein,1,ĠE | x | ple | in,4,ĠEx | ple | in,3,ĠEx | ple | in,3,Ex | ##ple | ##in,3,0
+dedicate,1,Ġde | d | ic | at | e,5,Ġde | dic | ate,3,Ġde | dic | ate,3,dedicat | ##e,2,-1
+hie,1,Ġhi | e,2,Ġhie,1,Ġhie,1,hie,1,0
+nyus,1,Ġn | y | us,3,Ġnyus,1,Ġnyus,1,ny | ##us,2,1
+envelop,1,Ġen | ve | l | op,4,Ġen | ve | l | op,4,Ġen | ve | l | op,4,en | ##vel | ##op,3,-1
+enemy,1,Ġen | e | m | y,4,Ġenemy,1,Ġenemy,1,enemy,1,0
+disturb,1,Ġdi | st | ur | b,4,Ġdisturb,1,Ġdisturb,1,dis | ##tur | ##b,3,2
+Make,1,ĠMake,1,ĠMake,1,ĠMake,1,Make,1,0
+Wen,1,ĠWe | n,2,ĠWen,1,ĠWen,1,Wen,1,0
+meksin,1,Ġme | k | s | in,4,Ġmeksin,1,Ġmeksin,1,me | ##ksi | ##n,3,2
+weda,1,Ġwe | da,2,Ġweda,1,Ġweda,1,we | ##da,2,1
+keep-am,1,Ġke | ep | - | am,4,Ġkeep | - | am,3,Ġkeep | - | am,3,keep | - | am,3,0
+pass-am,1,Ġpass | - | am,3,Ġpass | - | am,3,Ġpass | - | am,3,pass | - | am,3,0
+cry,1,Ġc | ry,2,Ġcry,1,Ġcry,1,c | ##ry,2,1
+sho-am,1,Ġsho | - | am,3,Ġsho | - | am,3,Ġsho | - | am,3,sh | ##o | - | am,4,1
+witnes,1,Ġw | it | n | e | s,5,Ġwitne | s,2,Ġwitne | s,2,wit | ##nes,2,0
+true-true,1,Ġtrue | - | t | r | ue,5,Ġtrue | - | true,3,Ġtrue | - | true,3,true | - | true,3,0
+trost,1,Ġtr | ost,2,Ġtrost,1,Ġtrost,1,tro | ##st,2,1
+izi,1,Ġi | z | i,3,Ġizi,1,Ġizi,1,iz | ##i,2,1
+bil-am,1,Ġbi | l | - | am,4,Ġbil | - | am,3,Ġbil | - | am,3,bil | - | am,3,0
+think-am,1,Ġthink | - | am,3,Ġthink | - | am,3,Ġthink | - | am,3,think | - | am,3,0
+suffer-am,1,Ġsuffer | - | am,3,Ġsuffer | - | am,3,Ġsuffer | - | am,3,su | ##ffer | - | am,4,1
+hot,1,Ġh | ot,2,Ġhot,1,Ġhot,1,hot,1,0
+adjust,1,Ġad | j | ust,3,Ġadjust,1,Ġadjust,1,ad | ##just,2,1
+verse,1,Ġv | ers | e,3,Ġverse,1,Ġverse,1,verse,1,0
+JUST,1,Ġ | J | U | S | T,5,ĠJ | U | S | T,4,ĠJ | U | S | T,4,J | ##US | ##T,3,-1
+imagine,1,Ġim | a | g | ine,4,Ġim | ag | ine,3,Ġim | ag | ine,3,ima | ##gine,2,-1
+town,1,Ġt | own,2,Ġtown,1,Ġtown,1,town,1,0

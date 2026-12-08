@@ -1,0 +1,22 @@
+These are public-comment practice data. Author consent was not obtained
+and author ages are unknown. The collection does not establish each
+commenter's nationality. Some texts came from public TikTok mirrors.
+
+Language labels were assigned by one student. Short comments can be
+ambiguous, and the language groups may be unequal.
+
+The comment-level split can share source videos across portions.
+Topic and thread overlap may make the results optimistic.
+
+Whitespace OOV and pretrained unknown-token rates have different
+definitions. The unseen-piece measure provides an additional comparison
+using the same working-corpus definition for all methods.
+
+Low OOV does not establish language understanding or good tokenization.
+Inspect fragmentation and meaning preservation too.
+
+Lowercasing removes case information. Punctuation removal can erase tone.
+Repeated-letter reduction removes some emphasis. Emoji descriptions retain
+some meaning but introduce English descriptive tokens.
+
+Report the observed results even if the mixed group is not the hardest.
