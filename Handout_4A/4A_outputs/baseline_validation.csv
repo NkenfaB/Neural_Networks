@@ -1,0 +1,2 @@
+model,validation_macro_f1,fit_and_validation_seconds
+TF-IDF + logistic regression,0.6718051248384572,0.10765241691842675

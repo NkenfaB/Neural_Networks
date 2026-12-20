@@ -1,0 +1,30 @@
+The dataset contains 500 assistant-written simulated SMS questions.
+It does not contain messages collected from actual farmers.
+
+The experiment fits model parameters on 300 messages, selects a
+learning rate on 100 validation messages, and evaluates on 100 test
+messages. It must not be described as training on all 500 messages.
+
+Related language variants share a family ID and remain in the same
+partition. Broader thematic similarities and shared authorship may
+still make evaluation optimistic.
+
+Language proportions and category counts are artificial design
+choices. The other_or_unclear category is largest by design;
+its performance must be reported rather than assumed.
+
+The proposed labels, Pidgin wording and routing boundaries require
+student, speaker and relevant specialist review. Independent
+annotator agreement was not measured.
+
+Both models use identical TF-IDF features fitted on training text
+only. Four neural learning rates are compared with the same
+initial weights, batch order, architecture and 20-epoch schedule.
+
+One fixed split and one random seed do not establish that a small
+score difference will persist on new data. A higher F1 alone does
+not establish that neural complexity is operationally worthwhile.
+
+A routing prediction is not agricultural advice. Unclear questions
+need clarification or human referral, and the system must retain
+the other_or_unclear category.

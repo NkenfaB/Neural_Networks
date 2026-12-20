@@ -1,0 +1,13 @@
+Published news excerpts are stand-ins for radio transcripts.
+The dataset is balanced by design, not representative of archive prevalence.
+Only English and French are represented.
+Excerpts are 12–25 source words and may omit useful context.
+Unreviewed reference labels: 600.
+Independent inter-annotator agreement was not measured.
+Primary-label classification does not fully represent multi-topic segments.
+Secondary-topic annotations have not been evaluated.
+Publication-month grouping reduces some leakage but does not prove event independence.
+Two publishers, one split and one random seed limit generalisation.
+The logistic regression baseline uses a fixed, untuned C=1.0.
+No performance on actual transcription noise has been measured.
+Classification alone does not implement full-text or audio retrieval.

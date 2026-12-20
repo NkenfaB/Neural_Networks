@@ -1,0 +1,2 @@
+model,validation_macro_f1,validation_loss,fit_and_validation_seconds
+Logistic regression,0.7346753517485225,1.3812566548768301,0.09442852693609893

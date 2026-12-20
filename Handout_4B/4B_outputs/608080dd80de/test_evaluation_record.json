@@ -1,0 +1,7 @@
+{
+  "dataset_sha256": "8fbc552fa48051a431e9465543f117a9b5dad41e44ac2478dd81a25a93ea4723",
+  "run_id": "608080dd80de",
+  "selected_dropout": 0.0,
+  "selected_epoch": 20,
+  "selected_model_weights_sha256": "791954ed7228493c83a419039c1cef8c14cf1d58571b54fe107c490dd6152d43"
+}

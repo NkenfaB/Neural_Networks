@@ -1,0 +1,3 @@
+model,test_segments,accuracy,macro_f1
+Logistic regression,50,0.8,0.7738275613275613
+Feed-forward network,50,0.78,0.7160254198297676

@@ -1,0 +1,201 @@
+﻿sample_id,text,actual,language,family_id,model,predicted,correct
+FARM0001,How to spread compost around young cocoa without touching stems?,soil_and_fertiliser,English,FAM042,Logistic regression,soil_and_fertiliser,True
+FARM0010,Besoin conseil manioc mais difficile expliquer par SMS.,other_or_unclear,French,FAM084,Logistic regression,other_or_unclear,True
+FARM0011,"Vos SMS, abeg change la langue.",other_or_unclear,Mixed,FAM101,Logistic regression,other_or_unclear,True
+FARM0023,"Acheteur paie manioc par tas, calcul prix unité comment?",market_and_price,French,FAM073,Logistic regression,market_and_price,True
+FARM0026,"Cocoa no di grow fast, no clear sign. Who fit look?",other_or_unclear,Pidgin,FAM116,Logistic regression,other_or_unclear,True
+FARM0040,"Petite saison sèche, can I planter plantain?",planting_and_seed,Mixed,FAM038,Logistic regression,other_or_unclear,False
+FARM0046,"Manioc with maize between rows, quel espacement?",planting_and_seed,Mixed,FAM035,Logistic regression,planting_and_seed,True
+FARM0057,Contrat groupé possible pr vendre récoltes manioc ensemble?,market_and_price,French,FAM075,Logistic regression,other_or_unclear,False
+FARM0078,A need cassava advice but SMS no fit explain am fine.,other_or_unclear,Pidgin,FAM084,Logistic regression,other_or_unclear,True
+FARM0094,"Pr engrais cassava, soil test commence comment?",soil_and_fertiliser,Mixed,FAM052,Logistic regression,soil_and_fertiliser,True
+FARM0103,"Eau ruisselle sur pente plantain, aide conservation sol svp.",soil_and_fertiliser,French,FAM060,Logistic regression,other_or_unclear,False
+FARM0116,"Reçu moitié de votre SMS, renvoyez complet svp.",other_or_unclear,French,FAM123,Logistic regression,other_or_unclear,True
+FARM0119,"Birds mangent mes épis, weti a fit do?",pest_and_disease,Mixed,FAM008,Logistic regression,other_or_unclear,False
+FARM0123,"Insectes plantain et calendrier engrais, quel expert pr moi?",other_or_unclear,French,FAM122,Logistic regression,other_or_unclear,True
+FARM0126,Changez langue des messages que vs m'envoyez svp.,other_or_unclear,French,FAM101,Logistic regression,other_or_unclear,True
+FARM0127,"Prix manioc per heap, comment comparer offre buyer?",market_and_price,Mixed,FAM073,Logistic regression,market_and_price,True
+FARM0129,Best time to plant cassava cuttings when rain is irregular?,planting_and_seed,English,FAM034,Logistic regression,planting_and_seed,True
+FARM0132,"Black mark di cover ma cocoa pod dem, a do weti?",pest_and_disease,Pidgin,FAM001,Logistic regression,other_or_unclear,False
+FARM0134,"Only got half ur SMS, can u resend it?",other_or_unclear,English,FAM123,Logistic regression,other_or_unclear,True
+FARM0137,"Vendre cacao par sac ou au poids, comparer offres comment?",market_and_price,French,FAM064,Logistic regression,other_or_unclear,False
+FARM0145,Qd planter manioc si pluies irrégulières svp?,planting_and_seed,French,FAM034,Logistic regression,other_or_unclear,False
+FARM0162,"Water just di run down plantain slope, soil help abeg.",soil_and_fertiliser,Pidgin,FAM060,Logistic regression,pest_and_disease,False
+FARM0163,Can a group contract help sell cassava harvest together?,market_and_price,English,FAM075,Logistic regression,other_or_unclear,False
+FARM0167,Je peux planter plantain pendant petite pause des pluies?,planting_and_seed,French,FAM038,Logistic regression,other_or_unclear,False
+FARM0174,"White powder dey for cocoa leaf, na sick weh?",pest_and_disease,Pidgin,FAM004,Logistic regression,other_or_unclear,False
+FARM0180,"Cocoa growth slowed, no clear signs. Need someone to look.",other_or_unclear,English,FAM116,Logistic regression,other_or_unclear,True
+FARM0185,When is the next general farmers meeting?,other_or_unclear,English,FAM106,Logistic regression,other_or_unclear,True
+FARM0192,Cassava root buyer pays per heap. How estimate fair unit price?,market_and_price,English,FAM073,Logistic regression,market_and_price,True
+FARM0199,Compost or mineral fertiliser for maize on tired soil?,soil_and_fertiliser,English,FAM049,Logistic regression,soil_and_fertiliser,True
+FARM0200,Next general farmer meeting na which day?,other_or_unclear,Pidgin,FAM106,Logistic regression,other_or_unclear,True
+FARM0202,"Cocoa bag price and kilo price, a compare dem how?",market_and_price,Pidgin,FAM064,Logistic regression,market_and_price,True
+FARM0216,That bottle for yesterday na the correct one weh?,other_or_unclear,Pidgin,FAM095,Logistic regression,other_or_unclear,True
+FARM0226,"Manioc pourrit et demande analyse sol, je vais où d'abord?",other_or_unclear,French,FAM121,Logistic regression,other_or_unclear,True
+FARM0229,"Compost round young cacao, comment éviter les tiges?",soil_and_fertiliser,Mixed,FAM042,Logistic regression,soil_and_fertiliser,True
+FARM0241,Abeg change language weh wunna di send message for me.,other_or_unclear,Pidgin,FAM101,Logistic regression,other_or_unclear,True
+FARM0244,"A need test ground b4 fertilise cassava, a start where?",soil_and_fertiliser,Pidgin,FAM052,Logistic regression,soil_and_fertiliser,True
+FARM0252,Prochaine réunion générale des agriculteurs c qd?,other_or_unclear,French,FAM106,Logistic regression,other_or_unclear,True
+FARM0253,"Plantain insects plus fertiliser timing, which expert do I need?",other_or_unclear,English,FAM122,Logistic regression,other_or_unclear,True
+FARM0254,"Votre SMS na moitié only, resend complet svp.",other_or_unclear,Mixed,FAM123,Logistic regression,other_or_unclear,True
+FARM0256,Combien graines maïs par trou et quel espacement svp?,planting_and_seed,French,FAM028,Logistic regression,other_or_unclear,False
+FARM0263,"Thing di cut ma maize stem for night, na weti?",pest_and_disease,Pidgin,FAM009,Logistic regression,other_or_unclear,False
+FARM0265,"Bird dem di chop ma corn, a protect am how?",pest_and_disease,Pidgin,FAM008,Logistic regression,other_or_unclear,False
+FARM0266,Please change the language of messages u send me.,other_or_unclear,English,FAM101,Logistic regression,other_or_unclear,True
+FARM0267,"Cacao pousse moins, pas signe clair. Besoin visite.",other_or_unclear,French,FAM116,Logistic regression,other_or_unclear,True
+FARM0293,Is maize flour selling better than grain? Need market info.,market_and_price,English,FAM069,Logistic regression,market_and_price,True
+FARM0294,"Réunion des farmers, na qd la prochaine?",other_or_unclear,Mixed,FAM106,Logistic regression,other_or_unclear,True
+FARM0300,"Oiseaux mangent épis maïs, comment protéger ça svp?",pest_and_disease,French,FAM008,Logistic regression,other_or_unclear,False
+FARM0304,"Cocoa palava again, wunna fit call me back?",other_or_unclear,Pidgin,FAM083,Logistic regression,other_or_unclear,True
+FARM0307,Comment mettre compost autour jeunes cacaoyers sans toucher tiges?,soil_and_fertiliser,French,FAM042,Logistic regression,other_or_unclear,False
+FARM0309,"Black patches on cocoa pods spreading, what shd I do?",pest_and_disease,English,FAM001,Logistic regression,other_or_unclear,False
+FARM0324,"Taches noires sur cabosses cacao, ça avance. Que faire svp?",pest_and_disease,French,FAM001,Logistic regression,other_or_unclear,False
+FARM0331,Cocoa problem again. Can u call me back?,other_or_unclear,English,FAM083,Logistic regression,other_or_unclear,True
+FARM0339,"Pente plantain loses water, conseil pr garder le sol?",soil_and_fertiliser,Mixed,FAM060,Logistic regression,soil_and_fertiliser,True
+FARM0341,"Sol don tire, compost ou mineral fertiliser pr maize?",soil_and_fertiliser,Mixed,FAM049,Logistic regression,soil_and_fertiliser,True
+FARM0343,Something cuts maize stems at night. Any pest guidance?,pest_and_disease,English,FAM009,Logistic regression,other_or_unclear,False
+FARM0345,"Insectes plantain plus engrais timing, qui me prend?",other_or_unclear,Mixed,FAM122,Logistic regression,other_or_unclear,True
+FARM0352,"Cocoa sold by bag or by weight, how compare offers?",market_and_price,English,FAM064,Logistic regression,other_or_unclear,False
+FARM0357,Need soil test b4 fertilising cassava. Where to start?,soil_and_fertiliser,English,FAM052,Logistic regression,soil_and_fertiliser,True
+FARM0358,We fit sell cassava harvest together under one contract?,market_and_price,Pidgin,FAM075,Logistic regression,other_or_unclear,False
+FARM0360,"Vente groupée cassava, can contrat help négocier?",market_and_price,Mixed,FAM075,Logistic regression,other_or_unclear,False
+FARM0361,"Rain di come small small, na when a plant cassava?",planting_and_seed,Pidgin,FAM034,Logistic regression,pest_and_disease,False
+FARM0362,"Farine maize vs grain, which market dey better?",market_and_price,Mixed,FAM069,Logistic regression,other_or_unclear,False
+FARM0369,"Encore souci cacao, possible de me rappeler svp?",other_or_unclear,French,FAM083,Logistic regression,other_or_unclear,True
+FARM0371,"Offre par sac vs per kg cocoa, comment comparer?",market_and_price,Mixed,FAM064,Logistic regression,market_and_price,True
+FARM0372,"Manioc palava, hard to expliquer par texto.",other_or_unclear,Mixed,FAM084,Logistic regression,other_or_unclear,True
+FARM0373,"That bottle from yesterday, is it the right one?",other_or_unclear,English,FAM095,Logistic regression,other_or_unclear,True
+FARM0376,"Buyer pay cassava per heap, a calculate unit price how?",market_and_price,Pidgin,FAM073,Logistic regression,market_and_price,True
+FARM0377,How many maize seeds per hole & what spacing?,planting_and_seed,English,FAM028,Logistic regression,other_or_unclear,False
+FARM0378,"Tiges maïs coupées la nuit, quel ravageur chercher?",pest_and_disease,French,FAM009,Logistic regression,pest_and_disease,True
+FARM0379,Espacement lignes manioc si j'ajoute maïs entre elles?,planting_and_seed,French,FAM035,Logistic regression,other_or_unclear,False
+FARM0380,"Analyse sol avant engrais manioc, je commence où svp?",soil_and_fertiliser,French,FAM052,Logistic regression,soil_and_fertiliser,True
+FARM0382,"Cassava root rotten and a need soil test, a go where first?",other_or_unclear,Pidgin,FAM121,Logistic regression,soil_and_fertiliser,False
+FARM0384,Birds keep eating my maize ears. How to protect them?,pest_and_disease,English,FAM008,Logistic regression,other_or_unclear,False
+FARM0385,"A put compost round young cocoa how, make e no touch stem?",soil_and_fertiliser,Pidgin,FAM042,Logistic regression,soil_and_fertiliser,True
+FARM0391,"A want plant corn between cassava, spacing na how?",planting_and_seed,Pidgin,FAM035,Logistic regression,planting_and_seed,True
+FARM0392,"Cacao growth slow, aucun signe clair, help svp.",other_or_unclear,Mixed,FAM116,Logistic regression,other_or_unclear,True
+FARM0393,Water runs off plantain slope. Need soil conservation help.,soil_and_fertiliser,English,FAM060,Logistic regression,other_or_unclear,False
+FARM0397,Farine maïs se vend mieux que grains? Infos marché svp.,market_and_price,French,FAM069,Logistic regression,other_or_unclear,False
+FARM0402,"Problème cocoa encore, call back svp.",other_or_unclear,Mixed,FAM083,Logistic regression,other_or_unclear,True
+FARM0405,How much space between cassava rows w/ maize between?,planting_and_seed,English,FAM035,Logistic regression,other_or_unclear,False
+FARM0419,Can I plant plantain during this short dry spell?,planting_and_seed,English,FAM038,Logistic regression,other_or_unclear,False
+FARM0424,"Maize stems coupées la nuit, quel pest svp?",pest_and_disease,Mixed,FAM009,Logistic regression,other_or_unclear,False
+FARM0432,"This small dry weather, a fit plant plantain now?",planting_and_seed,Pidgin,FAM038,Logistic regression,other_or_unclear,False
+FARM0435,Compost ou engrais minéral pr maïs sur sol épuisé?,soil_and_fertiliser,French,FAM049,Logistic regression,soil_and_fertiliser,True
+FARM0437,Corn flour di sell pass grain? A need market info.,market_and_price,Pidgin,FAM069,Logistic regression,other_or_unclear,False
+FARM0442,"Pluie irrégulière, when a fit planter cassava?",planting_and_seed,Mixed,FAM034,Logistic regression,other_or_unclear,False
+FARM0448,"Ground don tire, compost or fertiliser for corn?",soil_and_fertiliser,Pidgin,FAM049,Logistic regression,soil_and_fertiliser,True
+FARM0449,"Cassava roots rotting & soil test request, where first?",other_or_unclear,English,FAM121,Logistic regression,soil_and_fertiliser,False
+FARM0450,"A get only half that SMS, wunna fit send am again?",other_or_unclear,Pidgin,FAM123,Logistic regression,other_or_unclear,True
+FARM0453,"Na how many corn seed for one hole, spacing na how?",planting_and_seed,Pidgin,FAM028,Logistic regression,other_or_unclear,False
+FARM0457,"Manioc roots rotten, plus soil test, quel expert d'abord?",other_or_unclear,Mixed,FAM121,Logistic regression,soil_and_fertiliser,False
+FARM0462,"Cabosses getting black, abeg je fais quoi?",pest_and_disease,Mixed,FAM001,Logistic regression,other_or_unclear,False
+FARM0470,"Plantain insect and fertiliser time, a need which expert?",other_or_unclear,Pidgin,FAM122,Logistic regression,other_or_unclear,True
+FARM0472,Need advice on cassava but hard to explain by SMS.,other_or_unclear,English,FAM084,Logistic regression,other_or_unclear,True
+FARM0476,"Poudre blanche sur feuilles cacao, maladie ou quoi svp?",pest_and_disease,French,FAM004,Logistic regression,other_or_unclear,False
+FARM0480,"Graines per hole et spacing pr maize, c combien?",planting_and_seed,Mixed,FAM028,Logistic regression,other_or_unclear,False
+FARM0482,"Poudre blanche on cocoa leaves, na maladie?",pest_and_disease,Mixed,FAM004,Logistic regression,pest_and_disease,True
+FARM0492,"Le bidon d'hier là, c le bon produit?",other_or_unclear,French,FAM095,Logistic regression,other_or_unclear,True
+FARM0497,"Le bidon d'hier, na correct product?",other_or_unclear,Mixed,FAM095,Logistic regression,other_or_unclear,True
+FARM0498,"White powder on cocoa leaves, is it a disease?",pest_and_disease,English,FAM004,Logistic regression,pest_and_disease,True
+FARM0001,How to spread compost around young cocoa without touching stems?,soil_and_fertiliser,English,FAM042,Feed-forward network,soil_and_fertiliser,True
+FARM0010,Besoin conseil manioc mais difficile expliquer par SMS.,other_or_unclear,French,FAM084,Feed-forward network,other_or_unclear,True
+FARM0011,"Vos SMS, abeg change la langue.",other_or_unclear,Mixed,FAM101,Feed-forward network,other_or_unclear,True
+FARM0023,"Acheteur paie manioc par tas, calcul prix unité comment?",market_and_price,French,FAM073,Feed-forward network,market_and_price,True
+FARM0026,"Cocoa no di grow fast, no clear sign. Who fit look?",other_or_unclear,Pidgin,FAM116,Feed-forward network,other_or_unclear,True
+FARM0040,"Petite saison sèche, can I planter plantain?",planting_and_seed,Mixed,FAM038,Feed-forward network,planting_and_seed,True
+FARM0046,"Manioc with maize between rows, quel espacement?",planting_and_seed,Mixed,FAM035,Feed-forward network,planting_and_seed,True
+FARM0057,Contrat groupé possible pr vendre récoltes manioc ensemble?,market_and_price,French,FAM075,Feed-forward network,market_and_price,True
+FARM0078,A need cassava advice but SMS no fit explain am fine.,other_or_unclear,Pidgin,FAM084,Feed-forward network,other_or_unclear,True
+FARM0094,"Pr engrais cassava, soil test commence comment?",soil_and_fertiliser,Mixed,FAM052,Feed-forward network,soil_and_fertiliser,True
+FARM0103,"Eau ruisselle sur pente plantain, aide conservation sol svp.",soil_and_fertiliser,French,FAM060,Feed-forward network,soil_and_fertiliser,True
+FARM0116,"Reçu moitié de votre SMS, renvoyez complet svp.",other_or_unclear,French,FAM123,Feed-forward network,other_or_unclear,True
+FARM0119,"Birds mangent mes épis, weti a fit do?",pest_and_disease,Mixed,FAM008,Feed-forward network,pest_and_disease,True
+FARM0123,"Insectes plantain et calendrier engrais, quel expert pr moi?",other_or_unclear,French,FAM122,Feed-forward network,pest_and_disease,False
+FARM0126,Changez langue des messages que vs m'envoyez svp.,other_or_unclear,French,FAM101,Feed-forward network,other_or_unclear,True
+FARM0127,"Prix manioc per heap, comment comparer offre buyer?",market_and_price,Mixed,FAM073,Feed-forward network,market_and_price,True
+FARM0129,Best time to plant cassava cuttings when rain is irregular?,planting_and_seed,English,FAM034,Feed-forward network,planting_and_seed,True
+FARM0132,"Black mark di cover ma cocoa pod dem, a do weti?",pest_and_disease,Pidgin,FAM001,Feed-forward network,pest_and_disease,True
+FARM0134,"Only got half ur SMS, can u resend it?",other_or_unclear,English,FAM123,Feed-forward network,other_or_unclear,True
+FARM0137,"Vendre cacao par sac ou au poids, comparer offres comment?",market_and_price,French,FAM064,Feed-forward network,market_and_price,True
+FARM0145,Qd planter manioc si pluies irrégulières svp?,planting_and_seed,French,FAM034,Feed-forward network,planting_and_seed,True
+FARM0162,"Water just di run down plantain slope, soil help abeg.",soil_and_fertiliser,Pidgin,FAM060,Feed-forward network,pest_and_disease,False
+FARM0163,Can a group contract help sell cassava harvest together?,market_and_price,English,FAM075,Feed-forward network,other_or_unclear,False
+FARM0167,Je peux planter plantain pendant petite pause des pluies?,planting_and_seed,French,FAM038,Feed-forward network,planting_and_seed,True
+FARM0174,"White powder dey for cocoa leaf, na sick weh?",pest_and_disease,Pidgin,FAM004,Feed-forward network,pest_and_disease,True
+FARM0180,"Cocoa growth slowed, no clear signs. Need someone to look.",other_or_unclear,English,FAM116,Feed-forward network,other_or_unclear,True
+FARM0185,When is the next general farmers meeting?,other_or_unclear,English,FAM106,Feed-forward network,other_or_unclear,True
+FARM0192,Cassava root buyer pays per heap. How estimate fair unit price?,market_and_price,English,FAM073,Feed-forward network,market_and_price,True
+FARM0199,Compost or mineral fertiliser for maize on tired soil?,soil_and_fertiliser,English,FAM049,Feed-forward network,soil_and_fertiliser,True
+FARM0200,Next general farmer meeting na which day?,other_or_unclear,Pidgin,FAM106,Feed-forward network,other_or_unclear,True
+FARM0202,"Cocoa bag price and kilo price, a compare dem how?",market_and_price,Pidgin,FAM064,Feed-forward network,market_and_price,True
+FARM0216,That bottle for yesterday na the correct one weh?,other_or_unclear,Pidgin,FAM095,Feed-forward network,other_or_unclear,True
+FARM0226,"Manioc pourrit et demande analyse sol, je vais où d'abord?",other_or_unclear,French,FAM121,Feed-forward network,soil_and_fertiliser,False
+FARM0229,"Compost round young cacao, comment éviter les tiges?",soil_and_fertiliser,Mixed,FAM042,Feed-forward network,soil_and_fertiliser,True
+FARM0241,Abeg change language weh wunna di send message for me.,other_or_unclear,Pidgin,FAM101,Feed-forward network,other_or_unclear,True
+FARM0244,"A need test ground b4 fertilise cassava, a start where?",soil_and_fertiliser,Pidgin,FAM052,Feed-forward network,soil_and_fertiliser,True
+FARM0252,Prochaine réunion générale des agriculteurs c qd?,other_or_unclear,French,FAM106,Feed-forward network,other_or_unclear,True
+FARM0253,"Plantain insects plus fertiliser timing, which expert do I need?",other_or_unclear,English,FAM122,Feed-forward network,pest_and_disease,False
+FARM0254,"Votre SMS na moitié only, resend complet svp.",other_or_unclear,Mixed,FAM123,Feed-forward network,other_or_unclear,True
+FARM0256,Combien graines maïs par trou et quel espacement svp?,planting_and_seed,French,FAM028,Feed-forward network,planting_and_seed,True
+FARM0263,"Thing di cut ma maize stem for night, na weti?",pest_and_disease,Pidgin,FAM009,Feed-forward network,pest_and_disease,True
+FARM0265,"Bird dem di chop ma corn, a protect am how?",pest_and_disease,Pidgin,FAM008,Feed-forward network,pest_and_disease,True
+FARM0266,Please change the language of messages u send me.,other_or_unclear,English,FAM101,Feed-forward network,other_or_unclear,True
+FARM0267,"Cacao pousse moins, pas signe clair. Besoin visite.",other_or_unclear,French,FAM116,Feed-forward network,other_or_unclear,True
+FARM0293,Is maize flour selling better than grain? Need market info.,market_and_price,English,FAM069,Feed-forward network,market_and_price,True
+FARM0294,"Réunion des farmers, na qd la prochaine?",other_or_unclear,Mixed,FAM106,Feed-forward network,other_or_unclear,True
+FARM0300,"Oiseaux mangent épis maïs, comment protéger ça svp?",pest_and_disease,French,FAM008,Feed-forward network,soil_and_fertiliser,False
+FARM0304,"Cocoa palava again, wunna fit call me back?",other_or_unclear,Pidgin,FAM083,Feed-forward network,other_or_unclear,True
+FARM0307,Comment mettre compost autour jeunes cacaoyers sans toucher tiges?,soil_and_fertiliser,French,FAM042,Feed-forward network,soil_and_fertiliser,True
+FARM0309,"Black patches on cocoa pods spreading, what shd I do?",pest_and_disease,English,FAM001,Feed-forward network,pest_and_disease,True
+FARM0324,"Taches noires sur cabosses cacao, ça avance. Que faire svp?",pest_and_disease,French,FAM001,Feed-forward network,pest_and_disease,True
+FARM0331,Cocoa problem again. Can u call me back?,other_or_unclear,English,FAM083,Feed-forward network,other_or_unclear,True
+FARM0339,"Pente plantain loses water, conseil pr garder le sol?",soil_and_fertiliser,Mixed,FAM060,Feed-forward network,soil_and_fertiliser,True
+FARM0341,"Sol don tire, compost ou mineral fertiliser pr maize?",soil_and_fertiliser,Mixed,FAM049,Feed-forward network,soil_and_fertiliser,True
+FARM0343,Something cuts maize stems at night. Any pest guidance?,pest_and_disease,English,FAM009,Feed-forward network,pest_and_disease,True
+FARM0345,"Insectes plantain plus engrais timing, qui me prend?",other_or_unclear,Mixed,FAM122,Feed-forward network,other_or_unclear,True
+FARM0352,"Cocoa sold by bag or by weight, how compare offers?",market_and_price,English,FAM064,Feed-forward network,market_and_price,True
+FARM0357,Need soil test b4 fertilising cassava. Where to start?,soil_and_fertiliser,English,FAM052,Feed-forward network,soil_and_fertiliser,True
+FARM0358,We fit sell cassava harvest together under one contract?,market_and_price,Pidgin,FAM075,Feed-forward network,market_and_price,True
+FARM0360,"Vente groupée cassava, can contrat help négocier?",market_and_price,Mixed,FAM075,Feed-forward network,market_and_price,True
+FARM0361,"Rain di come small small, na when a plant cassava?",planting_and_seed,Pidgin,FAM034,Feed-forward network,planting_and_seed,True
+FARM0362,"Farine maize vs grain, which market dey better?",market_and_price,Mixed,FAM069,Feed-forward network,market_and_price,True
+FARM0369,"Encore souci cacao, possible de me rappeler svp?",other_or_unclear,French,FAM083,Feed-forward network,other_or_unclear,True
+FARM0371,"Offre par sac vs per kg cocoa, comment comparer?",market_and_price,Mixed,FAM064,Feed-forward network,market_and_price,True
+FARM0372,"Manioc palava, hard to expliquer par texto.",other_or_unclear,Mixed,FAM084,Feed-forward network,other_or_unclear,True
+FARM0373,"That bottle from yesterday, is it the right one?",other_or_unclear,English,FAM095,Feed-forward network,other_or_unclear,True
+FARM0376,"Buyer pay cassava per heap, a calculate unit price how?",market_and_price,Pidgin,FAM073,Feed-forward network,market_and_price,True
+FARM0377,How many maize seeds per hole & what spacing?,planting_and_seed,English,FAM028,Feed-forward network,planting_and_seed,True
+FARM0378,"Tiges maïs coupées la nuit, quel ravageur chercher?",pest_and_disease,French,FAM009,Feed-forward network,pest_and_disease,True
+FARM0379,Espacement lignes manioc si j'ajoute maïs entre elles?,planting_and_seed,French,FAM035,Feed-forward network,planting_and_seed,True
+FARM0380,"Analyse sol avant engrais manioc, je commence où svp?",soil_and_fertiliser,French,FAM052,Feed-forward network,soil_and_fertiliser,True
+FARM0382,"Cassava root rotten and a need soil test, a go where first?",other_or_unclear,Pidgin,FAM121,Feed-forward network,soil_and_fertiliser,False
+FARM0384,Birds keep eating my maize ears. How to protect them?,pest_and_disease,English,FAM008,Feed-forward network,soil_and_fertiliser,False
+FARM0385,"A put compost round young cocoa how, make e no touch stem?",soil_and_fertiliser,Pidgin,FAM042,Feed-forward network,soil_and_fertiliser,True
+FARM0391,"A want plant corn between cassava, spacing na how?",planting_and_seed,Pidgin,FAM035,Feed-forward network,planting_and_seed,True
+FARM0392,"Cacao growth slow, aucun signe clair, help svp.",other_or_unclear,Mixed,FAM116,Feed-forward network,other_or_unclear,True
+FARM0393,Water runs off plantain slope. Need soil conservation help.,soil_and_fertiliser,English,FAM060,Feed-forward network,soil_and_fertiliser,True
+FARM0397,Farine maïs se vend mieux que grains? Infos marché svp.,market_and_price,French,FAM069,Feed-forward network,other_or_unclear,False
+FARM0402,"Problème cocoa encore, call back svp.",other_or_unclear,Mixed,FAM083,Feed-forward network,planting_and_seed,False
+FARM0405,How much space between cassava rows w/ maize between?,planting_and_seed,English,FAM035,Feed-forward network,planting_and_seed,True
+FARM0419,Can I plant plantain during this short dry spell?,planting_and_seed,English,FAM038,Feed-forward network,planting_and_seed,True
+FARM0424,"Maize stems coupées la nuit, quel pest svp?",pest_and_disease,Mixed,FAM009,Feed-forward network,pest_and_disease,True
+FARM0432,"This small dry weather, a fit plant plantain now?",planting_and_seed,Pidgin,FAM038,Feed-forward network,market_and_price,False
+FARM0435,Compost ou engrais minéral pr maïs sur sol épuisé?,soil_and_fertiliser,French,FAM049,Feed-forward network,soil_and_fertiliser,True
+FARM0437,Corn flour di sell pass grain? A need market info.,market_and_price,Pidgin,FAM069,Feed-forward network,market_and_price,True
+FARM0442,"Pluie irrégulière, when a fit planter cassava?",planting_and_seed,Mixed,FAM034,Feed-forward network,planting_and_seed,True
+FARM0448,"Ground don tire, compost or fertiliser for corn?",soil_and_fertiliser,Pidgin,FAM049,Feed-forward network,soil_and_fertiliser,True
+FARM0449,"Cassava roots rotting & soil test request, where first?",other_or_unclear,English,FAM121,Feed-forward network,soil_and_fertiliser,False
+FARM0450,"A get only half that SMS, wunna fit send am again?",other_or_unclear,Pidgin,FAM123,Feed-forward network,other_or_unclear,True
+FARM0453,"Na how many corn seed for one hole, spacing na how?",planting_and_seed,Pidgin,FAM028,Feed-forward network,planting_and_seed,True
+FARM0457,"Manioc roots rotten, plus soil test, quel expert d'abord?",other_or_unclear,Mixed,FAM121,Feed-forward network,soil_and_fertiliser,False
+FARM0462,"Cabosses getting black, abeg je fais quoi?",pest_and_disease,Mixed,FAM001,Feed-forward network,pest_and_disease,True
+FARM0470,"Plantain insect and fertiliser time, a need which expert?",other_or_unclear,Pidgin,FAM122,Feed-forward network,other_or_unclear,True
+FARM0472,Need advice on cassava but hard to explain by SMS.,other_or_unclear,English,FAM084,Feed-forward network,other_or_unclear,True
+FARM0476,"Poudre blanche sur feuilles cacao, maladie ou quoi svp?",pest_and_disease,French,FAM004,Feed-forward network,pest_and_disease,True
+FARM0480,"Graines per hole et spacing pr maize, c combien?",planting_and_seed,Mixed,FAM028,Feed-forward network,planting_and_seed,True
+FARM0482,"Poudre blanche on cocoa leaves, na maladie?",pest_and_disease,Mixed,FAM004,Feed-forward network,pest_and_disease,True
+FARM0492,"Le bidon d'hier là, c le bon produit?",other_or_unclear,French,FAM095,Feed-forward network,other_or_unclear,True
+FARM0497,"Le bidon d'hier, na correct product?",other_or_unclear,Mixed,FAM095,Feed-forward network,other_or_unclear,True
+FARM0498,"White powder on cocoa leaves, is it a disease?",pest_and_disease,English,FAM004,Feed-forward network,pest_and_disease,True

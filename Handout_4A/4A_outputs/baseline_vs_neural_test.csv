@@ -1,0 +1,3 @@
+model,test_macro_f1,fit_and_validation_seconds
+Logistic regression,0.5214068938786938,0.10765241691842675
+Feed-forward network,0.8731386215076634,0.5554736750200391

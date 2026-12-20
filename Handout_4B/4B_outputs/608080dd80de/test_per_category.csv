@@ -1,0 +1,13 @@
+model,category,precision,recall,f1,support
+Logistic regression,health,0.9090909090909091,0.9090909090909091,0.9090909090909091,11
+Logistic regression,agriculture_environment,0.75,0.8571428571428571,0.8,7
+Logistic regression,politics_governance,1.0,0.875,0.9333333333333333,8
+Logistic regression,music_culture,0.875,0.875,0.875,8
+Logistic regression,religion,1.0,0.6153846153846154,0.7619047619047619,13
+Logistic regression,public_announcements_services,0.25,0.6666666666666666,0.36363636363636365,3
+Feed-forward network,health,1.0,0.9090909090909091,0.9523809523809523,11
+Feed-forward network,agriculture_environment,0.5714285714285714,0.5714285714285714,0.5714285714285714,7
+Feed-forward network,politics_governance,0.875,0.875,0.875,8
+Feed-forward network,music_culture,0.7,0.875,0.7777777777777778,8
+Feed-forward network,religion,1.0,0.7692307692307693,0.8695652173913043,13
+Feed-forward network,public_announcements_services,0.2,0.3333333333333333,0.25,3

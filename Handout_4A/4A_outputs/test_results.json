@@ -1,0 +1,17 @@
+{
+  "run_fingerprint": "f7b6df03a6ef35626027443fe8fa3d7bfe555a124823b889ebb5da2021ecf918",
+  "dataset_hash": "b8959c18cbe716f667b14fc09f894978a3dfdfe2fdcfaee2a21df8667d94b7fe",
+  "selected_learning_rate": 0.01,
+  "comparison": [
+    {
+      "model": "Logistic regression",
+      "test_macro_f1": 0.5214068938786938,
+      "fit_and_validation_seconds": 0.10765241691842675
+    },
+    {
+      "model": "Feed-forward network",
+      "test_macro_f1": 0.8731386215076634,
+      "fit_and_validation_seconds": 0.5554736750200391
+    }
+  ]
+}

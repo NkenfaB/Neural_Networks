@@ -1,0 +1,9 @@
+﻿model,language,test_messages,macro_f1
+Feed-forward network,English,25,0.8461344537815126
+Feed-forward network,French,25,0.8461344537815126
+Feed-forward network,Mixed,25,0.9305555555555556
+Feed-forward network,Pidgin,25,0.865219421101774
+Logistic regression,English,25,0.5664102564102563
+Logistic regression,French,25,0.4133333333333333
+Logistic regression,Mixed,25,0.599111111111111
+Logistic regression,Pidgin,25,0.4913333333333333

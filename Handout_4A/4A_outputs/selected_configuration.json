@@ -1,0 +1,18 @@
+{
+  "dataset_hash": "b8959c18cbe716f667b14fc09f894978a3dfdfe2fdcfaee2a21df8667d94b7fe",
+  "selected_learning_rate": 0.01,
+  "selection_rule": "Highest final-epoch validation macro F1; ties use lower final validation loss, then lower learning rate.",
+  "selected_epoch": 20,
+  "hidden_units": 128,
+  "dropout": 0.3,
+  "optimizer": "Adam",
+  "batch_size": 32,
+  "seed": 42,
+  "classes": [
+    "market_and_price",
+    "other_or_unclear",
+    "pest_and_disease",
+    "planting_and_seed",
+    "soil_and_fertiliser"
+  ]
+}
